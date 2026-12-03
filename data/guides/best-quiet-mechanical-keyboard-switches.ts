@@ -473,5 +473,9 @@ export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-mechanical-keyboards-with-number-pad", title: "Best Mechanical Keyboards with Number Pad (2026)" },
   { href: "/guide/best-mechanical-keyboards-for-quiet-typing-office", title: "Best Mechanical Keyboards for Quiet Typing Office (2026)" },
   { href: "/guide/best-mechanical-keyboards", title: "Best Mechanical Keyboards (2026)" },
-  { href: "/guide/best-wireless-mechanical-keyboards", title: "Best Wireless Mechanical Keyboards (2026)" }
+  { href: "/guide/best-wireless-mechanical-keyboards", title: "Best Wireless Mechanical Keyboards (2026)" },
+  {
+    "href": "/guide/keyboard-switch-force-chart",
+    "title": "Keyboard Switch Force Chart"
+  }
 ];

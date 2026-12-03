@@ -278,4 +278,4 @@ export const faq = [
   }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers","title":"Best Label Printers in 2026"},{"href":"/guide/best-restaurant-label-printers","title":"Best Restaurant Label Printers in 2026"},{"href":"/guide/best-mobile-label-printers","title":"Best Mobile Label Printers in 2026"},{"href":"/guide/best-large-label-printers","title":"Best Large Label Printers in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers","title":"Best Label Printers in 2026"},{"href":"/guide/best-restaurant-label-printers","title":"Best Restaurant Label Printers in 2026"},{"href":"/guide/best-mobile-label-printers","title":"Best Mobile Label Printers in 2026"},{"href":"/guide/best-large-label-printers","title":"Best Large Label Printers in 2026"},{"href":"/guide/label-tape-size-chart","title":"Label Tape Size Chart"}];

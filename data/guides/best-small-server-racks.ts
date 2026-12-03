@@ -293,4 +293,4 @@ export const faq = [
   { "q": "Out of everything compared here, which one should most buyers pick?", a: "Tecmojo 4U Mini Server Rack is aimed at buyers prioritizing 4u, 10\" width, 7.87\" deep." }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-server-racks","title":"Best Server Racks in 2026"},{"href":"/guide/best-19-inch-server-racks","title":"Best 19-Inch Server Racks in 2026"},{"href":"/guide/best-server-racks-for-network","title":"Best Server Racks for Network in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-server-racks","title":"Best Server Racks in 2026"},{"href":"/guide/best-19-inch-server-racks","title":"Best 19-Inch Server Racks in 2026"},{"href":"/guide/best-server-racks-for-network","title":"Best Server Racks for Network in 2026"},{"href":"/guide/rack-unit-size-chart","title":"Rack Unit Size Chart"}];

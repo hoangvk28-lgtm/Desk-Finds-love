@@ -46,7 +46,7 @@ export const keyboardSizeChartGuide: Guide = {
     "best-small-keyboard-with-numpad",
     "best-ergonomic-keyboards-for-small-hands",
     "best-mechanical-keyboard-under-100"
-  ],
+  ,"keyboard-switch-force-chart"],
   faq: [
     {
       question: "What is the standard keyboard size?",

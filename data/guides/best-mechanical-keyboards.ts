@@ -472,5 +472,9 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-wireless-mechanical-keyboards", title: "8 Best Wireless Mechanical Keyboards (2026)" },
   { href: "/guide/best-ergonomic-keyboards-for-wrist-pain-carpal-tunnel", title: "8 Best Ergonomic Keyboards for Wrist Pain and Carpal Tunnel (2026)" },
-  { href: "/guide/best-mechanical-keyboard-under-100", title: "Best Mechanical Keyboards Under $100 (2026)" }
+  { href: "/guide/best-mechanical-keyboard-under-100", title: "Best Mechanical Keyboards Under $100 (2026)" },
+  {
+    "href": "/guide/keyboard-switch-force-chart",
+    "title": "Keyboard Switch Force Chart"
+  }
 ];

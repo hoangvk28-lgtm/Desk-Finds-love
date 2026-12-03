@@ -71,5 +71,9 @@ export const relatedGuides = [
   {
     "href": "/guide/60-vs-65-vs-75-keyboard",
     "title": "60% vs 65% vs 75% Keyboard"
+  },
+  {
+    "href": "/guide/keyboard-switch-force-chart",
+    "title": "Keyboard Switch Force Chart"
   }
 ];

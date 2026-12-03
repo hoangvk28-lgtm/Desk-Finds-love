@@ -7,6 +7,9 @@ import { keyboardSizeChartGuide } from "@/data/guides/keyboard-size-chart";
 import { bestBudget1080pWebcamGuide } from "@/data/guides/best-budget-1080p-webcam";
 import { bestWebcamForVideoCallsGuide } from "@/data/guides/best-webcam-for-video-calls";
 import { deskSizeChartGuide } from "@/data/guides/desk-size-chart";
+import { rackUnitSizeChartGuide } from "@/data/guides/rack-unit-size-chart";
+import { labelTapeSizeChartGuide } from "@/data/guides/label-tape-size-chart";
+import { keyboardSwitchForceChartGuide } from "@/data/guides/keyboard-switch-force-chart";
 import { monitorArmSizeChartGuide } from "@/data/guides/monitor-arm-size-chart";
 import { cableSleeveSizeChartGuide } from "@/data/guides/cable-sleeve-size-chart";
 import { monitorArmVsMonitorStandGuide } from "@/data/guides/monitor-arm-vs-monitor-stand";
@@ -68092,6 +68095,9 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   deskSizeChartGuide,
+  rackUnitSizeChartGuide,
+  labelTapeSizeChartGuide,
+  keyboardSwitchForceChartGuide,
   monitorArmSizeChartGuide,
   cableSleeveSizeChartGuide,
   monitorArmVsMonitorStandGuide,

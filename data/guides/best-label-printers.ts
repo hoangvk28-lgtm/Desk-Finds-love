@@ -310,4 +310,4 @@ export const faq = [
   }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers-for-usps","title":"Best Label Printers for USPS in 2026"},{"href":"/guide/best-laser-label-printers","title":"Best Laser Label Printers in 2026"},{"href":"/guide/best-foil-label-printers","title":"Best Foil Label Printers in 2026"},{"href":"/guide/best-smart-label-printers","title":"Best Smart Label Printers in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers-for-usps","title":"Best Label Printers for USPS in 2026"},{"href":"/guide/best-laser-label-printers","title":"Best Laser Label Printers in 2026"},{"href":"/guide/best-foil-label-printers","title":"Best Foil Label Printers in 2026"},{"href":"/guide/best-smart-label-printers","title":"Best Smart Label Printers in 2026"},{"href":"/guide/label-tape-size-chart","title":"Label Tape Size Chart"}];

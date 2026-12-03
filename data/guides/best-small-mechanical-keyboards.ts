@@ -404,4 +404,4 @@ export const faq = [
   }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-small-keyboards","title":"Best Small Keyboards"},{"href":"/guide/best-wireless-mechanical-keyboards","title":"Best Wireless Mechanical Keyboards"},{"href":"/guide/keyboard-size-chart","title":"Keyboard Size Chart"},{"href":"/guide/best-75-percent-keyboards","title":"Best 75% Keyboards"},{"href":"/guide/tkl-vs-full-size-keyboard","title":"TKL vs Full-Size Keyboard"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-small-keyboards","title":"Best Small Keyboards"},{"href":"/guide/best-wireless-mechanical-keyboards","title":"Best Wireless Mechanical Keyboards"},{"href":"/guide/keyboard-size-chart","title":"Keyboard Size Chart"},{"href":"/guide/best-75-percent-keyboards","title":"Best 75% Keyboards"},{"href":"/guide/tkl-vs-full-size-keyboard","title":"TKL vs Full-Size Keyboard"},{"href":"/guide/keyboard-switch-force-chart","title":"Keyboard Switch Force Chart"}];

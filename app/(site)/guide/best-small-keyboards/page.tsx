@@ -350,6 +350,7 @@ export default async function BestSmallKeyboardsPage() {
               { href: "/guide/best-small-keyboards-under-50", title: "Best Small Keyboards Under $50", label: "Budget" },
               { href: "/guide/best-small-keyboards-under-100", title: "Best Small Keyboards Under $100", label: "Budget" },
               { href: "/guide/keyboard-size-chart", title: "Keyboard Size Chart", label: "Reference" },
+              { href: "/guide/keyboard-switch-force-chart", title: "Keyboard Switch Force Chart", label: "Reference" },
               { href: "/guide/keycap-size-chart", title: "Keycap Size Chart", label: "Reference" },
               { href: "/guide/laptop-stands-small-desks", title: "Best Laptop Stands for Small Desks", label: "Desk Setup" },
               { href: "/guide/monitor-stands-small-desks", title: "Best Monitor Stands for Small Desks", label: "Desk Setup" },

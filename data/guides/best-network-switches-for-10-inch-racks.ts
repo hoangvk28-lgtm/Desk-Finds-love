@@ -302,4 +302,4 @@ export const faq = [
   { q: "Is there a solid middle-ground pick if the cheapest and priciest options don't fit?", a: "TP-Link TL-SG116 16-Port Gigabit Unmanaged Switch is aimed at buyers prioritizing 16 gigabit ports, qos + igmp snooping." }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-rackmount-network-switches","title":"8 Best Rackmount Network Switches in 2026"},{"href":"/guide/best-network-switches-for-homelabs","title":"8 Best Network Switches for Homelabs"},{"href":"/guide/best-mini-network-switches","title":"8 Best Mini Network Switches in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-rackmount-network-switches","title":"8 Best Rackmount Network Switches in 2026"},{"href":"/guide/best-network-switches-for-homelabs","title":"8 Best Network Switches for Homelabs"},{"href":"/guide/best-mini-network-switches","title":"8 Best Mini Network Switches in 2026"},{"href":"/guide/rack-unit-size-chart","title":"Rack Unit Size Chart"}];

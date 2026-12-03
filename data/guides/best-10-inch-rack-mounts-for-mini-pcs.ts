@@ -249,5 +249,9 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-mini-pc-mounts-for-home-labs", title: "Best Mini PC Mounts for Home Labs (2026)" },
   { href: "/guide/best-mini-pc-desk-mounts", title: "Best Mini PC Desk Mounts (2026)" },
-  { href: "/guide/best-mini-pc-mounts", title: "Best Mini PC Mounts (2026)" }
+  { href: "/guide/best-mini-pc-mounts", title: "Best Mini PC Mounts (2026)" },
+  {
+    "href": "/guide/rack-unit-size-chart",
+    "title": "Rack Unit Size Chart"
+  }
 ];

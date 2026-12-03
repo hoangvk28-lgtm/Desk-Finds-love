@@ -253,4 +253,4 @@ export const faq = [
   { "q": "Which product in this roundup earns the top overall recommendation?", a: "AxcessAbles 12U Network Rack with Wheels is aimed at buyers prioritizing 18\" usable depth, 1.5mm steel frame." }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-server-racks-for-home","title":"Best Server Racks for Home in 2026"},{"href":"/guide/best-server-racks","title":"Best Server Racks in 2026"},{"href":"/guide/best-server-racks-for-network","title":"Best Server Racks for Network in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-server-racks-for-home","title":"Best Server Racks for Home in 2026"},{"href":"/guide/best-server-racks","title":"Best Server Racks in 2026"},{"href":"/guide/best-server-racks-for-network","title":"Best Server Racks for Network in 2026"},{"href":"/guide/rack-unit-size-chart","title":"Rack Unit Size Chart"}];

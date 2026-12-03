@@ -262,4 +262,4 @@ export const faq = [
   }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers","title":"Best Label Printers in 2026"},{"href":"/guide/best-12mm-label-printers","title":"Best 12mm Label Printers in 2026"},{"href":"/guide/best-laser-label-printers","title":"Best Laser Label Printers in 2026"},{"href":"/guide/best-vial-label-printers","title":"Best Vial Label Printers in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-label-printers","title":"Best Label Printers in 2026"},{"href":"/guide/best-12mm-label-printers","title":"Best 12mm Label Printers in 2026"},{"href":"/guide/best-laser-label-printers","title":"Best Laser Label Printers in 2026"},{"href":"/guide/best-vial-label-printers","title":"Best Vial Label Printers in 2026"},{"href":"/guide/label-tape-size-chart","title":"Label Tape Size Chart"}];

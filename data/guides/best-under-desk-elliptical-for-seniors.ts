@@ -479,5 +479,9 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-under-desk-elliptical", title: "Best Under Desk Ellipticals (2026)" },
   { href: "/guide/best-under-desk-bike-pedal-exerciser", title: "Best Under Desk Bike Pedal Exercisers (2026)" },
-  { href: "/guide/best-rocking-footrests-under-desk", title: "Best Rocking Footrests Under Desk (2026)" }
+  { href: "/guide/best-rocking-footrests-under-desk", title: "Best Rocking Footrests Under Desk (2026)" },
+  {
+    "href": "/guide/best-pedal-exercisers-for-seniors",
+    "title": "Best Pedal Exercisers for Seniors"
+  }
 ];

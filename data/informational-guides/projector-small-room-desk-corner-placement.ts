@@ -127,5 +127,8 @@ export const relatedGuides = [
   },
   {
     "href": "/guide/clamp-power-strip-desk-edge-fit"
+  },
+  {
+    "href": "/guide/projector-throw-distance-chart"
   }
 ];

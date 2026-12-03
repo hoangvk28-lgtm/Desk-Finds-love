@@ -332,4 +332,4 @@ export const faq = [
   }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-portable-projectors","title":"Best Portable Projectors"},{"href":"/guide/best-mini-projectors","title":"Best Mini Projectors"},{"href":"/guide/best-projectors","title":"Best Projectors"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-portable-projectors","title":"Best Portable Projectors"},{"href":"/guide/best-mini-projectors","title":"Best Mini Projectors"},{"href":"/guide/best-projectors","title":"Best Projectors"},{"href":"/guide/projector-throw-distance-chart","title":"Projector Throw Distance Chart"}];

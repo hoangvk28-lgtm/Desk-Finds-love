@@ -181,5 +181,9 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-small-fireproof-and-waterproof-safes", title: "Best Small Fireproof and Waterproof Safes (2026)" },
   { href: "/guide/best-small-safes-for-documents", title: "Best Small Safes for Documents (2026)" },
-  { href: "/guide/best-small-safes", title: "Best Small Safes (2026)" }
+  { href: "/guide/best-small-safes", title: "Best Small Safes (2026)" },
+  {
+    "href": "/guide/safe-fire-rating-chart",
+    "title": "Safe Fire Rating Chart"
+  }
 ];

@@ -25,7 +25,7 @@ export const underDeskBikeDeskHeightCompatibilityGuide: Guide = {
     "standing-desk-height-chart",
     "desk-exercise-equipment-noise-explained",
     "under-desk-storage-options-explained"
-  ],
+  ,"best-quiet-under-desk-bikes"],
   faq: [
     {
       question: "Does an under-desk bike work with a standing desk set to standing height?",

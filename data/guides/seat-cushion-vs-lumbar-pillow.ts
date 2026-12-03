@@ -25,7 +25,7 @@ export const seatCushionVsLumbarPillowGuide: Guide = {
     "office-chair-size-chart",
     "how-to-measure-office-chair-fit",
     "mesh-vs-fabric-office-chair"
-  ],
+  ,"best-coccyx-seat-cushions","best-wedge-seat-cushions"],
   faq: [
     {
       question: "How do I know if my discomfort needs a seat cushion or a lumbar pillow?",

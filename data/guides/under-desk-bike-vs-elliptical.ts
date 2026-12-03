@@ -25,7 +25,7 @@ export const underDeskBikeVsEllipticalGuide: Guide = {
     "sit-stand-ratio-explained",
     "under-desk-storage-options-explained",
     "standing-desk-height-chart"
-  ],
+  ,"best-quiet-under-desk-bikes"],
   faq: [
     {
       question: "Can I actually type comfortably while using an under-desk bike?",

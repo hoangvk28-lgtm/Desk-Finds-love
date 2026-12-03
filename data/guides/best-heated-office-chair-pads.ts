@@ -388,5 +388,6 @@ export const relatedGuides = [
   {
     "href": "/guide/best-heated-neck-wraps-for-desk",
     "title": "Best Heated Neck Wraps for Desks"
-  }
+  },
+  { title: "Best Gel Seat Cushions", href: "/guide/best-gel-seat-cushions" }
 ];

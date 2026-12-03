@@ -476,5 +476,17 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-under-desk-elliptical", title: "Best Under Desk Ellipticals (2026)" },
   { href: "/guide/best-under-desk-elliptical-for-seniors", title: "Best Under Desk Ellipticals for Seniors (2026)" },
-  { href: "/guide/best-adjustable-under-desk-footrests", title: "Best Adjustable Under Desk Footrests (2026)" }
+  { href: "/guide/best-adjustable-under-desk-footrests", title: "Best Adjustable Under Desk Footrests (2026)" },
+  {
+    "href": "/guide/best-quiet-under-desk-bikes",
+    "title": "Best Quiet Under Desk Bikes"
+  },
+  {
+    "href": "/guide/best-folding-under-desk-bikes",
+    "title": "Best Folding Under Desk Bikes"
+  },
+  {
+    "href": "/guide/best-pedal-exercisers-for-seniors",
+    "title": "Best Pedal Exercisers for Seniors"
+  }
 ];

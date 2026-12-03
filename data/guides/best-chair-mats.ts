@@ -477,5 +477,9 @@ export const faq: FaqItem[] = [
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-chair-mat-for-carpet", title: "Best Chair Mat for Carpet (2026)" },
   { href: "/guide/best-chair-mats-for-carpet", title: "Best Chair Mats for Carpet, Commercial-Grade Picks (2026)" },
-  { href: "/guide/best-office-chair-under-100", title: "Best Office Chairs Under $100 (2026)" }
+  { href: "/guide/best-office-chair-under-100", title: "Best Office Chairs Under $100 (2026)" },
+  {
+    "href": "/guide/best-wedge-seat-cushions",
+    "title": "Best Wedge Seat Cushions"
+  }
 ];

@@ -241,5 +241,9 @@ export const faq = [
 
 export const relatedGuides: { href: string; title: string }[] = [
   { href: "/guide/best-seat-cushions-for-office-chair-under-25", title: "Best Seat Cushions for Office Chairs Under $25" },
-  { href: "/guide/best-office-chair-under-100", title: "Best Office Chairs Under $100" }
+  { href: "/guide/best-office-chair-under-100", title: "Best Office Chairs Under $100" },
+  {
+    "href": "/guide/best-memory-foam-seat-cushions",
+    "title": "Best Memory Foam Seat Cushions"
+  }
 ];

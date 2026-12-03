@@ -307,5 +307,8 @@ export const faq = [
 export const relatedGuides = [
   { title: "7 Best Headsets for Work: Budget to Premium", href: "/guide/best-headset-for-work" },
   { title: "Best Office Chair Under $100", href: "/guide/best-office-chair-under-100" },
-  { title: "Ergonomic Desk Setup Guide", href: "/guide/ergonomic-desk-setup" }
+  { title: "Ergonomic Desk Setup Guide", href: "/guide/ergonomic-desk-setup" },
+  { title: "Best Coccyx Seat Cushions", href: "/guide/best-coccyx-seat-cushions" },
+  { title: "Best Gel Seat Cushions", href: "/guide/best-gel-seat-cushions" },
+  { title: "Best Memory Foam Seat Cushions", href: "/guide/best-memory-foam-seat-cushions" }
 ];

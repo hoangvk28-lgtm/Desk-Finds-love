@@ -265,4 +265,4 @@ export const faq = [
   { "q": "If you only read one recommendation from this comparison, which pick is it?", a: "0.30 Cu Ft Small Home Safe with Fireproof Bag is aimed at buyers prioritizing 10.63\"x6.69\"x6.69\", 0.3 cu ft." }
 ];
 
-export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-fireproof-safes-for-cash","title":"Best Fireproof Safes for Cash in 2026"},{"href":"/guide/best-fireproof-safes","title":"Best Fireproof Safes in 2026"},{"href":"/guide/best-fireproof-safes-for-home","title":"Best Fireproof Safes for Home in 2026"}];
+export const relatedGuides: { href: string; title: string }[] = [{"href":"/guide/best-fireproof-safes-for-cash","title":"Best Fireproof Safes for Cash in 2026"},{"href":"/guide/best-fireproof-safes","title":"Best Fireproof Safes in 2026"},{"href":"/guide/best-fireproof-safes-for-home","title":"Best Fireproof Safes for Home in 2026"},{"href":"/guide/safe-fire-rating-chart","title":"Safe Fire Rating Chart"}];

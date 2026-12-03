@@ -381,5 +381,13 @@ export const relatedGuides = [
   {
     "href": "/guide/best-foot-warmers-for-office",
     "title": "Best Foot Warmers for Office"
+  },
+  {
+    "href": "/guide/best-heated-neck-wraps-for-desk",
+    "title": "Best Heated Neck Wraps for Desks"
+  },
+  {
+    "href": "/guide/best-heated-vests-for-office",
+    "title": "Best Heated Vests for the Office"
   }
 ];

@@ -454,6 +454,7 @@ export default async function BestDeskOrganizersPage() {
           <h2 className="text-xl font-bold text-ink mb-4 tracking-tight">Related Guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
+              { href: "/guide/best-100w-usb-c-charging-stations", title: "Best 100W USB-C Charging Stations", desc: "Stations with a real 100W port for a laptop" },
               { href: "/guide/best-charging-stations-for-desk", title: "Best Charging Stations for Desk", desc: "Full roundup including non-organizer picks" },
               { href: "/guide/best-small-desk-charging-stations", title: "Best Small Desk Charging Stations", desc: "Compact picks for tight spaces" },
               { href: "/guide/best-wireless-charging-stations-for-desk", title: "Best Wireless Charging Stations for Desk", desc: "Wireless-first setups" },

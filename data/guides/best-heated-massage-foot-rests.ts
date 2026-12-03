@@ -380,5 +380,9 @@ export const relatedGuides = [
   {
     "href": "/guide/best-foot-warmers-for-office",
     "title": "Best Foot Warmers for Office"
+  },
+  {
+    "href": "/guide/best-heated-socks",
+    "title": "Best Heated Socks for Cold Feet"
   }
 ];

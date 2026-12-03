@@ -437,5 +437,9 @@ export const relatedGuides = [
   {
     "href": "/guide/best-under-desk-foot-warmers",
     "title": "Best Under Desk Foot Warmers"
+  },
+  {
+    "href": "/guide/best-heated-vests-for-office",
+    "title": "Best Heated Vests for the Office"
   }
 ];

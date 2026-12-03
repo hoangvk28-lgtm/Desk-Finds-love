@@ -437,5 +437,13 @@ export const relatedGuides = [
   {
     "href": "/guide/best-heated-blankets-under-30",
     "title": "Best Heated Blankets Under $30"
+  },
+  {
+    "href": "/guide/best-heated-vests-for-office",
+    "title": "Best Heated Vests for the Office"
+  },
+  {
+    "href": "/guide/best-heated-neck-wraps-for-desk",
+    "title": "Best Heated Neck Wraps for Desks"
   }
 ];

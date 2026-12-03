@@ -408,5 +408,9 @@ export const relatedGuides = [
   {
     "href": "/guide/best-under-desk-foot-warmers",
     "title": "Best Under Desk Foot Warmers"
+  },
+  {
+    "href": "/guide/best-heated-socks",
+    "title": "Best Heated Socks for Cold Feet"
   }
 ];

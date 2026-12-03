@@ -579,6 +579,8 @@ export default async function BestChargingStationsForDeskPage() {
           <h2 className="text-xl font-bold text-ink mb-4 tracking-tight">Related Guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
+              { href: "/guide/best-100w-usb-c-charging-stations", title: "Best 100W USB-C Charging Stations", desc: "Why per-port wattage matters more than the number on the box" },
+              { href: "/guide/best-charging-stations-for-dorm-rooms", title: "Best Dorm Room Charging Stations", desc: "Joule ratings, certification and typical residence hall rules" },
               { href: "/guide/best-usb-hub-for-desk", title: "Best USB Hubs for Desk", desc: "Powered and bus-powered hubs for consolidating desk connections" },
               { href: "/guide/best-under-desk-cable-trays", title: "Best Under-Desk Cable Trays", desc: "Hide power strips and cables completely out of sight" },
               { href: "/guide/desk-setup-essentials", title: "Desk Setup Essentials", desc: "15 must-have items for any desk setup" },

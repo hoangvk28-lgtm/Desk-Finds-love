@@ -437,5 +437,9 @@ export const relatedGuides = [
   {
     "href": "/guide/best-small-electric-kettles",
     "title": "Best Small Electric Kettles"
+  },
+  {
+    "href": "/guide/best-heated-socks",
+    "title": "Best Heated Socks for Cold Feet"
   }
 ];

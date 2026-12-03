@@ -294,6 +294,7 @@ export default async function BedsideChargingPage() {
           <h2 className="text-xl font-bold text-ink mb-4 tracking-tight">Related Guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
+              { href: "/guide/best-charging-stations-for-dorm-rooms", title: "Best Dorm Room Charging Stations", desc: "Towers and docks that meet residence hall rules" },
               { href: "/guide/best-wireless-charging-stations-for-desk", title: "Best Wireless Charging Stations for Desk", desc: "Wireless chargers optimized for desk use" },
               { href: "/guide/best-charging-stations-for-desk", title: "Best Charging Stations for Desk", desc: "Full desk charging roundup" },
               { href: "/guide/best-charging-station-desk-organizers", title: "Best Charging Station Desk Organizers", desc: "Organizer + charger combos" },

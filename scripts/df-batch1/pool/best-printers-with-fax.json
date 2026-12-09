@@ -1,0 +1,120 @@
+{
+ "slug": "best-printers-with-fax",
+ "cluster": "compat printer",
+ "keyword": "all in one printer with fax",
+ "maxPrice": null,
+ "status": "ok",
+ "candidatesAfterFilter": 12,
+ "picks": [
+  {
+   "asin": "B0FP3LJ74G",
+   "brand": "Canon",
+   "price": 436,
+   "img": "https://m.media-amazon.com/images/I/31d5wmSRcAL._SL500_.jpg",
+   "title": "Canon Color imageCLASS MF753Cdw II - All-in-One Color Duplex Laser Printer | Wireless with Scanner, Copier, Fax, Auto Document Feeder, 3 Year Limited Warranty, Mobile Ready, 35 PPM",
+   "features": [
+    "Color, Wireless, Duplex 4-in-1: Print, scan, copy, fax."
+   ],
+   "usedIn": [
+    "best-color-laser-printers-for-home-offices",
+    "best-fast-printers-for-home-offices",
+    "best-monochrome-laser-printers-for-home-offices"
+   ]
+  },
+  {
+   "asin": "B0CPL9C83B",
+   "brand": "Brother",
+   "price": 279.99,
+   "img": "https://m.media-amazon.com/images/I/31mpr-6n8KL._SL500_.jpg",
+   "title": "Brother MFC-L2820DW Wireless Compact Monochrome All-in-One Laser Printer with Copy, Scan and Fax, Duplex, Black & White | Includes Refresh Subscription Trial(1), Works with Alexa",
+   "features": [
+    "BEST FOR SMALL OFFICES – Combining space-saving efficiency and premium monochrome (black & white) print quality with affordability, the Brother MFC-L2820DW delivers dynamic laser print, copy, scan, and fax multi-function",
+    "EFFICIENT PRINTING & SCANNING – Produces black & white documents quickly with print speeds up to 36 ppm(2) and scan speeds up to 23.6/7.9 ipm(3) (bk/cl). A 50-page auto document feeder(4) allows for convenient, time savi",
+    "FLEXIBLE CONNECTION OPTIONS – Securely connect to multiple devices with built-in dual-band wireless (2.4GHz / 5GHz), Ethernet, or connect locally to a single computer via USB interface",
+    "2.7\" TOUCHSCREEN – The intuitive 2.7” touchscreen enables effortless navigation with the added ability to print-from and scan-to popular Cloud-based apps such as Google Drive, Dropbox, Evernote, OneNote, and more(5)",
+    "BROTHER MOBILE CONNECT APP – Print, scan, and manage your wireless printer anytime, from almost anywhere from your mobile device. Order Brother Genuine Supplies, track toner usage, and complete more work on-the-go(6)"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B09P45LR5T",
+   "brand": "Epson",
+   "price": 199.99,
+   "img": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
+   "title": "Epson EcoTank ET-4800 Wireless Color All-in-One Supertank Printer | Cartridge-free print, scan, copy, fax; up to 10 ppm, ADF, Ethernet; ideal for home and small offices",
+   "features": [
+    "INNOVATIVE CARTRIDGE-FREE PRINTING — High-capacity ink tanks mean no more dealing with lots of tiny ink cartridges; Epson’s exclusive EcoFit ink bottles make filling easy to keep you using this home office printer for lo",
+    "CLEAR AND VIBRANT PRINT QUALITY ― Create memorable prints and projects; Unique Micro Piezo Heat-Free Technology allows wireless color printer to produce sharp text and impressive color photos and graphics on virtually an",
+    "ZERO CARTRIDGE WASTE — By using an Epson EcoTank printer you can help reduce the amount of cartridge waste ending up in landfills",
+    "BUILT IN SCANNER AND COPIER ― All-In-One Epson EcoTank is more than a printer; High-resolution flatbed scanner and color display come together for easy document copying and navigation; Boost productivity with this printe",
+    "LESS FREQUENT INK REPLACEMENT — Replacement ink bottles don't have to be changed nearly as often as ink cartridges¹; Printer, scanner and copier lets you print up to 4,500 pages black/7,500 color² extra"
+   ],
+   "usedIn": [
+    "best-color-laser-printers-for-home-offices",
+    "best-fast-printers-for-home-offices",
+    "best-ink-tank-printers-for-home-offices"
+   ],
+   "prior": {
+    "guide": "best-photo-printers-for-home-use",
+    "text": "Calculated ink and photo paper cost together, since photo paper alone typically runs this comparison's price range a sheet before ink, and cartridge versus ink-tank systems change the math significantly."
+   }
+  },
+  {
+   "asin": "B0GMKNH4LB",
+   "brand": "HP",
+   "price": 109.99,
+   "img": "https://m.media-amazon.com/images/I/41wB59XRGWL._SL500_.jpg",
+   "title": "HP Envy 6555 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, Duplex Printing Best-for-Home, 3 Month Trial of Instant Ink Included, AI-Capable (C2XR6A) Portobello",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The Envy 6555 is perfect for homes printing everyday high-quality color documents like homework and borderless photos. Print speeds up to 10 ppm black, 7 ppm color.",
+    "3 MONTH TRIAL OF INSTANT INK – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink. After 3 months, a monthly fee applies unless canc",
+    "KEY FEATURES – Color print, copy and scan, plus auto 2-sided printing, a 35-sheet auto document feeder and a 100-sheet input tray",
+    "HP'S MOST INTUITIVE COLOR TOUCHSCREEN – Smoothly navigate your printer with the easy-to-use 2.4\" touchscreen",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0GPFHCYK7",
+   "brand": "HP",
+   "price": 109.99,
+   "img": "https://m.media-amazon.com/images/I/41MuruhvCqL._SL500_.jpg",
+   "title": "HP OfficeJet Pro 8125 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, ADF, Duplex Printing Best-for-Home Office, 3 Month Trial of Instant Ink Included, AI-Capable (C2V",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The OfficeJet Pro 8125 is perfect for home offices printing professional-quality color documents like business documents, reports, presentations and flyers. Print speeds up to ",
+    "3 MONTH TRIAL OF INSTANT INK INCLUDED – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink; after 3 months, a monthly fee applies un",
+    "KEY FEATURES – Fast color printing, scan, copy, auto 2-sided printing, auto document feeder, and a 225-sheet input tray",
+    "2.7-INCH TOUCHSCREEN – Quickly navigate your printer with a large color touchscreen and a phone-like user interface",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": [
+    "best-all-in-one-printers-for-home-use",
+    "best-color-laser-printers-for-home-offices",
+    "best-duplex-printers-for-home-offices"
+   ],
+   "prior": {
+    "guide": "best-all-in-one-printers-for-home-use",
+    "text": "Weighed how many of the 4 core all-in-one functions, print, scan, copy, and fax, each pick actually delivers versus how many a typical home buyer will use, to flag when a fuller feature set is worth the extra cost."
+   }
+  },
+  {
+   "asin": "B09CDXC13T",
+   "brand": "Canon",
+   "price": 79.99,
+   "img": "https://m.media-amazon.com/images/I/31nVDhGd67L._SL500_.jpg",
+   "title": "Canon PIXMA TR4720 All-in-One Wireless Printer Home use, with Auto Document Feeder, Mobile Printing and Built-in Fax, White",
+   "features": [
+    "PRINT, COPY, SCAN, FAX: The PIXMA TR4720 is a true 4-in-1 printer that is compact, versatile and easy-to-use",
+    "EASY SETUP: Enjoy simple setup through the Canon PRINT Inkjet/SELPHY app[1].",
+    "EASY TO INSTALL: Designed for easy ink cartridge installation and replacement.",
+    "FRONT PAPER TRAY: A fast and easy to load front paper tray with 100 sheet plain paper capacity.",
+    "QUALITY DOCUMENTS AND PHOTOS: Produce quality documents, photos and boarderless[11] prints up to 8.5\" x 11\""
+   ],
+   "usedIn": [
+    "best-compact-printers-for-small-desks",
+    "best-easy-to-use-printers",
+    "best-printers-for-college-students"
+   ]
+  }
+ ]
+}

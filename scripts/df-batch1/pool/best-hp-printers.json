@@ -1,0 +1,101 @@
+{
+ "slug": "best-hp-printers",
+ "cluster": "brand printer",
+ "keyword": "hp printer home",
+ "maxPrice": null,
+ "status": "ok",
+ "candidatesAfterFilter": 5,
+ "picks": [
+  {
+   "asin": "B0GPFHT67M",
+   "brand": "HP",
+   "price": 159.99,
+   "img": "https://m.media-amazon.com/images/I/41-4onzhTRL._SL500_.jpg",
+   "title": "HP OfficeJet Pro 8135 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, Fax, ADF, Duplex Printing Best-for-Home-Office, 3 Month Trial of Instant Ink Included, AI-Capable",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The OfficeJet Pro 8135 is perfect for home offices printing professional-quality color documents like business documents, reports, presentations and flyers. Print speeds up to ",
+    "3 MONTH TRIAL OF INSTANT INK INCLUDED – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink; after 3 months, a monthly fee applies un",
+    "KEY FEATURES – Fast color printing, scan, copy, fax, auto 2-sided printing, auto document feeder, and a 225-sheet input tray",
+    "2.7-INCH TOUCHSCREEN – Quickly navigate your printer with a large color touchscreen and a phone-like user interface",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0FDL1LS3B",
+   "brand": "HP",
+   "price": 149.89,
+   "img": "https://m.media-amazon.com/images/I/41ZqELCvC+L._SL500_.jpg",
+   "title": "HP Envy Photo 7975 Wireless Color Inkjet Photo Printer, Print, scan, Copy, Easy Setup, Mobile Printing, Best-for-Home, 3 Month Instant Ink Trial Included, AI-Enabled (B63K3A)",
+   "features": [
+    "From America's most trusted printer brand, the HP Envy Photo 7975 is a premium multi-purpose home printer with everything families need to learn, work, and create. Loaded with features to print high-quality photos, homew",
+    "PERFECT FOR HOME - The HP Envy Photo 7975 is great for printing documents, high-quality true-to-screen borderless photos, creative projects and more. Print speeds up to 10 pages per minute color, 15 pages per minute blac",
+    "3 MONTHS OF INK INCLUDED - Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out. After 3 months, a monthly fee applies unless cancelled",
+    "KEY FEATURES - Print, copy, scan, automatic 2-sided printing, advanced photo features, separate photo tray, auto document feeder, mobile and wireless printing.",
+    "EFFORTLESS PRINTING - Smoothly navigate printing with a large intuitive printer color touchscreen."
+   ],
+   "usedIn": [
+    "best-photo-printers-for-home-use"
+   ]
+  },
+  {
+   "asin": "B0GMKNH4LB",
+   "brand": "HP",
+   "price": 109.99,
+   "img": "https://m.media-amazon.com/images/I/41wB59XRGWL._SL500_.jpg",
+   "title": "HP Envy 6555 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, Duplex Printing Best-for-Home, 3 Month Trial of Instant Ink Included, AI-Capable (C2XR6A) Portobello",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The Envy 6555 is perfect for homes printing everyday high-quality color documents like homework and borderless photos. Print speeds up to 10 ppm black, 7 ppm color.",
+    "3 MONTH TRIAL OF INSTANT INK – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink. After 3 months, a monthly fee applies unless canc",
+    "KEY FEATURES – Color print, copy and scan, plus auto 2-sided printing, a 35-sheet auto document feeder and a 100-sheet input tray",
+    "HP'S MOST INTUITIVE COLOR TOUCHSCREEN – Smoothly navigate your printer with the easy-to-use 2.4\" touchscreen",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0GPFHCYK7",
+   "brand": "HP",
+   "price": 109.99,
+   "img": "https://m.media-amazon.com/images/I/41MuruhvCqL._SL500_.jpg",
+   "title": "HP OfficeJet Pro 8125 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, ADF, Duplex Printing Best-for-Home Office, 3 Month Trial of Instant Ink Included, AI-Capable (C2V",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The OfficeJet Pro 8125 is perfect for home offices printing professional-quality color documents like business documents, reports, presentations and flyers. Print speeds up to ",
+    "3 MONTH TRIAL OF INSTANT INK INCLUDED – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink; after 3 months, a monthly fee applies un",
+    "KEY FEATURES – Fast color printing, scan, copy, auto 2-sided printing, auto document feeder, and a 225-sheet input tray",
+    "2.7-INCH TOUCHSCREEN – Quickly navigate your printer with a large color touchscreen and a phone-like user interface",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": [
+    "best-all-in-one-printers-for-home-use",
+    "best-color-laser-printers-for-home-offices",
+    "best-duplex-printers-for-home-offices"
+   ],
+   "prior": {
+    "guide": "best-all-in-one-printers-for-home-use",
+    "text": "Weighed how many of the 4 core all-in-one functions, print, scan, copy, and fax, each pick actually delivers versus how many a typical home buyer will use, to flag when a fuller feature set is worth the extra cost."
+   }
+  },
+  {
+   "asin": "B0GMKRR64P",
+   "brand": "HP",
+   "price": 89.99,
+   "img": "https://m.media-amazon.com/images/I/41Wfr8noQUL._SL500_.jpg",
+   "title": "HP Envy 6155 Wireless All-in-One Color Inkjet Printer, Print, Scan, Copy, Duplex Printing Best-for-Home, 3 Month Trial of Instant Ink Included, AI-Capable (C2WR7A) Portobello",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – The Envy 6155 is perfect for homes printing everyday high-quality color documents like homework and borderless photos. Print speeds up to 10 ppm black, 7 ppm color.",
+    "3 MONTH TRIAL OF INSTANT INK – Subscribe to the Instant Ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink. After 3 months, a monthly fee applies unless canc",
+    "KEY FEATURES – Color print, copy and scan, plus auto 2-sided printing and a 100-sheet input tray",
+    "HP'S MOST INTUITIVE COLOR TOUCHSCREEN – Smoothly navigate your printer with the easy-to-use 2.4\" touchscreen",
+    "WIRELESS PRINTING – Stay connected with our most reliable dual-band Wi-Fi, which automatically detects and resolves connection issues"
+   ],
+   "usedIn": [
+    "best-hp-label-printers"
+   ],
+   "prior": {
+    "guide": "best-hp-label-printers",
+    "text": "HP Envy 6155 Wireless All-in-One Color Inkjet Printer is the priciest pick in this lineup. The envy 6155 is perfect for homes printing everyday high-quality color documents like homework and borderless photos. Subscribe to the instant ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink.\n\nHeld up against Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin, both cover the basics equally well, what actually separates them is color print, copy and scan, plus auto 2-sided printing and a 100-sheet input tray.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story."
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "best-printers-for-linux",
+ "cluster": "compat printer",
+ "keyword": "printer linux compatible",
+ "maxPrice": null,
+ "status": "ok",
+ "candidatesAfterFilter": 6,
+ "picks": [
+  {
+   "asin": "B09MSPNYQ2",
+   "brand": "HP",
+   "price": 169,
+   "img": "https://m.media-amazon.com/images/I/21FkIhowuNL._SL500_.jpg",
+   "title": "HP Laserjet MFP M140w Wireless Black & White Printer, Print, scan, Copy, Fast speeds, Easy Setup, Mobile Printing, Best-for-Small Teams",
+   "features": [
+    "FROM AMERICA'S MOST TRUSTED PRINTER BRAND – Perfect for small teams printing, scanning and copying professional-quality black & white documents and reports. Perfect for 1-3 people",
+    "WORLD'S SMALLEST LASER IN ITS CLASS – Precision laser printing, scanning, and copying that fits anywhere",
+    "FAST PRINT SPEEDS – Up to 21 black-and-white pages per minute single-sided",
+    "WIRELESS WITH SELF-RESET – Helps you stay connected",
+    "EASILY COPY ID CARDS AND MORE – Copy both sides of ID cards or other small-size documents onto the same side of one sheet of paper"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B09TRZLPXP",
+   "brand": "Canon",
+   "price": 149,
+   "img": "https://m.media-amazon.com/images/I/319DqCyLa3L._SL500_.jpg",
+   "title": "Canon PIXMA TR8620a - All-in-One Printer Home Office|Copier|Scanner|Fax|Auto Document Feeder | Photo, Document | Airprint (R), Android, Black, Works with Alexa",
+   "features": [
+    "Never run out of ink. Connect your printer to Alexa and receive notifications when you’re running low. Alexa can even place a smart reorder from Amazon on your behalf, if you enroll in smart reorders",
+    "Enrolling in Smart Reorders with Alexa ensures that you never have too much or too little ink supplies. No subscription needed.",
+    "Wireless 4-in-1 (Print | Copy | Scan | Fax)",
+    "15 / 10 ipm Print Speed",
+    "200 Sheet Capacity (100 Cassette, 100 Rear Feed)"
+   ],
+   "usedIn": [
+    "best-all-in-one-printers-for-home-use",
+    "best-color-laser-printers-for-home-offices",
+    "best-duplex-printers-for-home-offices"
+   ],
+   "prior": {
+    "guide": "best-color-laser-printers-for-home-offices",
+    "text": "Verified each product's actual engine from its specs rather than assuming 'color printer' meant laser, and labeled ink-tank and cartridge inkjets clearly instead of blending them into the color laser category."
+   }
+  },
+  {
+   "asin": "B0CPD9QPXW",
+   "brand": "Volcora",
+   "price": 105.95,
+   "img": "https://m.media-amazon.com/images/I/41gXIOb7EEL._SL500_.jpg",
+   "title": "Volcora Thermal Receipt Printer, 80mm POS Printer w/Auto Cutter, USB/WiFi Interface for Windows/MAC/Linux, ESC/POS Command Support Cash Drawer, High Speed Kitchen Printer, Wall Mou",
+   "features": [
+    "Compatibility Information: Please ensure that our receipt printer is compatible with your device.The Ethernet interface supports Windows, Mac OS, Linux, VirtualCom, Android, RaspberryPi and iOS. But the USB interface cou",
+    "Fast Printing & Auto Cutter: This high-efficiency thermal receipt printer boasts a maximum printing speed of 260mm/s, ensuring quick and efficient printing without any paper jams. The automatic cutter is designed to hand",
+    "USB & WiFi Connectivity: The receipt printer supports USB and WiFi connections, as well as RJ11 cash register drawer ports, and supports wired and flexible wireless printing configurations. It presents clear and sharp ou",
+    "Wall Mount Option: The kitchen printer has a wall mount option with two hanging holes at the bottom, allowing it to easily fit into any space. This USB receipt printer is an excellent choice for various establishments su",
+    "Customer Service in the United States: Our team of customer support based in the United States is ready to help you with any problems you may have regarding the integration of the direct thermal printer. Whether you requ"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0C9QLPSFS",
+   "brand": "Rongta",
+   "price": 89.99,
+   "img": "https://m.media-amazon.com/images/I/31mI2edHHbL._SL500_.jpg",
+   "title": "Rongta Thermal Receipt Printer, 80mm Receipt Printers, Thermal Pos Printer | Receipts Printer with Auto CutterSupport Cash Drawer,USB Serial Ethernet Support ESC/POS, Compatible wi",
+   "features": [
+    "【Auto Cutter】The thermal receipt printer high efficiency with auto cutter and the fastest printing speed--300mm/sec. Easy for paper installation, Easy maintenance, and excellent structure.Plug and play USB PORT, easy to ",
+    "【Wall Hanging Design】 Kitchen printer with two hanging holes on the bottom support wall mount hanging. Easy to use, save the place. With auto cutter and compatible with several operating systems. Print width:79.5±0.5mm; ",
+    "【Wide Compatibility&Reasonable Design】Desktop or wall-mounted type for option, lets you use every space more rationally. The humanized auto-cutter, the receipt will not fall to the ground after printing. One-button open ",
+    "【Most Cost-effective】Support cash drawer driving, compatible ESC/POS print commands. The network receipt printer do not need ribbon/ink cartridge, low operating cost. The printer has the function of overheating protectio",
+    "【Buy with Confidence】 Rongta is a brand that is dedicated to offering the high quality products and good shopping experience for the customer. The receipt printer is not compatible with Grubhub/Doordash/Square/chrombook"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B08V4H7T47",
+   "brand": "Rongta",
+   "price": 89.99,
+   "img": "https://m.media-amazon.com/images/I/41GZk1ndnQL._SL500_.jpg",
+   "title": "Rongta POS Printer, 80mm USB Thermal Receipt Printer,Black | Restaurant Kitchen Printer with Auto Cutter Support Cash Drawer,USB Serial Ethernet Interface for Windows/Mac/Linux (RP",
+   "features": [
+    "【Fast Printing & Auto Cutter】The pos printer high efficiency with auto cutter and printing speed--250mm/sec. Easy for paper installation, easy maintenance, easy to use.Three Interface ports：USB+ LAN + SERIAL PORT.DO NOT-",
+    "【Wall Hanging Design】 Kitchen printer with two hanging holes on the bottom support wall mount hanging. Easy to use, save the place. With auto cutter and compatible with several operating systems. Print width:79.5±0.5mm; ",
+    "【Wide Compatibility&Reasonable Design】Desktop or wall-mounted type for option, lets you use every space more rationally. The humanized auto-cutter, the receipt will not fall to the ground after printing. One-button open ",
+    "【Most Cost-effective】Support cash drawer driving, compatible ESC/POS print commands.Do not need ribbon/ink cartridge, low operating cost. The printer has the function of overheating protection, long service life. Printin",
+    "【Buy with Confidence】 Rongta is a brand that is dedicated to offering the highest quality products and good shopping experience for the customer. Warm tips:The receipt printer is not compatible with Ubereats/Grubhub/Door"
+   ],
+   "usedIn": [
+    "best-receipt-printers-for-small-businesses"
+   ]
+  },
+  {
+   "asin": "B0D2Q1PHP4",
+   "brand": "NetumScan",
+   "price": 58.99,
+   "img": "https://m.media-amazon.com/images/I/31boGQCEFZL._SL500_.jpg",
+   "title": "NetumScan USB POS Receipt Printer, 80mm Thermal Receipt Printer with Auto Cutter Cash Drawer, 300mm/s, Support Windows/Mac/Linux, Restaurant Kitchen Printer for ESC/POS(Only USB In",
+   "features": [
+    "Note: Not compatible with Square POS/IOS/Uber Eats/Clover/Postmates/Shopify/Lightspeed & iPhone, iPad, Android phones and Android tablets. Please confirm compatibility with your system before purchasing.",
+    "【User-Friendly Design】This 80mm receipt printer has USB ports to suit different needs. It also has an auto cutter that prevents the receipt from falling to the ground after printing. It has an overheating protection func",
+    "【Wall Mount Option】This POS receipt printer has two hanging holes at the bottom that allow you to hang it on the wall, saving you space and making it more convenient. It is an ideal choice for receipt printing in large s",
+    "【High-Speed & Easy Printing】Equipped with an advanced thermal print head and auto cutter, this USB desktop receipt printer delivers blazing-fast print speeds up to 300mm/s. No ink or ribbons needed. Features a large pape",
+    "【One-Stop Service】We provide you with a receipt printer installation video and printer precautions to help you set up and use the printer smoothly. If you have any questions or issues, please feel free to contact us and "
+   ],
+   "usedIn": []
+  }
+ ]
+}

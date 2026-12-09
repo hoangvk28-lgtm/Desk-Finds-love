@@ -1,0 +1,300 @@
+{
+ "clusters": {
+  "brand printer": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "printer|all-in-one|laserjet|deskjet|pixma|ecotank|megatank",
+   "ban": "ink cartridge|toner|cartridge only|refill|paper\\b|cable|stand|cover|label|3d|photo paper|refurbish|renewed|replacement|sticker"
+  },
+  "compat printer": {
+   "q": [
+    "{kw}",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "must": "printer|all-in-one|laserjet|deskjet|pixma|ecotank|megatank",
+   "ban": "ink cartridge|toner|cartridge only|refill|paper\\b|cable|stand|cover|label|3d|photo paper|refurbish|renewed|replacement|sticker"
+  },
+  "heated": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "heat|warm",
+   "ban": "replacement|battery only|refurbish|charger only"
+  },
+  "keyboard": {
+   "q": [
+    "{kw}",
+    "compact wireless keyboard"
+   ],
+   "must": "keyboard",
+   "ban": "case\\b|cover\\b|skin|keycap|wrist rest only|stand|refurbish|renewed"
+  }
+ },
+ "guides": [
+  {
+   "slug": "best-hp-printers",
+   "cluster": "brand printer",
+   "keyword": "hp printer home",
+   "queries": [
+    "hp printer home"
+   ],
+   "req": "\\bHP\\b",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-hp-laserjet-printers",
+   "cluster": "brand printer",
+   "keyword": "hp laserjet printer",
+   "queries": [
+    "hp laserjet printer"
+   ],
+   "req": "laserjet",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-hp-deskjet-printers",
+   "cluster": "brand printer",
+   "keyword": "hp deskjet printer",
+   "queries": [
+    "hp deskjet printer"
+   ],
+   "req": "deskjet",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-canon-printers",
+   "cluster": "brand printer",
+   "keyword": "canon printer home",
+   "queries": [
+    "canon printer home"
+   ],
+   "req": "canon",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-canon-pixma-printers",
+   "cluster": "brand printer",
+   "keyword": "canon pixma printer",
+   "queries": [
+    "canon pixma printer"
+   ],
+   "req": "pixma",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-epson-printers",
+   "cluster": "brand printer",
+   "keyword": "epson printer home",
+   "queries": [
+    "epson printer home"
+   ],
+   "req": "epson",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-epson-ecotank-printers",
+   "cluster": "brand printer",
+   "keyword": "epson ecotank printer",
+   "queries": [
+    "epson ecotank printer"
+   ],
+   "req": "ecotank",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-brother-printers",
+   "cluster": "brand printer",
+   "keyword": "brother printer home office",
+   "queries": [
+    "brother printer home office"
+   ],
+   "req": "brother",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-brother-laser-printers",
+   "cluster": "brand printer",
+   "keyword": "brother laser printer",
+   "queries": [
+    "brother laser printer"
+   ],
+   "req": "brother",
+   "brand": 1,
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-for-android-phones",
+   "cluster": "compat printer",
+   "keyword": "printer for android phone",
+   "queries": [
+    "printer for android phone",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "android|mopria|wireless|wi-?fi",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-for-windows-10",
+   "cluster": "compat printer",
+   "keyword": "printer for windows 10",
+   "queries": [
+    "printer for windows 10",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "windows|usb|wireless",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-for-linux",
+   "cluster": "compat printer",
+   "keyword": "printer linux compatible",
+   "queries": [
+    "printer linux compatible",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "linux|ipp|airprint|mopria|postscript|pcl",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-without-hp-accounts",
+   "cluster": "compat printer",
+   "keyword": "printer without account no subscription",
+   "queries": [
+    "printer without account no subscription",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "usb|wi-?fi|wireless",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-that-work-with-generic-ink",
+   "cluster": "compat printer",
+   "keyword": "printer compatible generic ink refillable",
+   "queries": [
+    "printer compatible generic ink refillable",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "ink|tank|toner",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-with-ethernet",
+   "cluster": "compat printer",
+   "keyword": "printer with ethernet port",
+   "queries": [
+    "printer with ethernet port",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "ethernet|lan|network",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-printers-with-fax",
+   "cluster": "compat printer",
+   "keyword": "all in one printer with fax",
+   "queries": [
+    "all in one printer with fax",
+    "wireless all-in-one printer home",
+    "laser printer home office"
+   ],
+   "req": "fax",
+   "minPrice": 50
+  },
+  {
+   "slug": "best-rechargeable-hand-warmers",
+   "cluster": "heated",
+   "keyword": "rechargeable hand warmer",
+   "queries": [
+    "rechargeable hand warmer"
+   ]
+  },
+  {
+   "slug": "best-heated-fingerless-gloves",
+   "cluster": "heated",
+   "keyword": "heated fingerless gloves",
+   "queries": [
+    "heated fingerless gloves"
+   ],
+   "req": "glove|mitten"
+  },
+  {
+   "slug": "best-heated-lap-pads",
+   "cluster": "heated",
+   "keyword": "heated lap pad blanket",
+   "queries": [
+    "heated lap pad blanket"
+   ],
+   "req": "lap|pad|throw|blanket"
+  },
+  {
+   "slug": "best-heated-slippers",
+   "cluster": "heated",
+   "keyword": "heated slippers usb",
+   "queries": [
+    "heated slippers usb"
+   ],
+   "req": "slipper|shoe|bootie"
+  },
+  {
+   "slug": "best-heated-scarves",
+   "cluster": "heated",
+   "keyword": "heated scarf rechargeable",
+   "queries": [
+    "heated scarf rechargeable"
+   ],
+   "req": "scarf|neck"
+  },
+  {
+   "slug": "best-heated-blankets-with-auto-shut-off",
+   "cluster": "heated",
+   "keyword": "heated blanket auto shut off",
+   "queries": [
+    "heated blanket auto shut off"
+   ],
+   "req": "auto|shut|timer"
+  },
+  {
+   "slug": "best-small-keyboards-for-ipad",
+   "cluster": "keyboard",
+   "keyword": "small bluetooth keyboard for ipad",
+   "queries": [
+    "small bluetooth keyboard for ipad"
+   ],
+   "req": "ipad|ios|bluetooth"
+  },
+  {
+   "slug": "best-small-keyboards-for-chromebook",
+   "cluster": "keyboard",
+   "keyword": "small keyboard chromebook",
+   "queries": [
+    "small keyboard chromebook"
+   ],
+   "req": "chrome|bluetooth|usb"
+  },
+  {
+   "slug": "best-large-print-keyboards",
+   "cluster": "keyboard",
+   "keyword": "large print keyboard",
+   "queries": [
+    "large print keyboard"
+   ],
+   "req": "large print|large letter|big letter|high contrast"
+  }
+ ]
+}

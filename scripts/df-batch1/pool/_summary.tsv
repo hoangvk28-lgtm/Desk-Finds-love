@@ -1,0 +1,26 @@
+slug	status	picks	filtered	fresh	reused	minPrice	maxPrice
+best-hp-printers	ok	5	5	2	3	89.99	159.99
+best-hp-laserjet-printers	ok	6	6	6	0	169	859
+best-hp-deskjet-printers	THIN	0	0	0	0		
+best-canon-printers	ok	5	5	1	4	57	149
+best-canon-pixma-printers	ok	6	7	2	4	57	206.31
+best-epson-printers	ok	6	6	4	2	59.99	459
+best-epson-ecotank-printers	ok	6	6	4	2	199.99	555.02
+best-brother-printers	ok	6	8	4	2	129.99	299
+best-brother-laser-printers	ok	6	7	4	2	139.99	569.98
+best-printers-for-android-phones	ok	6	20	6	0	66.99	169.99
+best-printers-for-windows-10	ok	6	14	2	4	89.99	462.18
+best-printers-for-linux	ok	6	6	4	2	58.99	169
+best-printers-without-hp-accounts	ok	6	13	3	3	109.99	436
+best-printers-that-work-with-generic-ink	ok	6	10	2	4	89.99	239.99
+best-printers-with-ethernet	ok	6	8	3	3	65	298.9
+best-printers-with-fax	ok	6	12	2	4	79.99	436
+best-rechargeable-hand-warmers	ok	6	10	6	0	9.99	19.99
+best-heated-fingerless-gloves	ok	6	9	5	1	19.99	39.99
+best-heated-lap-pads	ok	6	10	6	0	16.91	42.99
+best-heated-slippers	ok	6	10	6	0	19.89	79.99
+best-heated-scarves	ok	6	10	6	0	18.99	39.99
+best-heated-blankets-with-auto-shut-off	ok	6	10	4	2	28.49	39.99
+best-small-keyboards-for-ipad	ok	6	8	3	3	7.99	18.99
+best-small-keyboards-for-chromebook	ok	6	9	5	1	10.68	23.99
+best-large-print-keyboards	ok	6	6	6	0	21.99	35.99

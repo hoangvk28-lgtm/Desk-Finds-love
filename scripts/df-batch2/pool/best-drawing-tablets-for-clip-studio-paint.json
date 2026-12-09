@@ -1,0 +1,33 @@
+{
+ "slug": "best-drawing-tablets-for-clip-studio-paint",
+ "cluster": "tablet",
+ "keyword": "drawing tablet clip studio paint",
+ "maxPrice": null,
+ "status": "THIN",
+ "candidatesAfterFilter": 1,
+ "picks": [
+  {
+   "asin": "B0FQJDRFFG",
+   "brand": "XP-Pen",
+   "price": 189.99,
+   "img": "https://m.media-amazon.com/images/I/41SNgdgYK9L._SL500_.jpg",
+   "title": "XPPen Artist 12 3rd 11.9\" Drawing Tablet with Screen, 16K, X4 Pen, AG Glass | AG Etched Glass, Dial Wheel, 8 Keys for Digital Art, Animation, Mac, PC, Android, Chromebook, Linux, D",
+   "features": [
+    "Ultra-Portable with Revolutionary X-Dial Wheels: Weighing only 1.58 lb with an 11.9\" portable screen, XP Pen drawing tablet features dual X-Dial wheels that instantly adjust brush size and canvas zoom, saving 40% operati",
+    "Eye-Care Paper-Feel Display: AG etched glass provides paper-like texture, reducing 85% glare and resisting fingerprints. Full lamination technology ensures the pen tip closely follows the cursor with nearly zero parallax",
+    "Magnetic X4 Pen with 16K Precision: The X4 chip drawing pen features 16,384 pressure levels and 60-degree tilt support, with 2g initial pressure perfect for feather-detail illustrations on your drawing tablet. 50% faster",
+    "Pro Color Accuracy with Factory Calibration: This drawing tablet with screen delivers 1920x1080 Full HD resolution with 99% sRGB and ΔE<1.5 color accuracy displaying 16.7 million colors. Factory pre-calibrated with OSD m",
+    "Certified Universal Compatibility: This art tablet guarantees flawless performance across all major platforms: Windows 7 or later, macOS 10.13 or later, Android 10.0 or later, ChromeOS 88 or later, Linux, and Windows ARM"
+   ],
+   "usedIn": [
+    "best-drawing-tablets-for-professionals",
+    "best-drawing-tablets-under-200",
+    "best-drawing-tablets-under-300"
+   ],
+   "prior": {
+    "guide": "best-drawing-tablets-for-professionals",
+    "text": "At just 1.58 pounds with a 33% narrower bezel than prior generations, the Artist 12 3rd genuinely maximizes drawing area for its footprint. Dual X-Dial wheels adjust brush size and canvas zoom simultaneously, claimed to save 40% operation time over single-dial designs.\n\nThe X4 chip pen delivers 16,384 pressure levels with 2g initial pressure and a claimed 50% faster response than prior generations, including 10 replacement nibs with magnetic attachment to prevent loss. AG-etched glass cuts 85% of glare, and factory pre-calibration targets 99% sRGB with Delta-E under 1.5 color accuracy."
+   }
+  }
+ ]
+}

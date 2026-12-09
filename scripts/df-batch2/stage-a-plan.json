@@ -1,0 +1,290 @@
+{
+ "clusters": {
+  "notebook": {
+   "q": [
+    "{kw}",
+    "digital notebook e-ink",
+    "e ink writing tablet note taking"
+   ],
+   "must": "notebook|note|e-?ink|writing tablet|paper tablet|remarkable|boox|supernote|scribe",
+   "ban": "case\\b|cover\\b|folio|sleeve|screen protector|pen tips|nib|refill|lcd writing tablet|kids|doodle|refurbish|renewed"
+  },
+  "extender": {
+   "q": [
+    "{kw}",
+    "laptop screen extender"
+   ],
+   "must": "extender|portable monitor|screen",
+   "ban": "cable only|case\\b|refurbish|renewed"
+  },
+  "dock": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "dock|hub",
+   "ban": "refurbish|renewed|cable only"
+  },
+  "tablet": {
+   "q": [
+    "{kw}",
+    "drawing tablet"
+   ],
+   "must": "tablet|display",
+   "ban": "glove|case\\b|cover\\b|nib|stand only|screen protector|lcd writing|kids|refurbish|renewed"
+  },
+  "gift": {
+   "q": [
+    "{kw}"
+   ],
+   "must": ".",
+   "ban": "refurbish|renewed|gift card"
+  },
+  "walking pad": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "walking pad|treadmill",
+   "ban": "mat only|lubricant|belt only|refurbish|renewed"
+  },
+  "headset": {
+   "q": [
+    "{kw}",
+    "headset with microphone for work"
+   ],
+   "must": "headset|headphone",
+   "ban": "ear pads|cushion|replacement|stand\\b|cable only|vr|gaming only|refurbish|renewed"
+  },
+  "heated": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "heat|warm",
+   "ban": "replacement|battery only|refurbish|car seat"
+  }
+ },
+ "guides": [
+  {
+   "slug": "best-digital-notebooks-that-sync-with-google-drive",
+   "cluster": "notebook",
+   "keyword": "digital notebook google drive sync",
+   "req": "google drive"
+  },
+  {
+   "slug": "best-digital-notebooks-that-sync-with-evernote",
+   "cluster": "notebook",
+   "keyword": "digital notebook evernote",
+   "req": "evernote"
+  },
+  {
+   "slug": "best-digital-notebooks-that-sync-with-dropbox",
+   "cluster": "notebook",
+   "keyword": "digital notebook dropbox",
+   "req": "dropbox"
+  },
+  {
+   "slug": "best-digital-notebooks-for-mac",
+   "cluster": "notebook",
+   "keyword": "digital notebook mac",
+   "req": "mac|apple|ios"
+  },
+  {
+   "slug": "best-digital-notebooks-for-iphone",
+   "cluster": "notebook",
+   "keyword": "digital notebook iphone app",
+   "req": "iphone|ios|apple"
+  },
+  {
+   "slug": "best-digital-notebooks-for-android",
+   "cluster": "notebook",
+   "keyword": "android e-ink notebook",
+   "req": "android|google play"
+  },
+  {
+   "slug": "best-digital-notebooks-without-subscriptions",
+   "cluster": "notebook",
+   "keyword": "digital notebook no subscription"
+  },
+  {
+   "slug": "best-digital-notebooks-with-handwriting-to-text",
+   "cluster": "notebook",
+   "keyword": "digital notebook handwriting to text",
+   "req": "handwriting|ocr|text conversion|convert"
+  },
+  {
+   "slug": "best-laptop-screen-extenders-for-asus-laptops",
+   "cluster": "extender",
+   "keyword": "laptop screen extender asus",
+   "req": "asus|windows|usb-c|universal"
+  },
+  {
+   "slug": "best-laptop-screen-extenders-for-acer-laptops",
+   "cluster": "extender",
+   "keyword": "laptop screen extender acer",
+   "req": "acer|windows|usb-c|universal"
+  },
+  {
+   "slug": "best-laptop-screen-extenders-for-surface",
+   "cluster": "extender",
+   "keyword": "screen extender surface laptop",
+   "req": "surface|windows|usb-c"
+  },
+  {
+   "slug": "best-laptop-screen-extenders-for-chromebooks",
+   "cluster": "extender",
+   "keyword": "laptop screen extender chromebook",
+   "req": "chrome"
+  },
+  {
+   "slug": "best-laptop-screen-extenders-for-16-inch-laptops",
+   "cluster": "extender",
+   "keyword": "laptop screen extender 16 inch",
+   "req": "16|17"
+  },
+  {
+   "slug": "best-docking-stations-for-dell-xps",
+   "cluster": "dock",
+   "keyword": "docking station dell xps",
+   "req": "dell|xps|thunderbolt"
+  },
+  {
+   "slug": "best-docking-stations-for-hp-laptops",
+   "cluster": "dock",
+   "keyword": "docking station hp laptop",
+   "req": "hp\\b|elitebook|probook|usb-c"
+  },
+  {
+   "slug": "best-docking-stations-for-surface",
+   "cluster": "dock",
+   "keyword": "docking station surface",
+   "req": "surface"
+  },
+  {
+   "slug": "best-docking-stations-for-steam-deck",
+   "cluster": "dock",
+   "keyword": "steam deck docking station",
+   "req": "steam deck"
+  },
+  {
+   "slug": "best-drawing-tablets-for-krita",
+   "cluster": "tablet",
+   "keyword": "drawing tablet krita",
+   "req": "krita|linux|windows"
+  },
+  {
+   "slug": "best-drawing-tablets-for-photoshop",
+   "cluster": "tablet",
+   "keyword": "drawing tablet photoshop",
+   "req": "photoshop|adobe"
+  },
+  {
+   "slug": "best-drawing-tablets-for-clip-studio-paint",
+   "cluster": "tablet",
+   "keyword": "drawing tablet clip studio paint",
+   "req": "clip studio"
+  },
+  {
+   "slug": "best-drawing-tablets-for-chromebook",
+   "cluster": "tablet",
+   "keyword": "drawing tablet chromebook",
+   "req": "chrome"
+  },
+  {
+   "slug": "best-drawing-tablets-for-osu",
+   "cluster": "tablet",
+   "keyword": "drawing tablet osu",
+   "req": "osu"
+  },
+  {
+   "slug": "best-desk-gifts-for-nurses",
+   "cluster": "gift",
+   "keyword": "gifts for nurses desk"
+  },
+  {
+   "slug": "best-desk-gifts-for-programmers",
+   "cluster": "gift",
+   "keyword": "desk gifts for programmers"
+  },
+  {
+   "slug": "best-desk-gifts-for-writers",
+   "cluster": "gift",
+   "keyword": "desk gifts for writers"
+  },
+  {
+   "slug": "best-white-elephant-desk-gifts",
+   "cluster": "gift",
+   "keyword": "white elephant gift office desk"
+  },
+  {
+   "slug": "best-walking-pads-with-handrails",
+   "cluster": "walking pad",
+   "keyword": "walking pad with handrail",
+   "req": "handrail|handle|bar"
+  },
+  {
+   "slug": "best-wireless-headsets-for-work",
+   "cluster": "headset",
+   "keyword": "wireless headset for work",
+   "req": "wireless|bluetooth"
+  },
+  {
+   "slug": "best-usb-headsets-for-work",
+   "cluster": "headset",
+   "keyword": "usb headset for work",
+   "req": "usb"
+  },
+  {
+   "slug": "best-headsets-with-noise-cancelling-mics",
+   "cluster": "headset",
+   "keyword": "headset noise cancelling microphone",
+   "req": "noise|enc|cancel"
+  },
+  {
+   "slug": "best-headsets-with-mute-buttons",
+   "cluster": "headset",
+   "keyword": "headset with mute button",
+   "req": "mute"
+  },
+  {
+   "slug": "best-lightweight-headsets-for-all-day-wear",
+   "cluster": "headset",
+   "keyword": "lightweight headset all day",
+   "req": "light|comfort"
+  },
+  {
+   "slug": "best-headsets-for-call-centers",
+   "cluster": "headset",
+   "keyword": "call center headset",
+   "req": "call center|customer service|office"
+  },
+  {
+   "slug": "best-headsets-for-glasses-wearers",
+   "cluster": "headset",
+   "keyword": "headset for glasses wearers",
+   "req": "glasses|light|soft|comfort"
+  },
+  {
+   "slug": "best-headphones-for-glasses-wearers",
+   "cluster": "headset",
+   "keyword": "headphones for glasses wearers",
+   "req": "glasses|light|soft|comfort"
+  },
+  {
+   "slug": "best-heated-hoodies",
+   "cluster": "heated",
+   "keyword": "heated hoodie",
+   "req": "hood"
+  },
+  {
+   "slug": "best-heated-ponchos",
+   "cluster": "heated",
+   "keyword": "heated poncho wearable",
+   "req": "poncho|wrap|shawl|wearable"
+  },
+  {
+   "slug": "best-heated-seat-cushions",
+   "cluster": "heated",
+   "keyword": "heated seat cushion office chair",
+   "req": "seat|cushion"
+  }
+ ]
+}

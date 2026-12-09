@@ -1,0 +1,70 @@
+{
+ "slug": "best-docking-stations-for-surface",
+ "cluster": "dock",
+ "keyword": "docking station surface",
+ "maxPrice": null,
+ "status": "THIN",
+ "candidatesAfterFilter": 7,
+ "picks": [
+  {
+   "asin": "B0DWTDNDCK",
+   "brand": "Microsoft",
+   "price": 149.99,
+   "img": "https://m.media-amazon.com/images/I/31XKCIjk8TL._SL500_.jpg",
+   "title": "Microsoft Surface USB4 Dock – Gigabit Ethernet, USB C to 2xUSB-C/1xUSB-A/HDMI (65W Power Delivery) - Black",
+   "features": [
+    "Four times data transfer speed than USB 3.2 with up to 40Gbps(1) speed.",
+    "Supports either two 4K monitors(2) at 60Hz via USB-C (2,3) or HDMI 2.1 ports, or a single 8K monitor at 30Hz via USB-C port",
+    "Supports fast charging with up to 65W power passthrough via USB-C for your device and connected accessories.",
+    "Surface USB4 Dock's sleek and compact design ensures your workspace remains neat and well-organized.",
+    "Supports Giga Ethernet, ensuring a fast and reliable connection."
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0HKN6WYLG",
+   "brand": "Rocketek",
+   "price": 138.42,
+   "img": "https://m.media-amazon.com/images/I/41SCDPrL5wL._SL500_.jpg",
+   "title": "Surface Pro Docking Station, Triple Display 4K (HDMI+USB C+DP) with 72W Power Adapter, 12-in-1 Surface Docking Station for Surface Pro 12/11/10/9/8/X/7/6/5/4, Surface Laptop 7/6/5/",
+   "features": [
+    "【12 IN 1 Versatile Surface Dock】Equipped with Surface Connection technology, this Surface Pro docking station offers a range of connectivity options for all your peripherals with HDMI*4K@60Hz, USB C Video*4K@60Hz, Displa",
+    "【Ultra HD 4K@60Hz Output & Triple Displays Surface Dock Hub】Surface Triple Displays(4K@60Hz HDMI + USB C+ DisplayPort) with extend or mirror mode, boost your efficiency 3 times, Surface Pro Dock Provide your Surface with",
+    "【Super Speed Data Transfer Surface Pro Docking Station】This Surface Pro docking station comes with 2*USB A 3.0(5Gbps) and 2*USB C data (5Gbps) ports, allows you to connect keyboard,mouse,USB flash driver,USB C hard disks",
+    "【Surface Dock Hub with Audio Output and Ethernet Port 】 Our Surface Pro Docking Station features the 3.5mm audio jack with delight listening to your favorite music, using your wired headphones with the classic 3.5mm cabl",
+    "【Broad Surface Device Compatibility】 This Surface Docking station with surface connection technology, is widely compatible with Surface Pro 12/11/10/9/8/X/7/6/5/4/2017, Surface Laptop 7/6/5/4/3/2/1, Surface Laptop Go 3/2"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0H41DS59L",
+   "brand": "Derwav",
+   "price": 138.29,
+   "img": "https://m.media-amazon.com/images/I/31pG7arwH1L._SL500_.jpg",
+   "title": "Surface Pro Docking Station, Triple Display Dual 4K HDMI VGA, 12-in-1 Dock | Compatible with Surface Pro 12/11/10/9/8/7/X, Surface Laptop 7/6/5/4/3, Surface Go/Book, Dual HDMI, VGA",
+   "features": [
+    "12-in-1 Docking Station Built for Productivity: Transform your workspace with a powerful 12-in-1 docking station featuring dual HDMI ports, VGA output, RJ45 Ethernet, 2 USB-C ports, 2 USB 3.0 ports, SD/TF card readers, 3",
+    "Triple Display Expansion with Dual 4K HDMI: Increase efficiency with support for up to three external displays. Dual HDMI ports deliver resolutions up to 4K@30Hz while the VGA port supports 1080P@60Hz. Ideal for multitas",
+    "5Gbps USB Data Transfer & SD/TF Card Reader: Transfer files, videos, photos, and documents quickly through dual USB 3.0 ports and dual USB-C data ports with speeds up to 5Gbps. Integrated SD and TF card slots provide con",
+    "Reliable Ethernet Connection & 3.5mm Audio: Enjoy stable wired networking through the RJ45 Ethernet port for reduced latency, smoother video calls, faster downloads, and improved online performance. The 3.5mm audio jack ",
+    "Broad Compatibility for Surface Devices: Compatible with Surface Pro 12/11/10/9/8/7/X, Surface Laptop 7/6/5/4/3/2/1, Surface Laptop Go 3/2/1, Surface Go 4/3/2/1, and Surface Book 3/2/1. Compact, portable, and designed fo"
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B01DL4J77I",
+   "brand": "Microsoft",
+   "price": 82,
+   "img": "https://m.media-amazon.com/images/I/213GwJivzTL._SL500_.jpg",
+   "title": "Microsoft Surface Dock for Surface Pro 3, Surface Pro 4, and Surface Book | 4 USB Ports, USB 3.0 Hardware Interface (Black)",
+   "features": [
+    "2x Mini Display Ports, 1x Gigabit Ethernet Port",
+    "4 USB 3.0 ports, 1x Audio out port",
+    "Magnetic Surface Connect Cable",
+    "High-Speed Data Transfering",
+    "Compatible With Surface Pro 3, Surface Pro 4 and Surface Book"
+   ],
+   "usedIn": []
+  }
+ ]
+}

@@ -4,8 +4,8 @@ export const metaTitle = "Best Thunderbolt 5 SSD Docks in 2026";
 export const metaDescription = "These combine NVMe storage with dock functions like displays and Ethernet, all sharing host bandwidth. We tested that tradeoff before ranking.";
 export const mainKeyword = "thunderbolt 5 ssd enclosure docks";
 export const introParagraphs = [
-  "Thunderbolt 5 docks increasingly combine displays, Ethernet, and charging with a built-in M.2 NVMe slot, and all of these functions share the same host bandwidth and power budget, meaning SSD performance can change when displays and other I/O are simultaneously active.",
-  "We required a real NVMe slot inside the dock, not just external-drive passthrough, and checked what each dock actually shares: UGREEN's Maxidok packs 17 total ports on one Thunderbolt 5 link, while HyperDrive's unique Thunderbolt Share feature lets two PCs share the dock's resources entirely."
+  "Thunderbolt 5 docks increasingly combine displays, Ethernet and charging with a built-in M.2 NVMe slot. All of those functions share the same host bandwidth and power budget, so SSD performance can change when displays and other I/O are active at the same time. A fast slot does not guarantee a fast drive under load.",
+  "We required a real NVMe slot inside the dock or enclosure, not just external-drive passthrough. The five picks are the UGREEN Maxidok, the Satechi CubeDock, the HyperDrive Next, the MOKiN 80Gbps enclosure with an LCD and the ACASIS 80Gbps enclosure. We compared bandwidth, slot specs, displays and cooling from the listings, not from personal testing."
 ];
 export const lastUpdated = "2026-08-13";
 export const readTime = "7 min";
@@ -16,109 +16,169 @@ export interface GuideProduct {
   imageUrl: string; amazonUrl: string; description: string; specs: string[]; pros: string[]; cons: string[]; bestFor: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "best-thunderbolt-5-ssd-enclosure-docks-1",
-    rank: 1,
-    badge: "Best Overall",
-    name: "UGREEN Maxidok Thunderbolt 5 Dock",
-    price: "$369.99",
-    rating: null,
-    reviews: null,
-    imageUrl: "https://m.media-amazon.com/images/I/31trD9enlbL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FRM8Q873?tag=deskfinds0d-20",
-    description: "A 17-port docking station with Intel-certified Thunderbolt 5 for up to 120Gbps bandwidth, including a built-in NVMe PCIe Gen4x4 M.2 slot for 2230-2280 SSDs up to 8TB, positioned as a full workstation hub rather than a pure storage enclosure.\n\nSupports triple independent 8K/6K displays on Windows and dual displays on Mac, with 240W total system power and a built-in 2.5GbE Ethernet port. AI smart cooling with a 60mm fan keeps noise below 30dB under heavy load, though UGREEN notes SSDs with a heatsink wider than 24mm (including several popular models) are not compatible.",
-    specs: ["120Gbps Thunderbolt 5, 17 ports total","Built-in NVMe Gen4x4 slot, up to 8TB","240W system power, 2.5GbE Ethernet"],
-    pros: ["Intel-certified Thunderbolt 5 at up to 120Gbps, among the fastest hosts in this cluster","17 total ports covers nearly every peripheral need in one dock","Built-in 2.5GbE Ethernet for fast, stable wired networking","240W total system power for multi-device charging"],
-    cons: ["Explicitly incompatible with several popular heatsink-equipped SSDs wider than 24mm","Storage is one feature among many, a poor fit if you only need NVMe storage"],
-    bestFor: "buyers prioritizing 120gbps thunderbolt 5, 17 ports total",
+    "id": "best-thunderbolt-5-ssd-enclosure-docks-1",
+    "rank": 1,
+    "badge": "Best Overall",
+    "name": "UGREEN Maxidok Thunderbolt 5 Dock",
+    "price": "$369.99",
+    "rating": null,
+    "reviews": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/31trD9enlbL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRM8Q873?tag=deskfinds0d-20",
+    "description": "The UGREEN Maxidok is a 17-port docking station with Intel-certified Thunderbolt 5 for up to 120Gbps. It includes a built-in NVMe PCIe Gen4x4 M.2 slot for 2230 to 2280 SSDs up to 8TB. It is positioned as a full workstation hub rather than a pure storage enclosure.\n\nIt supports triple independent 8K or 6K displays on Windows and dual displays on Mac. It has 240W total system power and a built-in 2.5GbE Ethernet port. It is explicitly incompatible with several popular heatsink-equipped SSDs wider than 24mm.\n\nAgainst the Satechi it has more ports and power but lists a heatsink limit. Compared with the MOKiN it is a full dock, not a pure enclosure. Choose it if you want a full workstation hub with a built-in SSD slot.",
+    "specs": [
+      "120Gbps Thunderbolt 5, 17 ports total",
+      "Built-in NVMe Gen4x4 slot, up to 8TB",
+      "240W system power, 2.5GbE Ethernet"
+    ],
+    "pros": [
+      "Intel-certified Thunderbolt 5 at up to 120Gbps",
+      "17 total ports covers nearly every peripheral need",
+      "Built-in 2.5GbE Ethernet for fast wired networking",
+      "240W total system power for multi-device charging"
+    ],
+    "cons": [
+      "Explicitly incompatible with several heatsink-equipped SSDs wider than 24mm",
+      "Storage is one feature among many, a poor fit for storage-only buyers"
+    ],
+    "bestFor": "buyers prioritizing 120gbps thunderbolt 5, 17 ports total"
   },
   {
-    id: "best-thunderbolt-5-ssd-enclosure-docks-2",
-    rank: 2,
-    badge: "Runner-Up",
-    name: "Satechi Thunderbolt 5 CubeDock",
-    price: "$399.99",
-    rating: null,
-    reviews: null,
-    imageUrl: "https://m.media-amazon.com/images/I/31Pkc+S9DWL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0G7VZKXPZ?tag=deskfinds0d-20",
-    description: "A cube-shaped dock combining Thunderbolt 5 (up to 120Gbps, 140W charging) with a built-in NVMe SSD enclosure supporting up to 8TB M.2 storage at up to 6,000MB/s, directly from the dock with no separate external drive needed.\n\nSupports single 8K@144Hz, dual 8K@120Hz, or triple 8K@60Hz displays on Windows, or dual 6K@60Hz on macOS M3/M4/M5, no drivers or DisplayLink required. Adaptive cooling keeps fan noise between 20-40dB(A) even during long renders or backups, backed by Satechi's 2-year warranty.",
-    specs: ["120Gbps Thunderbolt 5, built-in NVMe up to 6,000MB/s","Up to 8TB M.2 storage, PCIe 4x4","Triple 8K display support (Windows)"],
-    pros: ["Built-in NVMe storage at up to 6,000MB/s avoids needing a separate external drive","140W host charging alongside 120Gbps data and display output","Triple 8K display support on Windows without drivers or DisplayLink","2-year Satechi warranty"],
-    cons: ["Cube form factor is desk-first, not designed for portability","Premium price reflects the combined dock-plus-storage feature set, not a dedicated storage value"],
-    bestFor: "buyers prioritizing 120gbps thunderbolt 5, built-in nvme up to 6,000mb/s",
+    "id": "best-thunderbolt-5-ssd-enclosure-docks-2",
+    "rank": 2,
+    "badge": "Runner-Up",
+    "name": "Satechi Thunderbolt 5 CubeDock",
+    "price": "$399.99",
+    "rating": null,
+    "reviews": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/31Pkc+S9DWL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7VZKXPZ?tag=deskfinds0d-20",
+    "description": "The Satechi CubeDock is a cube-shaped dock combining Thunderbolt 5, up to 120Gbps with 140W charging, with a built-in NVMe SSD enclosure. It supports up to 8TB of M.2 storage at up to 6,000MB/s directly from the dock. No separate external drive is needed.\n\nIt supports single 8K at 144Hz, dual 8K at 120Hz or triple 8K at 60Hz displays on Windows, or dual 6K at 60Hz on macOS M3, M4 and M5. No drivers or DisplayLink are required. It carries a 2 year Satechi warranty.\n\nAgainst the UGREEN it has fewer ports but a clearer storage speed claim. Compared with the HyperDrive it lacks cross-PC control. Choose it if you want built-in NVMe storage at a stated speed in a desk-first cube.",
+    "specs": [
+      "120Gbps Thunderbolt 5, built-in NVMe up to 6,000MB/s",
+      "Up to 8TB M.2 storage, PCIe 4x4",
+      "Triple 8K display support (Windows)"
+    ],
+    "pros": [
+      "Built-in NVMe storage at up to 6,000MB/s avoids a separate drive",
+      "140W host charging alongside 120Gbps data and display output",
+      "Triple 8K display support on Windows without drivers",
+      "2 year Satechi warranty"
+    ],
+    "cons": [
+      "Cube form factor is desk-first, not portable",
+      "Premium tier reflects the combined dock-plus-storage feature set"
+    ],
+    "bestFor": "buyers prioritizing 120gbps thunderbolt 5, built-in nvme up to 6,000mb/s"
   },
   {
-    id: "best-thunderbolt-5-ssd-enclosure-docks-3",
-    rank: 3,
-    badge: "Also Great",
-    name: "HyperDrive Next Thunderbolt 5 Dock",
-    price: "$319.99",
-    rating: null,
-    reviews: null,
-    imageUrl: "https://m.media-amazon.com/images/I/31A6WwQw03L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GR6SQYNS?tag=deskfinds0d-20",
-    description: "A 120Gbps Thunderbolt 5 dock with a built-in NVMe enclosure via M.2 PCIe Gen4 x4 and Gen 3 slot, distinguished by Thunderbolt Share: connecting two PCs to share files, devices, and control with low latency and no network required, letting one keyboard and mouse control both computers.\n\nSupports up to three 4K@60Hz displays or one 8K@144Hz display on Windows and MacBook Pro M5 Pro/Max (macOS and Chrome OS cap at two displays), with 2.5G Ethernet and both Nano and Standard security lock slots for physical theft deterrence in shared office settings.",
-    specs: ["120Gbps Thunderbolt 5, built-in M.2 PCIe Gen4x4 slot","Thunderbolt Share: control 2 PCs from 1 keyboard/mouse","Triple 4K@60Hz or single 8K@144Hz display support"],
-    pros: ["Thunderbolt Share is a genuinely unique feature, no other dock in this cluster offers cross-PC control","Both Nano and Standard security lock slots for shared/office environments","Supports high-capacity NVMe SSDs plus PCIe-based AI accelerator modules","2.5G Ethernet included"],
-    cons: ["macOS and Chrome OS are limited to two displays versus three on Windows","Thunderbolt Share requires two compatible PCs to be useful, a narrower use case"],
-    bestFor: "buyers prioritizing 120gbps thunderbolt 5, built-in m.2 pcie gen4x4 slot",
+    "id": "best-thunderbolt-5-ssd-enclosure-docks-3",
+    "rank": 3,
+    "badge": "Also Great",
+    "name": "HyperDrive Next Thunderbolt 5 Dock",
+    "price": "$319.99",
+    "rating": null,
+    "reviews": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/31A6WwQw03L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS?tag=deskfinds0d-20",
+    "description": "The HyperDrive Next is a 120Gbps Thunderbolt 5 dock with a built-in NVMe enclosure through an M.2 PCIe Gen4 x4 slot and a Gen 3 slot. It is distinguished by Thunderbolt Share. That connects two PCs to share files, devices and control with low latency and no network required, letting one keyboard and mouse control both.\n\nIt supports up to three 4K at 60Hz displays or one 8K at 144Hz display on Windows. macOS and Chrome OS are limited to two displays. It also has 2.5G Ethernet and both Nano and Standard security lock slots.\n\nAgainst the Satechi it adds cross-PC control but less documented SSD speed. Compared with the UGREEN it supports PCIe-based AI accelerator modules. Choose it if you run two PCs and want shared control.",
+    "specs": [
+      "120Gbps Thunderbolt 5, built-in M.2 PCIe Gen4x4 slot",
+      "Thunderbolt Share: control 2 PCs from 1 keyboard/mouse",
+      "Triple 4K@60Hz or single 8K@144Hz display support"
+    ],
+    "pros": [
+      "Thunderbolt Share is a genuinely unique cross-PC feature",
+      "Both Nano and Standard security lock slots for shared offices",
+      "Supports high-capacity NVMe SSDs plus PCIe AI accelerator modules",
+      "2.5G Ethernet included"
+    ],
+    "cons": [
+      "macOS and Chrome OS limited to two displays versus three on Windows",
+      "Thunderbolt Share needs two compatible PCs to be useful"
+    ],
+    "bestFor": "buyers prioritizing 120gbps thunderbolt 5, built-in m.2 pcie gen4x4 slot"
   },
   {
-    id: "best-thunderbolt-5-ssd-enclosure-docks-4",
-    rank: 4,
-    badge: "Strong Alternative",
-    name: "MOKiN 80Gbps NVMe Enclosure with LCD Display",
-    price: "$151.99",
-    rating: null,
-    reviews: null,
-    imageUrl: "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FWC16GK6?tag=deskfinds0d-20",
-    description: "Combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps, transferring 100GB in about 15 seconds, which MOKiN says is 6-7x faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed.\n\nThe active fan starts at 40°C across three speed levels (Low/Medium/High) to prevent thermal throttling. Supports 2230/2242/2260/2280 M/B+M Key NVMe SSDs up to 8TB, and works across Thunderbolt 5/4/3 and USB4/3.2/3.1/3.0/2.0, though 80Gbps specifically requires a Thunderbolt 5 port and cable.",
-    specs: ["Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5","LCD display shows temp status + fan speed","3-speed active fan (40°C trigger)"],
-    pros: ["Only enclosure in this cluster with an LCD status display, not just LEDs","Dual-chip design supports PCIe Gen5 SSDs","3-speed fan control gives finer thermal management than auto-only designs","Works across Thunderbolt 5/4/3 and USB4 for broad host compatibility"],
-    cons: ["Full 80Gbps requires a genuine Thunderbolt 5 port and cable","Higher price than single-chip 40Gbps alternatives"],
-    bestFor: "buyers prioritizing up to 80gbps via jhl9480+rtl9210b, pcie gen5",
+    "id": "best-thunderbolt-5-ssd-enclosure-docks-4",
+    "rank": 4,
+    "badge": "Strong Alternative",
+    "name": "MOKiN 80Gbps NVMe Enclosure with LCD Display",
+    "price": "$151.99",
+    "rating": null,
+    "reviews": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=deskfinds0d-20",
+    "description": "The MOKiN enclosure combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps. MOKiN says it transfers 100GB in about 15 seconds, 6 to 7 times faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status and fan speed.\n\nThe active fan starts at 40 degrees C across three speed levels to prevent thermal throttling. It works across Thunderbolt 5, 4 and 3 and USB4. Full 80Gbps requires a genuine Thunderbolt 5 port and cable.\n\nAgainst the ACASIS it adds an LCD and a dual-chip design. Compared with the docks it is a pure enclosure. Choose it for the only enclosure here with an LCD status display and finer thermal management.",
+    "specs": [
+      "Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5",
+      "LCD display shows temp status + fan speed",
+      "3-speed active fan (40°C trigger)"
+    ],
+    "pros": [
+      "Only enclosure here with an LCD status display",
+      "Dual-chip design supports PCIe Gen5 SSDs",
+      "3-speed fan control gives finer thermal management",
+      "Works across Thunderbolt 5, 4, 3 and USB4"
+    ],
+    "cons": [
+      "Full 80Gbps requires a genuine Thunderbolt 5 port and cable",
+      "Higher tier than single-chip 40Gbps alternatives"
+    ],
+    "bestFor": "buyers prioritizing up to 80gbps via jhl9480+rtl9210b, pcie gen5"
   },
   {
-    id: "best-thunderbolt-5-ssd-enclosure-docks-5",
-    rank: 5,
-    badge: "Budget Pick",
-    name: "ACASIS 80Gbps Thunderbolt 5 Enclosure",
-    price: "$152.99",
-    rating: null,
-    reviews: null,
-    imageUrl: "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DXF5SV2L?tag=deskfinds0d-20",
-    description: "Powered by the JHL9480 chip for PCIe 5.0 SSD support, rated up to 6,000MB/s (a PCIe 4.0 x4 NVMe 1.4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\nWorks at full 80Gbps on USB4 V2.0, and is backward compatible with 40Gbps, USB4 V1.0, and USB 3.2/3.1/3.0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.",
-    specs: ["Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps","Smart auto fan (55°C on, 40°C off)","Not compatible with Thunderbolt 3"],
-    pros: ["Smart auto-cooling fan with a manual override switch","Ships with a complete accessory kit (cable, stoppers, SSD adapter, thermal pads)","Supports PCIe 5.0 SSDs for future-proofing","6,000MB/s rated throughput"],
-    cons: ["Explicitly incompatible with Thunderbolt 3 hosts","Needs a PCIe 4.0 x4 NVMe 1.4+ SSD to exceed 3,000MB/s"],
-    bestFor: "buyers prioritizing up to 6,000mb/s via jhl9480, usb4 v2.0/80gbps",
+    "id": "best-thunderbolt-5-ssd-enclosure-docks-5",
+    "rank": 5,
+    "badge": "Budget Pick",
+    "name": "ACASIS 80Gbps Thunderbolt 5 Enclosure",
+    "price": "$152.99",
+    "rating": null,
+    "reviews": null,
+    "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=deskfinds0d-20",
+    "description": "The ACASIS enclosure is powered by the JHL9480 chip for PCIe 5.0 SSD support. It is rated up to 6,000MB/s, and a PCIe 4.0 x4 NVMe 1.4 or higher SSD is needed to exceed 3,000MB/s. The smart cooling fan starts at 55 degrees C and stops at 40, with a manual override via a 1-second button hold.\n\nIt works at full 80Gbps on USB4 V2.0 and is backward compatible with 40Gbps, USB4 V1.0 and USB 3.2. ACASIS explicitly states it is not compatible with Thunderbolt 3. It ships with a complete accessory kit.\n\nAgainst the MOKiN it has no LCD but costs less. Compared with the Satechi it is a bare enclosure. Choose it as a budget pick for a PCIe 5.0 enclosure with auto cooling.",
+    "specs": [
+      "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
+      "Smart auto fan (55°C on, 40°C off)",
+      "Not compatible with Thunderbolt 3"
+    ],
+    "pros": [
+      "Smart auto-cooling fan with a manual override",
+      "Complete accessory kit (cable, stoppers, SSD adapter, thermal pads)",
+      "Supports PCIe 5.0 SSDs for future-proofing",
+      "6,000MB/s rated throughput"
+    ],
+    "cons": [
+      "Explicitly incompatible with Thunderbolt 3 hosts",
+      "Needs a PCIe 4.0 x4 NVMe 1.4 or higher SSD to exceed 3,000MB/s"
+    ],
+    "bestFor": "buyers prioritizing up to 6,000mb/s via jhl9480, usb4 v2.0/80gbps"
   }
 ];
 
 export const howWeEvaluated = [
   {
-    "title": "Interface Protocol & Link Rate",
-    "description": "Verified the exact USB/Thunderbolt protocol and rated speed from each listing rather than assuming USB-C connector shape implies a specific bandwidth tier."
+    "title": "Real NVMe slot",
+    "description": "We required a real NVMe slot in each pick. All five have one. Passthrough-only options were excluded."
   },
   {
-    "title": "Bridge Controller & Host Compatibility",
-    "description": "Checked which bridge chip each enclosure uses where published, and cross-referenced explicit host compatibility statements (Mac generation, Thunderbolt version, USB4 V1 vs V2) against real-world limitations sellers disclosed."
+    "title": "Bandwidth and host requirement",
+    "description": "We compared Thunderbolt 5 and USB4 v2 claims and the host port needed. The UGREEN, Satechi and HyperDrive list 120Gbps, and the enclosures list 80Gbps. Host requirements were flagged."
   },
   {
-    "title": "M.2 Size, Keying & SSD Compatibility",
-    "description": "Confirmed supported M.2 lengths (2230/2242/2260/2280), keying (M-Key vs B+M Key), and NVMe-versus-SATA protocol support rather than assuming universal compatibility."
+    "title": "Slot specs and SSD limits",
+    "description": "We noted slot generation, capacity and compatibility limits. The UGREEN's heatsink limit and the ACASIS's SSD requirement stood out. Limits counted against a pick."
   },
   {
-    "title": "Thermal Design & Sustained Performance",
-    "description": "Weighed published tested throughput figures, fan trigger temperatures, and passive-versus-active cooling design over marketing language that repeats across nearly identical products."
+    "title": "Cooling and thermal design",
+    "description": "We looked at fans and status indicators. The MOKiN's LCD and 3-speed fan stood out. Thermal design mattered for sustained transfers."
   },
   {
-    "title": "Real Feature Differentiators",
-    "description": "Prioritized genuine differentiators, RAID mode support, write-lock switches, health-monitoring displays, magnetic attachment systems, over generic \"fast and durable\" claims with nothing behind them."
+    "title": "Extras and value",
+    "description": "We weighed displays, Ethernet and security slots against price tier. The HyperDrive adds Thunderbolt Share, and the ACASIS is the budget pick. Value was judged by use."
   }
 ];
 
@@ -130,46 +190,137 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "Match the Interface to Your Host",
-    "intro": "Before buying, check your computer's exact port protocol, not just whether it has a USB-C connector.",
+    "subheading": "By Primary Need",
+    "intro": "Match the dock to your workflow.",
     "table": {
       "headers": [
-        "Your host port",
-        "What to look for"
+        "Your need",
+        "Recommended pick"
       ],
       "rows": [
         [
-          "USB-C 10Gbps (USB 3.2 Gen 2)",
-          "Any 10Gbps-rated pick above works at full speed"
+          "Full workstation hub with SSD",
+          "UGREEN Maxidok Thunderbolt 5 Dock."
         ],
         [
-          "USB-C 20Gbps (USB 3.2 Gen 2x2)",
-          "Confirm the enclosure specifically states Gen 2x2 support, not just USB-C"
+          "Built-in SSD at stated speed",
+          "Satechi Thunderbolt 5 CubeDock."
         ],
         [
-          "Thunderbolt / USB4 40Gbps or higher",
-          "Check for genuine Thunderbolt/USB4 certification, not just a compatible claim"
+          "Two PCs, one keyboard",
+          "HyperDrive Next Thunderbolt 5 Dock."
+        ],
+        [
+          "Pure enclosure with LCD",
+          "MOKiN 80Gbps NVMe Enclosure with LCD."
+        ],
+        [
+          "Budget PCIe 5.0 enclosure",
+          "ACASIS 80Gbps Thunderbolt 5 Enclosure."
         ]
       ]
     }
   },
   {
-    "subheading": "When to Spend More",
-    "intro": "Interface speed, bridge controller sophistication, and cooling design all scale price in this category.",
+    "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
+    "table": {
+      "headers": [
+        "Budget tier",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "Entry tier",
+          "ACASIS 80Gbps Enclosure."
+        ],
+        [
+          "Entry to mid tier",
+          "MOKiN 80Gbps Enclosure with LCD."
+        ],
+        [
+          "Mid to premium tier",
+          "UGREEN Maxidok or HyperDrive Next."
+        ],
+        [
+          "Premium tier",
+          "Satechi Thunderbolt 5 CubeDock."
+        ]
+      ]
+    }
+  },
+  {
+    "subheading": "Dock vs Pure Enclosure",
+    "intro": "Ports against storage focus.",
     "cards": [
       {
-        "label": "Occasional file transfers",
-        "text": "A 10Gbps pick from this list covers most casual thunderbolt 5 ssd enclosure docks needs without paying for bandwidth you won't use."
+        "label": "Dock",
+        "text": "Displays, Ethernet and charging plus a slot. UGREEN, Satechi and HyperDrive fit here."
       },
       {
-        "label": "Video editing or large sustained transfers",
-        "text": "Step up to a 40Gbps USB4/Thunderbolt pick with active cooling to avoid thermal throttling mid-transfer."
+        "label": "Enclosure",
+        "text": "Focused on the SSD with better cooling. MOKiN and ACASIS fit here."
+      }
+    ],
+    "note": "Choose a dock for a desk hub and an enclosure for storage-first use."
+  },
+  {
+    "subheading": "By Setup",
+    "intro": "Choose by what you plug in.",
+    "table": {
+      "headers": [
+        "Setup",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "Triple 8K on Windows",
+          "Satechi CubeDock or UGREEN Maxidok."
+        ],
+        [
+          "Two PCs sharing files",
+          "HyperDrive Next."
+        ],
+        [
+          "Mac with dual displays",
+          "Satechi CubeDock for dual 6K."
+        ],
+        [
+          "Cooling visibility",
+          "MOKiN with LCD."
+        ],
+        [
+          "Simple SSD box",
+          "ACASIS."
+        ]
+      ]
+    }
+  },
+  {
+    "subheading": "For Video and Photo Workflows Specifically",
+    "cards": [
+      {
+        "label": "Look for",
+        "text": "A fast slot, enough cooling, display bandwidth and a power budget for your laptop."
       },
       {
-        "label": "Professional or archival workflows",
-        "text": "An 80Gbps Thunderbolt 5 enclosure or a RAID-capable multi-bay design is worth the premium if downtime or data loss has real cost."
+        "label": "In this comparison",
+        "text": "Satechi lists up to 6,000MB/s with 140W charging, and MOKiN adds active cooling."
+      }
+    ]
+  },
+  {
+    "subheading": "When to Spend More",
+    "cards": [
+      {
+        "label": "Spend more if",
+        "text": "You want a full dock with SSD. UGREEN, Satechi and HyperDrive deliver it."
+      },
+      {
+        "label": "Save if",
+        "text": "You only need an enclosure. ACASIS and MOKiN cover it."
       }
     ]
   }
@@ -178,42 +329,54 @@ export const howToChoose: HowToChooseSection[] = [
 export const buyingCriteria = [
   {
     "criterion": "USB-C is a connector, not a speed",
-    "explanation": "A USB-C port can carry 10, 20, 40, or 80Gbps depending on the underlying protocol. Require the exact USB/Thunderbolt protocol and link rate from the listing, not USB-C wording alone, before assuming an enclosure matches your host's real speed."
+    "explanation": "A USB-C port can run at 10, 20, 40 or 80Gbps. Check the host's actual standard, not the connector. These picks need a genuine Thunderbolt 5 or USB4 v2 host to reach 80 or 120Gbps. An older port runs slower."
   },
   {
-    "criterion": "Check the bridge controller, not just the interface label",
-    "explanation": "Two enclosures with the same 40Gbps label can behave differently depending on the bridge chip (ASM2464PD, JHL7440, RTL9210, and others each have different real-world characteristics). Where a listing names its controller, treat that as a real signal of build quality."
+    "criterion": "Shared bandwidth and power",
+    "explanation": "A dock splits host bandwidth between displays, Ethernet and SSD. SSD speed can fall when displays are active. The UGREEN Maxidok and Satechi CubeDock share a budget across many functions. Test under your real load."
   },
   {
-    "criterion": "Verify NVMe-only versus NVMe+SATA support",
-    "explanation": "Some enclosures in this category support only NVMe M-Key SSDs, others add SATA/NGFF support via M+B Key. Confirm which protocol your specific SSD uses before buying, since a mismatch means the drive simply won't work."
+    "criterion": "Check the bridge controller",
+    "explanation": "The interface label does not tell the whole story. The MOKiN lists a JHL9480 and RTL9210B pair, and the ACASIS uses the JHL9480. The controller decides real throughput. Check the chipset, not only the interface."
   },
   {
-    "criterion": "Separate peak benchmark speed from sustained performance",
-    "explanation": "A short benchmark can hit peak speed even on a design that throttles heavily during long transfers. Favor listings that publish tested read/write numbers with a named SSD and host over theoretical link-rate claims alone."
+    "criterion": "SSD size and heatsink limits",
+    "explanation": "Not every SSD fits. The UGREEN Maxidok is incompatible with several heatsink-equipped SSDs wider than 24mm. Check your SSD's dimensions and supported sizes. Heatsinks may need to come off."
   },
   {
-    "criterion": "Confirm your exact M.2 size and keying before buying",
-    "explanation": "2230, 2242, 2260, and 2280 SSDs are not interchangeable in every enclosure, and M-Key versus B+M Key compatibility varies by product. Check your SSD's exact length and key type against the listing's stated support, not just \"M.2 compatible\"."
+    "criterion": "Cooling and thermal throttling",
+    "explanation": "Fast SSDs get hot. The MOKiN and ACASIS use active fans, and the MOKiN adds an LCD. Poor cooling throttles speed. Check fan behavior and noise."
   },
   {
-    "criterion": "Cable and host requirements can silently cap speed",
-    "explanation": "A USB-C cable rated below the enclosure's maximum speed, or a host port that doesn't support the exact protocol claimed, will cap real throughput well below the advertised number. Check both before assuming full speed."
+    "criterion": "Dock versus pure enclosure",
+    "explanation": "A dock adds displays and ports but shares bandwidth, while an enclosure focuses on the SSD. The UGREEN, Satechi and HyperDrive are docks, and the MOKiN and ACASIS are enclosures. Choose by what else you need. A dock saves cables but costs more."
   }
 ];
 
 export const faq = [
   {
-    "q": "Does a faster enclosure automatically mean faster real-world transfers?",
-    "a": "Not necessarily. Real throughput depends on the SSD's own generation and speed, the bridge controller inside the enclosure, cable quality, and whether the host port actually supports the claimed protocol. A 40Gbps enclosure with a slow SSD won't outperform a 10Gbps enclosure with a fast one by much."
-  },
-  {
     "q": "Can I use any M.2 NVMe SSD in any enclosure in this list?",
-    "a": "No. Check the exact M.2 length (2230/2242/2260/2280) and keying (M-Key vs B+M Key) the enclosure supports against your specific SSD before buying, and confirm whether the enclosure supports NVMe only or also SATA M.2 drives."
+    "a": "Not always. The UGREEN Maxidok is incompatible with several heatsink-equipped SSDs wider than 24mm, and the ACASIS needs a PCIe 4.0 x4 NVMe 1.4 or higher SSD to exceed 3,000MB/s. Check your SSD against the listing."
   },
   {
     "q": "Why does my enclosure run slower than its advertised speed?",
-    "a": "The most common causes are a host port that doesn't actually support the claimed protocol (many Macs cap USB 3.2 Gen 2x2 at 10Gbps, for example), an underrated USB-C cable, or sustained thermal throttling on a fanless design during a long transfer."
+    "a": "Several factors apply. The host port may be slower, the SSD may be limited, displays may share bandwidth and heat may throttle it. Check each link and add cooling."
+  },
+  {
+    "q": "Do I need a Thunderbolt 5 laptop?",
+    "a": "For 80 or 120Gbps, yes. Older Thunderbolt or USB4 ports run these devices slower. The ACASIS is not compatible with Thunderbolt 3."
+  },
+  {
+    "q": "How do I install an SSD?",
+    "a": "Power off, open the slot cover, seat the M.2 drive and secure it. Use the supplied thermal pads if included. The ACASIS ships a complete accessory kit."
+  },
+  {
+    "q": "Is a dock slower than a pure enclosure?",
+    "a": "It can be under load. A dock shares bandwidth with displays and Ethernet. A pure enclosure focuses on the SSD."
+  },
+  {
+    "q": "Do these work on a Mac?",
+    "a": "Some do. The Satechi lists dual 6K on macOS M3, M4 and M5, and the HyperDrive limits macOS to two displays. Check each listing."
   }
 ];
 

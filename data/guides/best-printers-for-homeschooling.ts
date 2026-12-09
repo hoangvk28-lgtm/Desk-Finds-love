@@ -1,12 +1,11 @@
 export const guideSlug = "best-printers-for-homeschooling";
 export const guideTitle = "8 Best Printers for Homeschooling in 2026";
 export const metaTitle = "Best Printers for Homeschooling in 2026 (Ink-Tank & Budget Picks)";
-export const metaDescription =
-  "8 best printers for homeschooling in 2026, from budget inkjets to ink-tank models built for high-volume worksheet printing. Compare cost and durability.";
+export const metaDescription = "8 best printers for homeschooling in 2026, from budget inkjets to ink-tank models built for high-volume worksheet printing. Compare cost and durability.";
 export const mainKeyword = "printer for homeschool";
 export const introParagraphs = [
-  "A homeschooling household prints far more than the average home office, worksheets, answer keys, art projects, and reading materials can add up to hundreds of pages a month across even one or two kids, and that volume changes which printer actually makes sense. A printer built around occasional home use quickly turns into a cartridge-replacement treadmill once real homeschool volume hits it.",
-  "Below are 8 printers for homeschooling we evaluated on cost per page at realistic homeschool volume, durability around kids, and wireless setup ease, ranging from a $59 basic inkjet to an under-$190 ink-tank model built for sustained daily printing."
+  "A homeschooling household prints far more than the average home office. Worksheets, answer keys, art projects and reading materials can add up to hundreds of pages a month across even one or two kids, and that volume changes which printer makes sense. A printer built for occasional use can turn into a cartridge-replacement treadmill within a semester.",
+  "The eight picks here split into cartridge inkjets, refillable ink tank models and one laser. The Canon PIXMA TS6520, TR4720 and MG3620, HP DeskJet 4355 and Epson Workforce WF-2930 are cartridge models, the Epson EcoTank ET-2400 and HP Smart Tank 5101 are tank printers, and the Brother DCP-L2640DW is the laser. We compared them on running cost, feeders, mobile printing and summer-break ink behavior, using listing details rather than personal use."
 ];
 export const lastUpdated = "2026-07-25";
 export const readTime = "10 min";
@@ -39,262 +38,254 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "canon-pixma-ts6520-color-inkjet",
-    rank: 1,
-    badge: "Best Overall",
-    name: "Canon PIXMA TS6520 Wireless Color Inkjet Printer",
-    price: "$74.00",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FMBTJLX6?tag=deskfinds0d-20",
-    description:
-      "The PIXMA TS6520 balances a compact design with a 1.42-inch OLED display that makes it simple for a parent to check status or clear an issue without pulling out a phone app mid-lesson. Duplex printing and built-in copy and scan cover the core homeschool workflow of printing worksheets and scanning completed work.\n\nAs a cartridge-based inkjet, cost per page will run higher than the ink-tank picks below once volume climbs into the hundreds of pages a month, so this fits a homeschool with lighter or more occasional printing needs best, or a household layering it with a shared printer for high-volume days.\n\nWorth calling out specifically: compact footprint fits a small homeschool desk. The catch is cartridge ink costs more per page at high volume.",
-    specs: [
+    "id": "canon-pixma-ts6520-color-inkjet",
+    "rank": 1,
+    "badge": "Best Overall",
+    "name": "Canon PIXMA TS6520 Wireless Color Inkjet Printer",
+    "price": "$74.00",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=deskfinds0d-20",
+    "description": "The Canon PIXMA TS6520 is a color inkjet with duplex printing and a built-in copier and scanner. It has a 1.42 inch OLED display, a compact design and a cartridge-based ink system. The display makes it simple for a parent to check status or clear an issue without pulling out a phone app mid-lesson.\n\nDuplex and built-in copy and scan cover the core homeschool workflow of printing worksheets and scanning completed work. As a cartridge inkjet, cost per page will run higher than the ink tank picks once volume climbs. It has no automatic document feeder, and ink can dry out during light summer-break use.\n\nAgainst the HP DeskJet 4355 it adds duplex and a display for a modest step up. Compared with the Epson EcoTank ET-2400 it costs less upfront but more to feed. Choose it for moderate print volume and a simple, low-cost starting printer.",
+    "specs": [
       "Color inkjet, duplex printing",
       "Built-in copier and scanner",
       "1.42-inch OLED display",
       "Compact design",
       "Cartridge-based ink system"
     ],
-    pros: [
+    "pros": [
       "Clear OLED display simplifies daily use",
       "Compact footprint fits a small homeschool desk",
       "Duplex printing built in",
-      "Lower upfront price than ink-tank options"
+      "Lower upfront price than ink tank options"
     ],
-    cons: [
+    "cons": [
       "Cartridge ink costs more per page at high volume",
-      "No automatic document feeder for multi-page scanning",
-      "Ink can dry out during light summer-break use"
+      "No feeder for multi-page scanning",
+      "Ink can dry out during summer break"
     ],
-    bestFor: "Homeschools with moderate print volume who want a simple, low-cost starting printer",
+    "bestFor": "Homeschools with moderate print volume who want a simple, low-cost starting printer"
   },
   {
-    id: "epson-ecotank-et-2400-supertank",
-    rank: 2,
-    badge: "Best for High-Volume Worksheets",
-    name: "Epson EcoTank ET-2400 Wireless Cartridge-Free Supertank Printer",
-    price: "$189.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31TonwUym9L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BM9BFLMX?tag=deskfinds0d-20",
-    description:
-      "The EcoTank ET-2400 swaps disposable cartridges for refillable ink tanks, which is exactly the change that makes sense once a homeschool is printing several hundred pages a month across worksheets, coloring pages, and reading material. Bottle refills cost a fraction of what the equivalent cartridge volume would cost over the same stretch.\n\nWith 1 to 3 kids realistically generating 500 to 1,000 color pages a month plus a couple hundred more in black and white, the higher upfront price of an ink-tank printer typically pays itself back well within a homeschool year compared to sticking with cartridges at that volume.\n\nHandles hundreds of worksheet pages a month without cartridge swaps. Set against that, higher upfront price than a basic cartridge inkjet. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "epson-ecotank-et-2400-supertank",
+    "rank": 2,
+    "badge": "Best for High-Volume Worksheets",
+    "name": "Epson EcoTank ET-2400 Wireless Cartridge-Free Supertank Printer",
+    "price": "$189.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31TonwUym9L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX?tag=deskfinds0d-20",
+    "description": "The Epson EcoTank ET-2400 swaps disposable cartridges for refillable ink tanks. It prints, scans and copies in color over wireless and includes bottled ink refills. It is built for everyday, high-volume printing.\n\nThat change makes sense once a homeschool prints several hundred pages a month across worksheets, coloring pages and reading material. Bottle refills cost a fraction of what the equivalent cartridge volume would cost. The tradeoffs are a higher upfront price than a cartridge inkjet, a larger footprint and no feeder.\n\nAgainst the HP Smart Tank 5101 it costs more but is a more established tank design, and it lacks the two years of bundled ink. Compared with the Canon PIXMA TS6520 it is bulkier but far cheaper per page at real volume. Choose it for one to three kids generating heavy monthly worksheet and color volume.",
+    "specs": [
       "Cartridge-free EcoTank refillable ink system",
       "Color print, scan, and copy",
       "Wireless printing",
       "Bottled ink refills included",
       "Built for everyday, high-volume printing"
     ],
-    pros: [
-      "Lowest cost per page of any pick in this list at real homeschool volume",
-      "Handles hundreds of worksheet pages a month without cartridge swaps",
+    "pros": [
+      "Lowest cost per page at real homeschool volume",
+      "Handles hundreds of pages without cartridge swaps",
       "Scan and copy included",
       "No mid-print cartridge failures"
     ],
-    cons: [
+    "cons": [
       "Higher upfront price than a basic cartridge inkjet",
       "Larger footprint due to the ink tanks",
       "No automatic document feeder"
     ],
-    bestFor: "Homeschools with 1-3 kids generating high monthly worksheet and color volume",
+    "bestFor": "Homeschools with 1-3 kids generating high monthly worksheet and color volume"
   },
   {
-    id: "hp-deskjet-4355-color-inkjet",
-    rank: 3,
-    badge: "Best Budget Pick",
-    name: "HP DeskJet 4355 Wireless All-in-One Color Inkjet Printer",
-    price: "$69.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GLD9K9LF?tag=deskfinds0d-20",
-    description:
-      "The DeskJet 4355 keeps things simple with print, scan, and copy in a low-cost package, plus a 3-month Instant Ink trial that softens the early cartridge cost for a new homeschool setup still figuring out its actual print volume. It is one of the most affordable full all-in-ones in this list.\n\nOnce the Instant Ink trial ends, standard cartridge economics apply, so families printing more than light-to-moderate volume should plan to reassess after the trial period or budget for more frequent cartridge purchases.\n\nA genuine advantage here is that instant Ink trial softens early ink costs. The tradeoff is standard cartridge costs return after the trial period.",
-    specs: [
+    "id": "hp-deskjet-4355-color-inkjet",
+    "rank": 3,
+    "badge": "Best Budget Pick",
+    "name": "HP DeskJet 4355 Wireless All-in-One Color Inkjet Printer",
+    "price": "$69.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=deskfinds0d-20",
+    "description": "The HP DeskJet 4355 keeps things simple with print, scan and copy in a low-cost package. It includes a three month Instant Ink trial and AI-capable printing features. It is one of the most affordable full all-in-ones in this list.\n\nThe trial softens the early cartridge cost for a new homeschool setup still figuring out its real print volume. Once it ends, standard cartridge economics apply, so families printing more than light to moderate volume will feel the cost. It has no feeder and is not built for sustained high-volume printing.\n\nAgainst the Canon PIXMA TS6520 it has no display and no duplex but costs less. Compared with the Epson EcoTank ET-2400 it is cheaper to buy and dearer to run. Choose it for a budget-conscious start while you learn your real volume.",
+    "specs": [
       "Color inkjet all-in-one: print, scan, copy",
       "3-month Instant Ink trial included",
       "Wireless printing",
       "AI-capable printing features",
       "Compact, budget-friendly design"
     ],
-    pros: [
+    "pros": [
       "Very low upfront price",
       "Instant Ink trial softens early ink costs",
       "Scan and copy included",
       "Simple setup for a first-time homeschool printer"
     ],
-    cons: [
-      "Standard cartridge costs return after the trial period",
+    "cons": [
+      "Standard cartridge costs return after the trial",
       "Not built for sustained high-volume printing",
       "No automatic document feeder"
     ],
-    bestFor: "Budget-conscious homeschools just starting out and testing their real print volume",
+    "bestFor": "Budget-conscious homeschools just starting out and testing their real print volume"
   },
   {
-    id: "canon-pixma-tr4720-white",
-    rank: 4,
-    badge: "Best with Auto Document Feeder",
-    name: "Canon PIXMA TR4720 All-in-One Wireless Printer",
-    price: "$69.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31nVDhGd67L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09CDXC13T?tag=deskfinds0d-20",
-    description:
-      "The PIXMA TR4720 stands out among the budget picks in this list for including an automatic document feeder, genuinely useful for a homeschool parent scanning a stack of completed worksheets or grading records in one pass instead of feeding pages one at a time. Built-in fax is a legacy feature most households won't use, but it doesn't add meaningful cost.\n\nMobile printing lets a parent send a worksheet from a phone or tablet without walking to a desktop computer, a small convenience that matters during a busy lesson block.\n\nLow price for the included feature set. On the other hand, cartridge-based ink costs more at high volume. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "canon-pixma-tr4720-white",
+    "rank": 4,
+    "badge": "Best with Auto Document Feeder",
+    "name": "Canon PIXMA TR4720 All-in-One Wireless Printer",
+    "price": "$69.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31nVDhGd67L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXC13T?tag=deskfinds0d-20",
+    "description": "The Canon PIXMA TR4720 stands out among the budget picks for including an automatic document feeder. It is a color inkjet all-in-one with mobile printing support, built-in fax and wireless connectivity. The feeder is useful for a parent scanning a stack of completed worksheets or grading records in one pass.\n\nBuilt-in fax is a legacy feature most households will not use, but it does not add meaningful cost. Mobile printing lets a parent send a worksheet from a phone or tablet. The cartridge-based ink costs more at high volume, and it is not built for sustained daily printing.\n\nAgainst the Canon PIXMA TS6520 it adds the feeder but loses the OLED display and duplex. Compared with the Epson Workforce WF-2930 it has fewer features but is simpler. Choose it if you regularly scan stacks of completed work.",
+    "specs": [
       "Color inkjet all-in-one with auto document feeder",
       "Mobile printing support",
       "Built-in fax (legacy feature)",
       "Wireless connectivity",
       "Compact home printer design"
     ],
-    pros: [
-      "Auto document feeder speeds up scanning multi-page work",
-      "Low price for the included feature set",
+    "pros": [
+      "Feeder speeds up scanning multi-page work",
+      "Low price for the feature set",
       "Mobile printing from phone or tablet",
       "Simple setup"
     ],
-    cons: [
-      "Cartridge-based ink costs more at high volume",
+    "cons": [
+      "Cartridge ink costs more at high volume",
       "Fax feature is unnecessary for most households",
       "Not built for sustained daily high-volume printing"
     ],
-    bestFor: "Parents who regularly scan stacks of completed worksheets or grading records",
+    "bestFor": "Parents who regularly scan stacks of completed worksheets or grading records"
   },
   {
-    id: "epson-workforce-wf-2930-basic-aio",
-    rank: 5,
-    badge: "Best for Fax and Multi-Page Scanning",
-    name: "Epson Workforce WF-2930 Wireless All-in-One Printer",
-    price: "$99.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31H9Yu3i01L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BDD46HFV?tag=deskfinds0d-20",
-    description:
-      "The Workforce WF-2930 packs an automatic document feeder, fax, duplex printing, and a small color display into a budget-friendly all-in-one, a fuller feature set than most printers at this price. Duplex printing helps cut paper use on longer reading assignments or multi-page lesson packets.\n\nLike the other cartridge-based picks in this list, cost per page will run higher than an ink-tank printer once volume climbs, making this best suited to a homeschool with moderate rather than heavy daily printing needs.\n\nDuplex printing saves paper on long assignments. That's a real strength, but weigh it against the flip side: cartridge ink costs more per page at high volume.",
-    specs: [
+    "id": "epson-workforce-wf-2930-basic-aio",
+    "rank": 5,
+    "badge": "Best for Fax and Multi-Page Scanning",
+    "name": "Epson Workforce WF-2930 Wireless All-in-One Printer",
+    "price": "$99.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31H9Yu3i01L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDD46HFV?tag=deskfinds0d-20",
+    "description": "The Epson Workforce WF-2930 packs a feeder, fax, duplex printing and a 1.4 inch color display into a budget-friendly all-in-one. It is a color inkjet that prints, scans, copies and faxes with automatic 2-sided printing. That is a fuller feature set than most printers in this tier.\n\nDuplex helps cut paper use on longer reading assignments or multi-page lesson packets. Like the other cartridge picks, cost per page runs higher than an ink tank printer once volume climbs. Ink can also dry out over slow weeks like summer break.\n\nAgainst the Canon PIXMA TR4720 it adds duplex and a display along with the feeder and fax. Compared with the Brother DCP-L2640DW it keeps color but costs more per page for text. Choose it for fax and multi-page scanning alongside moderate daily printing.",
+    "specs": [
       "Color inkjet all-in-one: print, scan, copy, fax",
       "Automatic document feeder",
       "Automatic 2-sided printing",
       "1.4-inch color display",
       "Cartridge-based ink system"
     ],
-    pros: [
-      "Full feature set for the price: ADF, fax, duplex",
-      "Duplex printing saves paper on long assignments",
+    "pros": [
+      "Full feature set: feeder, fax, duplex",
+      "Duplex saves paper on long assignments",
       "Simple color display for status checks",
-      "Compact enough for a shared homeschool desk"
+      "Compact enough for a shared desk"
     ],
-    cons: [
-      "Cartridge ink costs more per page at high volume",
-      "Not ideal for a homeschool with heavy daily printing",
-      "Ink can dry out over slow weeks like summer break"
+    "cons": [
+      "Cartridge ink costs more per page at volume",
+      "Not ideal for heavy daily printing",
+      "Ink can dry out over slow weeks"
     ],
-    bestFor: "Homeschools that need fax and multi-page scanning alongside moderate daily printing",
+    "bestFor": "Homeschools that need fax and multi-page scanning alongside moderate daily printing"
   },
   {
-    id: "canon-pixma-mg3620-color-inkjet",
-    rank: 6,
-    badge: "Best for Tablet Printing",
-    name: "Canon PIXMA MG3620 Wireless All-in-One Color Inkjet Printer",
-    price: "$122.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31BXOlNqjZL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B010A7TZ76?tag=deskfinds0d-20",
-    description:
-      "The PIXMA MG3620 emphasizes mobile and tablet printing, a genuinely useful trait for homeschool curricula delivered as PDFs or apps on an iPad, letting a parent send a worksheet straight from the tablet a kid is already using for lessons. Wireless setup covers the basics for a shared home network.\n\nIt is a print, scan, copy all-in-one without an automatic document feeder or fax, which keeps the design simple but limits it for anyone needing to scan multi-page stacks regularly.\n\nWorth calling out specifically: simple print, scan, copy feature set. The catch is no automatic document feeder for multi-page scans.",
-    specs: [
+    "id": "canon-pixma-mg3620-color-inkjet",
+    "rank": 6,
+    "badge": "Best for Tablet Printing",
+    "name": "Canon PIXMA MG3620 Wireless All-in-One Color Inkjet Printer",
+    "price": "$122.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31BXOlNqjZL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B010A7TZ76?tag=deskfinds0d-20",
+    "description": "The Canon PIXMA MG3620 emphasizes mobile and tablet printing. It is a color inkjet all-in-one that prints, scans and copies over wireless, with no automatic document feeder. It uses a cartridge-based ink system.\n\nThat emphasis is useful for homeschool curricula delivered as PDFs or apps on an iPad. A parent can send a worksheet straight from the tablet a child is already using for lessons. The simple feature set has no fax and no feeder.\n\nAgainst the Canon PIXMA TR4720 it trades the feeder for a tablet-first focus. Compared with the Canon PIXMA TS6520 it has no OLED display or duplex. Choose it for curricula that run mainly through a tablet or iPad.",
+    "specs": [
       "Color inkjet all-in-one: print, scan, copy",
       "Mobile and tablet printing emphasis",
       "Wireless connectivity",
       "No automatic document feeder",
       "Cartridge-based ink system"
     ],
-    pros: [
+    "pros": [
       "Strong tablet and mobile printing support",
       "Simple print, scan, copy feature set",
       "Reliable wireless setup",
       "Works well with iPad-based curricula"
     ],
-    cons: [
-      "No automatic document feeder for multi-page scans",
+    "cons": [
+      "No feeder for multi-page scans",
       "No fax",
-      "Cartridge ink costs more at high volume than an ink tank"
+      "Cartridge ink costs more at high volume"
     ],
-    bestFor: "Homeschools running curricula primarily through a tablet or iPad",
+    "bestFor": "Homeschools running curricula primarily through a tablet or iPad"
   },
   {
-    id: "brother-dcp-l2640dw-mono-laser",
-    rank: 7,
-    badge: "Best for High-Volume Text Worksheets",
-    name: "Brother DCP-L2640DW Wireless Compact Monochrome Laser",
-    price: "$209.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CPLFTPCV?tag=deskfinds0d-20",
-    description:
-      "For a homeschool leaning heavily on black-and-white daily worksheets, math drills, spelling lists, reading comprehension pages, a monochrome laser like the DCP-L2640DW brings cost per page down further than even an ink-tank inkjet can manage for pure text. Duplex printing, copy, and scan are all built in.\n\nToner doesn't dry out over summer break the way inkjet ink can, a genuine advantage for a homeschool printer that might sit unused for weeks at a stretch. The trade-off is no color output at all, so pair it with a color-capable printer if art or science visuals are a regular part of your curriculum.\n\nToner survives summer break without drying out. Set against that, no color output at all. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "brother-dcp-l2640dw-mono-laser",
+    "rank": 7,
+    "badge": "Best for High-Volume Text Worksheets",
+    "name": "Brother DCP-L2640DW Wireless Compact Monochrome Laser",
+    "price": "$209.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=deskfinds0d-20",
+    "description": "The Brother DCP-L2640DW is a monochrome laser with automatic duplex printing, copy, scan and wireless and mobile printing. Its footprint is compact for a homeschool desk. For a homeschool leaning on black and white daily worksheets, it brings cost per page down further than even an ink tank printer for pure text.\n\nMath drills, spelling lists and reading comprehension pages are exactly its sweet spot. Toner does not dry out over summer break the way inkjet ink can. The tradeoffs are no color at all and the highest upfront cost in the list.\n\nAgainst the Epson EcoTank ET-2400 it wins on text cost but loses color. Compared with the Canon PIXMA TS6520 it is overkill for light or mostly color printing. Choose it for math or reading heavy curricula with high-volume black and white worksheets.",
+    "specs": [
       "Monochrome laser engine",
       "Automatic duplex (2-sided) printing",
       "Copy and scan built in",
       "Wireless and mobile printing",
       "Compact footprint for a homeschool desk"
     ],
-    pros: [
-      "Lowest cost per page for high-volume black-and-white worksheets",
+    "pros": [
+      "Lowest cost per page for black and white worksheets",
       "Toner survives summer break without drying out",
-      "Duplex printing saves paper automatically",
+      "Duplex saves paper automatically",
       "Built to last multiple school years"
     ],
-    cons: [
+    "cons": [
       "No color output at all",
       "Highest upfront cost in this list",
-      "Overkill for a homeschool with light or mostly color printing needs"
+      "Overkill for light or mostly color printing"
     ],
-    bestFor: "Math-heavy or reading-heavy curricula with high-volume black-and-white daily worksheets",
+    "bestFor": "Math-heavy or reading-heavy curricula with high-volume black-and-white daily worksheets"
   },
   {
-    id: "hp-smart-tank-5101-refillable",
-    rank: 8,
-    badge: "Best Value Ink Tank",
-    name: "HP Smart Tank 5101 Wireless All-in-One Refillable Printer",
-    price: "$169.89",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41xOh51IRUL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BL466Y41?tag=deskfinds0d-20",
-    description:
-      "The Smart Tank 5101 brings ink-tank economics to a lower price than the EcoTank ET-2400, with 2 years of ink included, a meaningful head start for a homeschool budgeting print costs over an entire school year or more. Print, scan, and copy cover the essentials without extra bulk.\n\nWireless printing runs on 2.4GHz only, so check that against your home router setup, some newer routers default to 5GHz on their main network and need a 2.4GHz guest band enabled for this printer to join.\n\nA genuine advantage here is that ink-tank economics for high-volume printing. The tradeoff is 2.4GHz-only wireless can complicate setup on some routers.",
-    specs: [
+    "id": "hp-smart-tank-5101-refillable",
+    "rank": 8,
+    "badge": "Best Value Ink Tank",
+    "name": "HP Smart Tank 5101 Wireless All-in-One Refillable Printer",
+    "price": "$169.89",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41xOh51IRUL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41?tag=deskfinds0d-20",
+    "description": "The HP Smart Tank 5101 brings ink tank economics to a lower price than the Epson EcoTank ET-2400. It includes two years of ink and prints, scans and copies over wireless. Its footprint is compact versus larger tank models.\n\nThe two years of included ink is a meaningful head start for a homeschool budgeting print costs over a school year or more. Wireless runs on 2.4GHz only, so check that against your router, since some newer routers default to 5GHz. It has no feeder and no automatic duplex listed.\n\nAgainst the EcoTank ET-2400 it saves upfront and bundles ink, but it lacks some of the Epson's polish. Compared with the Canon PIXMA TS6520 it has no display or duplex but costs far less to run. Choose it for tank savings on a tighter upfront budget.",
+    "specs": [
       "Refillable ink tank system with 2 years of ink included",
       "Print, scan, and copy",
       "Wireless printing (2.4GHz only)",
       "Compact footprint versus larger ink-tank models",
       "No automatic document feeder"
     ],
-    pros: [
-      "2 years of ink included offsets a full homeschool budget cycle",
-      "Ink-tank economics for high-volume printing",
-      "More compact than some other ink-tank models",
+    "pros": [
+      "Two years of included ink covers a budget cycle",
+      "Ink tank economics for high-volume printing",
+      "More compact than some tank models",
       "Lower upfront price than the EcoTank ET-2400"
     ],
-    cons: [
-      "2.4GHz-only wireless can complicate setup on some routers",
+    "cons": [
+      "2.4GHz-only wireless can complicate setup",
       "No automatic document feeder",
       "No automatic duplex printing listed"
     ],
-    bestFor: "Homeschools wanting ink-tank savings on a tighter upfront budget",
+    "bestFor": "Homeschools wanting ink-tank savings on a tighter upfront budget"
   }
 ];
 
@@ -303,49 +294,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "Cost per page at real homeschool volume",
-    description: "Weighed cartridge versus ink-tank economics specifically against homeschool print volume, which runs far higher than typical occasional home use.",
+    "title": "Volume and cost per page",
+    "description": "We compared each printer's ink system against homeschool volume. Tank and laser models came out ahead, and the cartridge models lost points at high volume. The Epson EcoTank ET-2400 and Brother DCP-L2640DW scored best."
   },
   {
-    title: "Kid-durability and ease of use",
-    description: "Considered button layout simplicity and how forgiving each printer is of a curious kid pressing the wrong button or yanking paper mid-print.",
+    "title": "Idle ink and summer break",
+    "description": "We looked at how each system holds up through slow weeks. Toner and tanks scored higher than small cartridges. The Canon PIXMA TS6520 lost points for drying risk."
   },
   {
-    title: "Document workflow fit",
-    description: "Checked for automatic document feeders and duplex printing, both of which matter for scanning completed worksheets and printing long reading assignments efficiently.",
+    "title": "Feeder and scanning",
+    "description": "We checked for feeders and scan features. The Canon PIXMA TR4720 and Epson Workforce WF-2930 earned credit for scanning stacks. Printers without feeders scored lower for grading records."
   },
   {
-    title: "Mobile and tablet compatibility",
-    description: "Evaluated wireless and app-based printing support, since many homeschool curricula are delivered as PDFs or apps on a shared family tablet.",
+    "title": "Mobile and tablet printing",
+    "description": "We checked tablet and phone printing support. The Canon PIXMA MG3620 earned credit for iPad-based curricula. Wireless limits like the HP Smart Tank 5101's 2.4GHz were noted."
   },
   {
-    title: "Value across a full school year",
-    description: "Weighed upfront price against ink cost projected across a 9 to 10 month school year rather than a single month, which changes which pick is actually cheaper.",
+    "title": "Footprint and desk fit",
+    "description": "We noted compact bodies against bulky tank printers. The Canon PIXMA TS6520 is small, while the Epson EcoTank ET-2400 takes more room. A printer that fits a shared homeschool desk scored higher."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Match actual size and capacity to your real need, not the category label alone",
-    "explanation": "Listings for a printer often use a size or capacity label (\"compact,\" \"large,\" \"heavy-duty\") that isn't standardized across brands, so the same label can mean meaningfully different actual dimensions or capacity from one product to the next.\n\nThis matters because buying based on the category label rather than the specific listed dimensions or capacity is a common way to end up with something that doesn't actually fit your space or handle your real load.\n\nCheck the listing for exact measurements or a stated capacity figure, and compare that directly against your actual space or need, not just the marketing size category."
+    "criterion": "Monthly page volume",
+    "explanation": "Homeschools can print hundreds of pages a month, far more than a typical home office. Volume decides whether a cartridge printer or a tank printer makes sense. The Epson EcoTank ET-2400 and HP Smart Tank 5101 suit heavy volume, and the Canon PIXMA TS6520 suits moderate loads. Track a month of printing before you buy."
   },
   {
-    "criterion": "Verify build material and construction quality from reviews, not just spec-sheet claims",
-    "explanation": "A product description can describe material or construction in flattering terms that don't always hold up under real, sustained use, and the gap between a listing's claimed quality and its actual durability only shows up in how the product performs after weeks or months of real use, not in day-one photos.\n\nThis matters more for anything you'll use daily or under real load, less for occasional light use where durability matters less.\n\nCheck reviews specifically for mentions of how the printer holds up over time, not just unboxing-day impressions, and treat a listing's own quality claims as a starting point to verify, not a guarantee."
+    "criterion": "Cost per page by ink system",
+    "explanation": "Cartridge inkjets cost less to buy and more to feed. Ink tank models such as the Epson EcoTank ET-2400 have a much lower cost per page. A laser like the Brother DCP-L2640DW is the cheapest for black and white worksheets. Match the system to your color mix."
   },
   {
-    "criterion": "Confirm any headline feature actually works as advertised, not just that it's listed",
-    "explanation": "A feature appearing in a product's bullet points doesn't guarantee it performs well in practice, some features are functional but limited, and a few are closer to a marketing checkbox than a genuinely useful capability.\n\nThis matters directly if a specific feature is the main reason you're choosing this printer over a simpler, cheaper alternative, since a feature that underperforms in practice undermines the whole reason for paying more.\n\nCheck reviews specifically for real-world experiences with the exact feature that matters most to you, not just whether the feature is listed at all."
+    "criterion": "Summer-break ink drying",
+    "explanation": "Cartridge ink can dry out during slow weeks like summer break. Toner in the Brother DCP-L2640DW does not dry, and tank ink is more forgiving. Print a page now and then to keep cartridge printers healthy. This matters more for homeschools with seasonal schedules."
   },
   {
-    "criterion": "Weigh review count alongside rating, not rating alone",
-    "explanation": "A high star rating built on a small number of reviews carries meaningfully less confidence than a slightly lower rating built on a large, established review base, since a small sample can be skewed by a handful of early, enthusiastic buyers before any longer-term issues would show up in later reviews.\n\nThis matters more for a purchase you're relying on to perform consistently over time, less for a low-stakes, easily replaceable item.\n\nCheck both the star rating and the review count together for any printer you're considering, and treat a high rating on a very small review count as a promising but less-proven signal."
+    "criterion": "Feeder for grading and records",
+    "explanation": "A feeder scans stacks of completed worksheets in one pass. The Canon PIXMA TR4720 and Epson Workforce WF-2930 both include one. Without it, you place each page by hand. Decide how often you scan stacks."
   },
   {
-    "criterion": "Check compatibility and fit with your existing setup before ordering",
-    "explanation": "A printer that looks like a straightforward fit in photos can still have a compatibility detail, a connector type, a mounting requirement, a size threshold, that doesn't match your existing setup, and this kind of mismatch is one of the most common and avoidable reasons for a return.\n\nThis matters directly if the product needs to physically connect to, mount on, or otherwise integrate with something you already own.\n\nCheck the listing's specific compatibility details against your exact existing setup, not just the general product category, before ordering."
+    "criterion": "Tablet and mobile printing",
+    "explanation": "Many curricula arrive as PDFs on an iPad. The Canon PIXMA MG3620 emphasizes tablet printing, and the TR4720 supports mobile printing. Confirm your device works with the printer's app. A quick test avoids frustration."
+  },
+  {
+    "criterion": "Duplex and paper cost",
+    "explanation": "Duplex saves paper on longer assignments. The Canon PIXMA TS6520, Epson Workforce WF-2930 and Brother DCP-L2640DW all include it. Over a school year, that cuts the paper bill. Check that duplex is automatic, not manual."
   }
 ];
 
@@ -357,84 +352,124 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Print Volume",
+    "intro": "Match the printer to your homeschool load.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your volume",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest average rating",
-          "Canon PIXMA TS6520 Wireless Color Inkjet Printer"
+          "Moderate, simple needs",
+          "Canon PIXMA TS6520."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "Canon PIXMA TS6520 Wireless Color Inkjet Printer"
+          "High worksheet and color volume",
+          "Epson EcoTank ET-2400."
+        ],
+        [
+          "Heavy black and white text",
+          "Brother DCP-L2640DW."
+        ],
+        [
+          "Starting out, unsure of volume",
+          "HP DeskJet 4355."
+        ],
+        [
+          "Tank savings on a tighter budget",
+          "HP Smart Tank 5101."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $70",
-          "HP DeskJet 4355 Wireless All"
+          "Entry tier",
+          "HP DeskJet 4355 or Canon PIXMA TR4720."
         ],
         [
-          "Up to $210",
-          "Brother DCP"
+          "Entry to mid tier",
+          "Epson Workforce WF-2930 or Canon PIXMA MG3620."
+        ],
+        [
+          "Mid tier",
+          "Canon PIXMA TS6520 or HP Smart Tank 5101."
+        ],
+        [
+          "Premium tier",
+          "Epson EcoTank ET-2400 or Brother DCP-L2640DW."
         ]
       ]
     }
   },
   {
-    "subheading": "HP DeskJet 4355 Wireless All vs Brother DCP",
+    "subheading": "Ink Tank vs Cartridge",
+    "intro": "Upfront cost against running cost.",
     "cards": [
       {
-        "label": "HP DeskJet 4355 Wireless All",
-        "text": "The lower-priced option in this comparison, worth checking its actual specs and review history against your specific need before assuming it's enough."
+        "label": "Ink tank",
+        "text": "Low cost per page and no cartridge swaps. Epson EcoTank ET-2400 and HP Smart Tank 5101 suit heavy volume but are bulkier."
       },
       {
-        "label": "Brother DCP",
-        "text": "The higher-priced option, worth it if it offers real, checkable headroom in build quality, capacity, or features over the cheaper pick."
+        "label": "Cartridge",
+        "text": "Cheaper to buy, dearer to feed, and ink can dry in summer. Canon PIXMA TS6520, TR4720, MG3620, HP DeskJet 4355 and Epson Workforce WF-2930 fit light use."
       }
     ],
-    "note": "Default to HP DeskJet 4355 Wireless All unless your specific need genuinely calls for the pricier pick's extra headroom."
+    "note": "Choose a tank model for heavy volume and a cartridge model for light use."
   },
   {
-    "subheading": "By Review Base Confidence",
+    "subheading": "By Scanning and Device Needs",
+    "intro": "Choose by how you handle completed work and lessons.",
     "table": {
       "headers": [
-        "Your priority",
+        "Need",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Largest, most-established review base",
-          "Canon PIXMA TS6520 Wireless Color Inkjet Printer"
+          "Scan stacks of work",
+          "Canon PIXMA TR4720 or Epson Workforce WF-2930."
+        ],
+        [
+          "Print from an iPad",
+          "Canon PIXMA MG3620."
+        ],
+        [
+          "Clear display for status",
+          "Canon PIXMA TS6520."
+        ],
+        [
+          "Fax and feeder",
+          "Epson Workforce WF-2930."
+        ],
+        [
+          "No scanning, cheapest text",
+          "Brother DCP-L2640DW."
         ]
       ]
     }
   },
   {
-    "subheading": "For a First-Time Buyer Specifically",
+    "subheading": "For Worksheets and Reading Packets Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Clear, specific dimensions or capacity and a real, established review history, not just marketing language."
+        "text": "Duplex printing, a low cost per page and ink that survives summer break. Check the tray holds a few hundred sheets."
       },
       {
         "label": "In this comparison",
-        "text": "Canon PIXMA TS6520 Wireless Color Inkjet Printer is worth checking against its listed specs before buying, given its strong review base."
+        "text": "Brother DCP-L2640DW covers black and white packets cheaply, and Epson EcoTank ET-2400 covers color worksheets."
       }
     ]
   },
@@ -443,40 +478,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You need real durability and feature depth for regular use, where Brother DCP's build gives real headroom over the cheaper picks."
+        "text": "You print several hundred pages a month. Epson EcoTank ET-2400 and Brother DCP-L2640DW cost more upfront but less to run."
       },
       {
         "label": "Save if",
-        "text": "You only need this for light or occasional use, where HP DeskJet 4355 Wireless All covers the same job at a lower price."
+        "text": "You print lightly. HP DeskJet 4355 and Canon PIXMA TR4720 cover basics at the low end."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "How much do homeschool families actually print each month?",
-    a: "It's higher than most people expect. 1 to 3 kids can realistically generate 500 to 1,000 color pages a month from worksheets, art projects, and reading material, plus another 200 to 400 black-and-white pages. That volume is genuinely high compared to typical occasional home printing, which is why an ink-tank printer often makes more financial sense for homeschooling than it would for a household that prints rarely.",
+    "q": "Is an ink tank printer worth it for homeschooling?",
+    "a": "If you print several hundred pages a month, yes. The Epson EcoTank ET-2400 and HP Smart Tank 5101 cost less per page than cartridge printers. For light printing, a cartridge model such as the Canon PIXMA TS6520 is cheaper to start."
   },
   {
-    q: "Is an ink-tank printer worth the extra upfront cost for homeschooling?",
-    a: "Usually, yes, if your monthly volume is in the hundreds of pages. The Epson EcoTank ET-2400 and HP Smart Tank 5101 cost more upfront than a basic cartridge inkjet, but bottle refills at $15 to $20 typically last months even at high volume, versus $30 to $60 a month in cartridges at that same volume. Most homeschool households recover the price difference within a single school year.",
+    "q": "What mistake do homeschool parents make buying a printer?",
+    "a": "Choosing by sticker price without checking volume. A cheap cartridge printer can cost more over a school year than a tank model. Estimate pages per month first."
   },
   {
-    q: "What should I do about wall charts, posters, or maps my curriculum requires?",
-    a: "None of the compact printers built for a homeschool desk handle A3 or 11x17 large-format printing. For occasional large-format needs, using a local print shop is typically cheaper and more practical than buying a dedicated large-format printer that would otherwise sit unused most of the year.",
+    "q": "Is the Brother laser better than an EcoTank for worksheets?",
+    "a": "For black and white text, yes. The Brother DCP-L2640DW has the lowest cost per page and no drying risk. For color worksheets, the Epson EcoTank ET-2400 is the better pick."
   },
   {
-    q: "Will my printer's ink dry out over summer break?",
-    a: "It can, for cartridge-based printers. Cartridges left idle for a few weeks or months can dry out, leading to wasted ink on auto-cleaning cycles when you resume printing in the fall. Ink-tank printers like the EcoTank ET-2400 or Smart Tank 5101 largely avoid this cost since bottle-fed ink doesn't dry out inside the printhead the way small cartridges do.",
+    "q": "How do I print from an iPad?",
+    "a": "Connect the printer to Wi-Fi, then use AirPrint or the maker's app on the iPad. The Canon PIXMA MG3620 emphasizes tablet printing. Print a test page to confirm."
   },
   {
-    q: "Which printer is best for scanning completed worksheets in bulk?",
-    a: "Look for an automatic document feeder, which lets you scan a stack of pages in one pass instead of feeding them one at a time. The Canon PIXMA TR4720 and Epson Workforce WF-2930 both include one, making them the better picks in this list for parents who regularly scan multi-page assignments or grading records.",
+    "q": "How do I care for a printer during summer break?",
+    "a": "Print a page every week or two so ink keeps flowing, and keep the printer on a stable power cycle. Toner in the Brother DCP-L2640DW needs no special care. Cartridge models are most at risk."
   },
   {
-    q: "Do I need a printer with fax for homeschooling?",
-    a: "Almost never. Fax is a legacy feature that shows up on a few all-in-ones in this list, including the PIXMA TR4720 and Workforce WF-2930, but it rarely gets used in a homeschool context. Don't let fax sway your decision, focus on cost per page, automatic document feeder support, and color needs instead.",
+    "q": "Do I need a feeder?",
+    "a": "Only if you scan stacks of work. The Canon PIXMA TR4720 and Epson Workforce WF-2930 have one. If you scan a page now and then, a flatbed is fine."
   }
 ];
 

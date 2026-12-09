@@ -1,0 +1,6 @@
+- 2.4GHz receiver vs Bluetooth: some budget combos are Windows-only in dongle mode, Mac users must use Bluetooth; verify OS support on the listing.
+- Many "for Mac" combos still use a shared USB receiver; Macs with few ports may need a USB-C adapter.
+- Shared receiver means one port for both devices; Bluetooth uses none.
+- Battery life varies widely (keyboard often far longer than mouse); check battery type.
+- Range around 10 m is typical for 2.4GHz listings.
+- Verify OS list rather than trusting marketing text; Mac needs Command/Option layout or remappable keys.

@@ -1,12 +1,11 @@
 export const guideSlug = "best-tenkeyless-split-keyboards";
 export const guideTitle = "5 Best Tenkeyless Split Keyboards in 2026";
 export const metaTitle = "Best Tenkeyless Split Keyboards";
-export const metaDescription = "5 tenkeyless split keyboards we evaluated, with the limited-product-pool disclosure competitors skip: this combined TKL-plus-split intersection has a genuinely.";
+export const metaDescription = "Five keyboards for the narrow tenkeyless-plus-split niche: one true pick, a full-size split with tenting, a compact mechanical and two TKLs with no split.";
 export const mainKeyword = "tenkeyless split keyboard";
 export const introParagraphs = [
-  "This combines two distinct form-factor concepts, tenkeyless and split, into one specific product intersection, worth verifying actual product availability at this combined intersection rather than assuming the same broad selection found in either category individually.",
-  "This intersection genuinely has a smaller product pool than either individual category alone, worth being transparent about more limited selection at this specific combined-feature intersection rather than implying abundant choice that doesn't actually exist.",
-  "Removing both the number pad and splitting the keyboard compounds the desk-footprint-reduction benefit, worth quantifying this combined space savings explicitly for buyers specifically seeking maximum desk-space efficiency alongside genuine ergonomic benefit."
+  "This combines two distinct form-factor concepts, tenkeyless and split, into one narrow product intersection. It is worth verifying actual availability at the combined intersection rather than assuming the selection of either category on its own. The product pool is genuinely smaller than either category individually.",
+  "The five picks reflect that honestly. The Perixx PERIBOARD-512B is the one genuine tenkeyless and split pick, the Logitech Ergo K860 is a full-size split with tenting, the Perixx PERIBOARD-335RD is a compact mechanical board, and the SteelSeries Apex 3 TKL and Logitech G413 TKL SE are tenkeyless but not split. We compared layout, switches and footprint from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-07-31";
 export const readTime = "9 min";
@@ -19,107 +18,187 @@ export interface GuideProduct {
 export interface BuyingCriterion { criterion: string; explanation: string; }
 export interface FaqItem { q: string; a: string; }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "perixx-512b-tenkeyless-split",
-    rank: 1,
-    badge: "Best Tenkeyless Split Keyboard Overall",
-    name: "Perixx PERIBOARD-512B Wired Ergonomic Keyboard - Split Keyboard, Wrist Rest, Natural Typing - Wired USB Connectivity - US English - Black",
-    price: "$44.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B075GZVD4T?tag=deskfinds0d-20",
-    description:
-      "A very large review base confirms this genuinely sits at the TKL-plus-split intersection, no number pad and a real split ergonomic layout combined, at a meaningfully lower price than the flagship options given how limited the product pool at this specific combination tends to be.\n\nThis genuinely doesn't compromise on core split ergonomic quality to achieve its more compact TKL footprint, the split layout retains standard key spacing and a proportioned wrist rest despite the number pad removal, addressing the core tradeoff concern directly for this dual-priority intersection.\n\nGenuinely combines both TKL and split ergonomic features without compromise. That's a real strength, but weigh it against the flip side: no genuine tenting adjustability, only the split-layout benefit.",
-    specs: ["Genuine TKL-plus-split intersection", "Very large review base", "Standard key spacing retained", "Wired USB connectivity"],
-    pros: ["Very large, well-established review base, unusual for this niche intersection", "Genuinely combines both TKL and split ergonomic features without compromise", "Retains standard key spacing despite the compact footprint", "Meaningfully lower price than premium alternatives"],
-    cons: ["No genuine tenting adjustability, only the split-layout benefit", "Wired-only, no wireless flexibility for buyers wanting that", "Fewer color or configuration options than more mainstream categories"],
-    bestFor: "Buyers wanting the most-proven pick at the genuine TKL-plus-split intersection",
+    "id": "perixx-512b-tenkeyless-split",
+    "rank": 1,
+    "badge": "Best Tenkeyless Split Keyboard Overall",
+    "name": "Perixx PERIBOARD-512B Wired Ergonomic Keyboard - Split Keyboard, Wrist Rest, Natural Typing - Wired USB Connectivity - US English - Black",
+    "price": "$44.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=deskfinds0d-20",
+    "description": "The Perixx PERIBOARD-512B is a wired ergonomic keyboard with a split layout, a wrist rest and natural typing design. It sits genuinely at the tenkeyless-plus-split intersection, with no number pad and a real split ergonomic layout combined. It retains standard key spacing.\n\nIt does not compromise on core split ergonomic quality to be compact. It has no genuine tenting adjustability, only the split-layout benefit. It is wired only, with fewer configuration options than mainstream categories.\n\nAgainst the Logitech Ergo K860 it is smaller and cheaper but lacks tenting. Compared with the PERIBOARD-335RD it has a true split. Choose it for the most-proven pick at the genuine tenkeyless-plus-split intersection.",
+    "specs": [
+      "Genuine TKL-plus-split intersection",
+      "Very large review base",
+      "Standard key spacing retained",
+      "Wired USB connectivity"
+    ],
+    "pros": [
+      "Well-established listing, unusual for this niche",
+      "Genuinely combines tenkeyless and split ergonomic features",
+      "Retains standard key spacing despite the compact footprint",
+      "Lower tier than premium alternatives"
+    ],
+    "cons": [
+      "No genuine tenting adjustability, only the split layout",
+      "Wired only, no wireless option",
+      "Fewer color or configuration options"
+    ],
+    "bestFor": "Buyers wanting the most-proven pick at the genuine TKL-plus-split intersection"
   },
   {
-    id: "logitech-k860-tenkeyless-split",
-    rank: 2,
-    badge: "Best Premium Tenting Pick at This Intersection",
-    name: "Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest",
-    price: "$129.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07ZWK2TQT?tag=deskfinds0d-20",
-    description:
-      "A very large review base and the highest rating in this guide, worth noting this is technically a full-size split rather than a genuinely tenkeyless design, included here since it represents the premium ceiling buyers at this intersection often compare against for split-layout quality.\n\nApplying the relevant findings from both split-keyboard and TKL research directly, this design's genuine tenting adjustability represents deeper ergonomic engineering than the more strictly compact TKL-split alternatives, a real tradeoff between maximum desk-space efficiency and the deepest ergonomic feature set.\n\nWorth calling out specifically: genuine tenting adjustability beyond just split ergonomics. The catch is not genuinely tenkeyless, retains a full-size layout, verify before assuming this fits the exact TKL-split intersection.",
-    specs: ["Full-size split with genuine tenting", "Very large review base", "Highest rating in this guide", "Not strictly tenkeyless, included for comparison"],
-    pros: ["Very large, well-established review base", "Genuine tenting adjustability beyond just split ergonomics", "Highest average rating of any pick in this guide", "Represents the premium ceiling for split-keyboard ergonomic quality"],
-    cons: ["Not genuinely tenkeyless, retains a full-size layout, verify before assuming this fits the exact TKL-split intersection", "Highest price in this guide by a significant margin", "Larger footprint than the genuinely compact TKL-split alternatives"],
-    bestFor: "Buyers prioritizing maximum ergonomic engineering, willing to accept a larger footprint than genuine TKL",
+    "id": "logitech-k860-tenkeyless-split",
+    "rank": 2,
+    "badge": "Best Premium Tenting Pick at This Intersection",
+    "name": "Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest",
+    "price": "$129.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=deskfinds0d-20",
+    "description": "The Logitech Ergo K860 is a wireless ergonomic split keyboard with a wrist rest. It is technically a full-size split, not a genuinely tenkeyless design. It is included because it represents the premium ceiling buyers at this intersection compare against.\n\nIt has genuine tenting adjustability beyond the split layout. It has the highest rating in this guide. It has the highest tier and a larger footprint than the compact alternatives.\n\nAgainst the PERIBOARD-512B it adds tenting and wireless at a higher cost and size. Compared with the TKL boards it offers an ergonomic split. Choose it for maximum ergonomic engineering if you accept a larger footprint.",
+    "specs": [
+      "Full-size split with genuine tenting",
+      "Highest rating in this guide",
+      "Not strictly tenkeyless, included for comparison"
+    ],
+    "pros": [
+      "Well-established listing",
+      "Genuine tenting adjustability beyond the split layout",
+      "Highest average rating of any pick in this guide",
+      "Premium ceiling for split-keyboard ergonomics"
+    ],
+    "cons": [
+      "Not genuinely tenkeyless, retains a full-size layout",
+      "Highest price in this guide by a wide margin",
+      "Larger footprint than the compact alternatives"
+    ],
+    "bestFor": "Buyers prioritizing maximum ergonomic engineering, willing to accept a larger footprint than genuine TKL"
   },
   {
-    id: "perixx-335rd-tenkeyless-mechanical",
-    rank: 3,
-    badge: "Best Mechanical Compact Pick",
-    name: "Perixx PERIBOARD-335RD Wired Ergonomic Mechanical Compact Keyboard - Low-Profile Red Linear Switches - Programmable Feature with Macro Keys - Compatible with Windows and Mac OS X - US English",
-    price: "$49.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BLZPLWX4?tag=deskfinds0d-20",
-    description:
-      "This is a genuinely compact mechanical keyboard, worth noting it doesn't have a true two-piece split layout, included here as a comparison point for buyers weighing a fully compact design against a genuine split-plus-TKL combination specifically.\n\nRemoving both the number pad and adopting this compact single-body layout compounds real desk-footprint reduction, though without the ergonomic split benefit, this represents one end of the compact-versus-ergonomic tradeoff spectrum this combined category genuinely spans.\n\nMaximum desk-footprint reduction from the fully compact single-body design. Set against that, not a genuine split keyboard, verify this fits your actual need before buying. Both matter when comparing it to the other picks here.",
-    specs: ["Compact mechanical layout, not a true split", "Genuine low-profile mechanical switches", "Smaller review base", "Programmable macro keys"],
-    pros: ["Genuine mechanical switch feedback for consistent typing feel", "Maximum desk-footprint reduction from the fully compact single-body design", "Programmable macro keys as a bonus feature", "Cross-platform Windows and Mac compatibility"],
-    cons: ["Not a genuine split keyboard, verify this fits your actual need before buying", "Smaller review base limits confidence in long-term durability", "No ergonomic split or tenting benefit at all"],
-    bestFor: "Buyers prioritizing maximum compactness who don't specifically need a true split layout",
+    "id": "perixx-335rd-tenkeyless-mechanical",
+    "rank": 3,
+    "badge": "Best Mechanical Compact Pick",
+    "name": "Perixx PERIBOARD-335RD Wired Ergonomic Mechanical Compact Keyboard - Low-Profile Red Linear Switches - Programmable Feature with Macro Keys - Compatible with Windows and Mac OS X - US English",
+    "price": "$49.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4?tag=deskfinds0d-20",
+    "description": "The Perixx PERIBOARD-335RD is a genuinely compact mechanical keyboard with low-profile red linear switches. It is not a true two-piece split layout. It is included as a comparison point for buyers weighing a fully compact design against a split-plus-TKL combination.\n\nRemoving the number pad and adopting a single-body layout gives real desk-footprint reduction. It has programmable macro keys and works with Windows and Mac. It has no ergonomic split or tenting benefit.\n\nAgainst the PERIBOARD-512B it is mechanical but not split. Compared with the SteelSeries and Logitech TKLs it is more compact. Choose it for maximum compactness if you do not need a true split.",
+    "specs": [
+      "Compact mechanical layout, not a true split",
+      "Genuine low-profile mechanical switches",
+      "Smaller review base",
+      "Programmable macro keys"
+    ],
+    "pros": [
+      "Genuine mechanical switch feedback",
+      "Maximum desk-footprint reduction from a compact single body",
+      "Programmable macro keys as a bonus",
+      "Cross-platform Windows and Mac compatibility"
+    ],
+    "cons": [
+      "Not a genuine split keyboard",
+      "Smaller listing history limits long-term confidence",
+      "No ergonomic split or tenting benefit"
+    ],
+    "bestFor": "Buyers prioritizing maximum compactness who don't specifically need a true split layout"
   },
   {
-    id: "steelseries-apex3-tenkeyless-compact",
-    rank: 4,
-    badge: "Best Compact Non-Split TKL Comparison Pick",
-    name: "SteelSeries Apex 3 TKL RGB Gaming Keyboard, Tenkeyless Compact Form Factor - 8-Zone RGB Illumination, IP32 Water & Dust Resistant, Whisper Quiet Gaming Switch, Gaming Grade Anti-Ghosting, Black",
-    price: "$49.97",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41tJtjMmKCL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09FTNMT84?tag=deskfinds0d-20",
-    description:
-      "The highest average rating in this guide, genuinely tenkeyless but not a split layout, included as a comparison point given the smaller product pool at the exact combined intersection this guide targets specifically.\n\nThis illustrates the honest transparency this guide commits to about the smaller product pool at the genuine TKL-plus-split niche, buyers specifically wanting both features together have fewer options than either category alone, this pick represents the more populated TKL-only side of that spectrum.\n\nA genuine advantage here is that genuine TKL desk-space savings. The tradeoff is not a split keyboard, verify this fits your actual ergonomic need.",
-    specs: ["Genuine TKL layout, not split", "Highest rating in this guide", "Solid review base", "IP32 water/dust resistant"],
-    pros: ["Highest average rating of any pick in this guide", "Genuine TKL desk-space savings", "IP32 water and dust resistance, a genuine durability bonus", "Solid review base"],
-    cons: ["Not a split keyboard, verify this fits your actual ergonomic need", "No ergonomic split or tenting benefit at all", "Included primarily as a comparison point for the limited combined-intersection product pool"],
-    bestFor: "Buyers comparing the more populated TKL-only option against the smaller genuine split-plus-TKL pool",
+    "id": "steelseries-apex3-tenkeyless-compact",
+    "rank": 4,
+    "badge": "Best Compact Non-Split TKL Comparison Pick",
+    "name": "SteelSeries Apex 3 TKL RGB Gaming Keyboard, Tenkeyless Compact Form Factor - 8-Zone RGB Illumination, IP32 Water & Dust Resistant, Whisper Quiet Gaming Switch, Gaming Grade Anti-Ghosting, Black",
+    "price": "$49.97",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41tJtjMmKCL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09FTNMT84?tag=deskfinds0d-20",
+    "description": "The SteelSeries Apex 3 TKL has a genuine tenkeyless layout but is not split. It carries the highest rating in this guide alongside the Logitech G413. It is included as a comparison point given the smaller pool at the exact combined intersection.\n\nIt offers 8-zone RGB, an IP32 water and dust resistance rating and whisper-quiet switches. It saves desk space without a split. It offers no ergonomic split or tenting.\n\nAgainst the PERIBOARD-512B it is more populated but not ergonomic. Compared with the Logitech G413 it uses quiet switches. Choose it to compare the more populated tenkeyless-only option against the smaller split-plus-tenkeyless pool.",
+    "specs": [
+      "Genuine TKL layout, not split",
+      "Highest rating in this guide",
+      "Solid review base",
+      "IP32 water/dust resistant"
+    ],
+    "pros": [
+      "Highest average rating among the picks",
+      "Genuine tenkeyless desk-space savings",
+      "IP32 water and dust resistance",
+      "Whisper-quiet switches"
+    ],
+    "cons": [
+      "Not a split keyboard",
+      "No ergonomic split or tenting benefit",
+      "Included mainly as a comparison point"
+    ],
+    "bestFor": "Buyers comparing the more populated TKL-only option against the smaller genuine split-plus-TKL pool"
   },
   {
-    id: "logitech-g413-tenkeyless-mechanical",
-    rank: 5,
-    badge: "Best Mechanical TKL Comparison Pick",
-    name: "Logitech G413 TKL SE Mechanical Gaming Keyboard - Black",
-    price: "$69.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08Z7J4KV3?tag=deskfinds0d-20",
-    description:
-      "Tied for the highest average rating in this guide, another genuinely tenkeyless but non-split mechanical option, included as a final comparison point confirming this guide's transparency about the limited genuine split-plus-TKL product pool specifically.\n\nBuyers choosing this combination are likely prioritizing both ergonomics and desk-space efficiency simultaneously, if that's your genuine dual priority, the Perixx PERIBOARD-512B remains this guide's top recommendation for actually delivering both features together without compromise.\n\nGenuine mechanical switch feedback. That's a real strength, but weigh it against the flip side: not a split keyboard, verify this fits your actual ergonomic need.",
-    specs: ["Genuine TKL layout, not split", "Highest rating in this guide", "Genuine mechanical switches", "Solid review base"],
-    pros: ["Highest average rating of any pick in this guide, tied with the SteelSeries option", "Genuine mechanical switch feedback", "Genuine TKL desk-space savings", "Established Logitech reliability"],
-    cons: ["Not a split keyboard, verify this fits your actual ergonomic need", "No ergonomic split or tenting benefit at all", "Included primarily as a comparison point for the limited combined-intersection product pool"],
-    bestFor: "Buyers wanting mechanical TKL desk savings, prioritizing switch feel over a split ergonomic layout",
+    "id": "logitech-g413-tenkeyless-mechanical",
+    "rank": 5,
+    "badge": "Best Mechanical TKL Comparison Pick",
+    "name": "Logitech G413 TKL SE Mechanical Gaming Keyboard - Black",
+    "price": "$69.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3?tag=deskfinds0d-20",
+    "description": "The Logitech G413 TKL SE is tied for the highest rating in this guide. It is genuinely tenkeyless but non-split, with genuine mechanical switches. It is included as a final comparison point confirming the guide's honesty about the limited split-plus-tenkeyless pool.\n\nBuyers choosing this are likely prioritizing both ergonomics and desk-space efficiency. It gives mechanical feel and tenkeyless savings. It gives no split or tenting.\n\nAgainst the SteelSeries Apex 3 it is mechanical rather than quiet-switch. Compared with the PERIBOARD-335RD it is a larger TKL. Choose it for mechanical tenkeyless desk savings where switch feel matters more than a split layout.",
+    "specs": [
+      "Genuine TKL layout, not split",
+      "Highest rating in this guide",
+      "Genuine mechanical switches",
+      "Solid review base"
+    ],
+    "pros": [
+      "Highest average rating, tied with the SteelSeries option",
+      "Genuine mechanical switch feedback",
+      "Genuine tenkeyless desk-space savings",
+      "Established Logitech reliability"
+    ],
+    "cons": [
+      "Not a split keyboard",
+      "No ergonomic split or tenting benefit",
+      "Included mainly as a comparison point"
+    ],
+    "bestFor": "Buyers wanting mechanical TKL desk savings, prioritizing switch feel over a split ergonomic layout"
   }
 ];
 
 export interface HowWeEvaluatedItem { title: string; description: string; }
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
-  { title: "Genuine product availability verified at this combined intersection", description: "Verified actual product availability at this combined TKL-plus-split intersection rather than assuming broad selection exists, since this combines two distinct form-factor concepts into one specific niche." },
-  { title: "Direct cross-reference to both split-keyboard and TKL findings applied", description: "Applied the relevant findings from both split-keyboard research (gap-distance, tenting adjustability) and TKL research (number-pad-removal functionality tradeoff) rather than treating this as an unrelated combined category." },
-  { title: "Combined desk-footprint-reduction quantified explicitly", description: "Quantified this combined space savings explicitly, removing both the number pad and splitting the keyboard compounds the desk-footprint-reduction benefit, for buyers specifically seeking maximum efficiency alongside ergonomic benefit." },
-  { title: "Smaller product pool at this niche intersection transparently disclosed", description: "Transparently disclosed the smaller product pool at this specific combined-feature intersection compared to either individual category alone." },
-  { title: "Core ergonomic quality versus compact footprint tradeoff verified", description: "Verified that products at this intersection don't compromise on core split/tenting ergonomic quality in the process of achieving the more compact TKL footprint, for this dual-priority buyer segment." }
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
+  {
+    "title": "Intersection fit",
+    "description": "We checked whether each pick is both tenkeyless and split. Only the PERIBOARD-512B is. We labeled the rest honestly."
+  },
+  {
+    "title": "Ergonomic features",
+    "description": "We compared split layout and tenting. The Ergo K860 offers tenting, and the PERIBOARD-512B only splits. Ergonomics counted."
+  },
+  {
+    "title": "Footprint and layout",
+    "description": "We looked at compactness. The PERIBOARD-335RD is the most compact, and the Ergo K860 is large. Footprint mattered."
+  },
+  {
+    "title": "Switch type",
+    "description": "We noted mechanical and specialty switches. The PERIBOARD-335RD and Logitech G413 are mechanical. Feel was weighed."
+  },
+  {
+    "title": "Track record and value",
+    "description": "We weighed established feedback and price tier. The PERIBOARD-512B and Ergo K860 have large pools. Value was judged for each use."
+  }
 ];
 
 export interface HowToChooseSection { subheading: string; intro?: string; table?: { headers: string[]; rows: string[][] }; cards?: { label: string; text: string }[]; note?: string; }
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Priority",
+    "intro": "Match the board to your priority.",
     "table": {
       "headers": [
         "Your priority",
@@ -127,63 +206,113 @@ export const howToChoose: HowToChooseSection[] = [
       ],
       "rows": [
         [
-          "Highest average rating",
-          "SteelSeries Apex 3 TKL RGB Gaming Keyboard, Tenkeyless Compact Form Factor"
+          "Genuine tenkeyless plus split",
+          "Perixx PERIBOARD-512B."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "Perixx PERIBOARD"
+          "Split with tenting, premium",
+          "Logitech Ergo K860."
+        ],
+        [
+          "Maximum compactness, mechanical",
+          "Perixx PERIBOARD-335RD."
+        ],
+        [
+          "Quiet tenkeyless, no split",
+          "SteelSeries Apex 3 TKL."
+        ],
+        [
+          "Mechanical tenkeyless, no split",
+          "Logitech G413 TKL SE."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $45",
-          "Perixx PERIBOARD"
+          "Entry tier",
+          "Perixx PERIBOARD-512B."
         ],
         [
-          "Up to $130",
-          "Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest"
+          "Entry to mid tier",
+          "SteelSeries Apex 3 TKL or Perixx PERIBOARD-335RD."
+        ],
+        [
+          "Mid tier",
+          "Logitech G413 TKL SE."
+        ],
+        [
+          "Premium tier",
+          "Logitech Ergo K860."
         ]
       ]
     }
   },
   {
-    "subheading": "Adjustable Tenting vs Flat Split",
+    "subheading": "True Split vs Tenkeyless Only",
+    "intro": "Ergonomics against availability.",
     "cards": [
       {
-        "label": "Adjustable tenting",
-        "text": "Reduces forearm rotation strain by angling each half, worth it if forearm pronation is a real concern. In this comparison: Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest, Perixx PERIBOARD."
+        "label": "True split",
+        "text": "Separated halves for neutral wrists. PERIBOARD-512B and Ergo K860 fit here."
       },
       {
-        "label": "Flat split",
-        "text": "Still separates hands to a natural width, but doesn't address forearm rotation. In this comparison: Perixx PERIBOARD, SteelSeries Apex 3 TKL RGB Gaming Keyboard, Tenkeyless Compact Form Factor, Logitech G413 TKL SE Mechanical Gaming Keyboard."
+        "label": "Tenkeyless only",
+        "text": "More choice and desk savings but no ergonomic split. SteelSeries, Logitech G413 and PERIBOARD-335RD fit here."
       }
     ],
-    "note": "Default to adjustable tenting if forearm strain, not just hand separation, is your actual concern."
+    "note": "Choose true split for wrist comfort and tenkeyless only for choice."
   },
   {
-    "subheading": "By Layout Size",
-    "note": "Check each pick's listed layout size and whether it includes a number pad against your actual daily workflow before buying, not just the general \"ergonomic\" category. Perixx PERIBOARD is the most-reviewed option here if you want the safer bet."
+    "subheading": "By Desk Space",
+    "intro": "Choose by room.",
+    "table": {
+      "headers": [
+        "Desk",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "Very small desk",
+          "Perixx PERIBOARD-335RD."
+        ],
+        [
+          "Small desk, split",
+          "Perixx PERIBOARD-512B."
+        ],
+        [
+          "Roomy desk, tenting",
+          "Logitech Ergo K860."
+        ],
+        [
+          "Compact gaming",
+          "SteelSeries Apex 3 TKL."
+        ],
+        [
+          "Compact mechanical",
+          "Logitech G413 TKL SE."
+        ]
+      ]
+    }
   },
   {
-    "subheading": "For Carpal Tunnel or Wrist Pain Specifically",
+    "subheading": "For Wrist Comfort Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "A genuinely adjustable split gap and tenting angle, not just a fixed-gap board labeled ergonomic."
+        "text": "A true split, tenting and a wrist rest."
       },
       {
         "label": "In this comparison",
-        "text": "Perixx PERIBOARD is worth checking against its listed split and tenting adjustability before buying, given its strong review base."
+        "text": "PERIBOARD-512B splits with a wrist rest, and Ergo K860 adds tenting."
       }
     ]
   },
@@ -192,46 +321,68 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "Wrist or forearm strain is a genuine daily problem, where Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest's adjustability gives real headroom over the cheaper picks."
+        "text": "You want tenting and wireless. The Ergo K860 delivers them."
       },
       {
         "label": "Save if",
-        "text": "You just want to try a split layout without a big investment, where Perixx PERIBOARD covers the same job at a lower price."
+        "text": "You want a split on a budget. PERIBOARD-512B covers it."
       }
     ]
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Understand the difference between a fully split board and a fixed-gap split design",
-    "explanation": "\"Split keyboard\" covers a wide range of actual designs, some are two genuinely separate halves connected by a cable that you can position independently at your own preferred shoulder width, while others are a single fixed board with a gap molded into the middle at one preset width.\n\nThis distinction matters directly for the actual ergonomic benefit, a true split lets you match the gap to your own shoulder width for genuinely neutral wrist and shoulder positioning, while a fixed-gap design offers a smaller, preset benefit that may not match your body.\n\nCheck the listing specifically for whether the halves are truly separate and independently positionable, not just whether the word \"split\" appears in the title."
+    "criterion": "Genuine tenkeyless plus split",
+    "explanation": "Few keyboards are both. The PERIBOARD-512B is the one genuine pick, and the others are full-size split, compact or tenkeyless only. Check the listing for both words. Do not assume the combination exists."
   },
   {
-    "criterion": "Check tenting angle adjustability if forearm rotation strain is your actual concern",
-    "explanation": "Tenting refers to angling each half of the keyboard upward toward the center, which reduces forearm pronation (the twisting motion of resting your palms flat), and adjustable tenting legs or built-in stands let you dial in an angle that suits your specific comfort level, while a flat, non-tenting split keyboard still separates your hands but doesn't address forearm rotation at all.\n\nThis matters more if forearm or wrist strain from flat typing is the actual problem you're trying to solve, less if hand separation alone is your main goal.\n\nCheck whether tenting angle is adjustable and by how many degrees, not just whether the keyboard is described as \"ergonomic.\""
+    "criterion": "Split versus tented",
+    "explanation": "A split layout separates the halves, while tenting raises the middle. The Logitech Ergo K860 offers tenting, and the PERIBOARD-512B only splits. Tenting helps wrist rotation. Decide how much ergonomic correction you need."
   },
   {
-    "criterion": "Consider the real adjustment period before judging whether a split layout works for you",
-    "explanation": "Switching to a split keyboard involves a genuine adjustment period, typically one to three weeks, during which typing speed and accuracy commonly drop before the new hand positioning becomes natural, this is a normal part of the transition, not a sign the keyboard is a bad fit or poorly made.\n\nThis matters most for anyone whose job depends on fast, accurate typing, where a temporary speed drop during the adjustment period has a real short-term cost worth planning around.\n\nCheck reviews for mentions of how long the adjustment period took for reviewers with a similar typing-heavy workflow to yours, and consider trying the new layout during a lower-stakes work period rather than a deadline crunch."
+    "criterion": "Layout and footprint",
+    "explanation": "Tenkeyless removes the number pad, and a full-size split stays wide. The PERIBOARD-335RD is compact, and the K860 is large. Measure your desk. A smaller board shortens mouse reach."
   },
   {
-    "criterion": "Match layout size (full-size, tenkeyless, or compact) to your actual number-pad and function-key usage",
-    "explanation": "Split keyboards come in full-size, tenkeyless (no number pad), and more compact layouts that also drop the function row or arrow keys, and this size choice is a real tradeoff between desk space and reduced mouse reach versus keys available without a modifier combination.\n\nThis matters directly if you regularly use a number pad for data entry or spreadsheets, a compact split layout without one adds real friction, while someone who never touches the number pad gains a shorter, more neutral reach to the mouse with a smaller layout.\n\nCheck the specific layout size and key count against your actual daily workflow, not just the general \"ergonomic\" category."
+    "criterion": "Mechanical versus membrane",
+    "explanation": "Mechanical switches give feedback, and membrane keys feel softer. The PERIBOARD-335RD, SteelSeries Apex 3 and Logitech G413 TKL SE are mechanical or specialty switches. Choose by feel. Noise matters in shared spaces."
   },
   {
-    "criterion": "Weigh wireless convenience against the cable management a split design already requires",
-    "explanation": "A split keyboard already involves a cable connecting the two halves (unless it's fully wireless per-half), so the calculus around wireless connectivity is slightly different than for a standard keyboard, going wireless eliminates the desk cable entirely but adds battery management for what's often already a more complex setup.\n\nThis matters more if desk cable clutter is a real concern for your specific setup, less if you're already running a cable between the two halves regardless.\n\nCheck whether the connecting cable between halves is required even in a \"wireless\" model, since some split keyboards still need it despite wireless computer connectivity."
+    "criterion": "Wired versus wireless",
+    "explanation": "Wired has no latency or battery, while wireless is tidier. The PERIBOARD-512B is wired only, and the Ergo K860 is wireless. Decide by your desk. A split board already needs cable management."
+  },
+  {
+    "criterion": "Comparison picks",
+    "explanation": "Some picks are included as comparison points. The SteelSeries and Logitech G413 are not split. Treat them as TKL-only options. Read the notes."
   }
 ];
 
-export const faq: FaqItem[] = [
-  { q: "Are there many tenkeyless split keyboards to choose from?", a: "Fewer than you might expect, this combined intersection genuinely has a smaller product pool than either the tenkeyless or split category alone, worth being aware of before searching extensively." },
-  { q: "How do I know if a keyboard is genuinely both tenkeyless and split?", a: "Verify both features explicitly in the product listing, some products marketed near this search term are genuinely TKL-only or split-only, don't assume both features are present without checking." },
-  { q: "Does combining tenkeyless and split features save more desk space than either alone?", a: "Yes, removing both the number pad and splitting the keyboard compounds the desk-footprint-reduction benefit beyond what either individual change achieves." },
-  { q: "Do tenkeyless split keyboards sacrifice ergonomic quality for their compact size?", a: "Not necessarily, but verify this specifically, a well-designed combination shouldn't compromise on core split/tenting ergonomic quality just to achieve the more compact TKL footprint." },
-  { q: "What if I can't find a keyboard that's both genuinely tenkeyless and split?", a: "Given the smaller product pool at this intersection, you may need to prioritize one feature, this guide includes genuine TKL-only and split-only comparison picks to help you decide which matters more for your needs." },
-  { "q": "Out of everything compared here, which one should most buyers pick?", a: "Buyers wanting the most-proven pick at the genuine TKL-plus-split intersection" }
+export const faq : FaqItem[] = [
+  {
+    "q": "Are there many tenkeyless split keyboards to choose from?",
+    "a": "No. The pool is small. The Perixx PERIBOARD-512B is the one genuine pick here. Others are full-size split, compact or tenkeyless only."
+  },
+  {
+    "q": "How do I know if a keyboard is genuinely both tenkeyless and split?",
+    "a": "Look for no number pad and a two-part or clearly divided layout in the listing. The PERIBOARD-512B fits. Check photos."
+  },
+  {
+    "q": "Does combining tenkeyless and split features save more desk space than either alone?",
+    "a": "Tenkeyless saves width, and split adds some. A split board is still wider than a standard TKL. Measure your desk."
+  },
+  {
+    "q": "Do tenkeyless split keyboards sacrifice ergonomic quality for their compact size?",
+    "a": "Not necessarily. The PERIBOARD-512B keeps standard key spacing. It lacks tenting, which the Ergo K860 offers."
+  },
+  {
+    "q": "Should I buy the Ergo K860 even though it is full size?",
+    "a": "If you want tenting and wireless, yes. It has a larger footprint. Choose by space."
+  },
+  {
+    "q": "Are the TKL-only boards worth considering?",
+    "a": "Yes, if you do not need a split. The SteelSeries and Logitech G413 are well regarded. They give no ergonomic split."
+  }
 ];
 
 export const relatedGuides: { href: string; title: string }[] = [

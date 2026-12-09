@@ -1,0 +1,9 @@
+- All-in-ones: upgrades usually limited to RAM or storage; CPU/GPU not swappable. Many ship with one RAM slot occupied.
+- eMMC/UFS storage sits between HDD and SSD speed; fine for light cloud-centric use, SSD preferred for general use.
+- Tower plus separate monitor often wins on value and upgrades; AIOs win on clean look and one cable.
+- Mini PCs can have footprints as small as 10 sq in for very tight desks.
+- Check spec sheet for storage type, RAM slots, ports, VESA support (listings vary).
+- Mini-ITX: many cases cap GPU at 320mm or less; check card length and slot thickness.
+- Cooler height limits range from 37mm (low profile) to about 90mm in compact cases; tower coolers are 150-165mm. Cases are bought on looks and returned on cooler height.
+- Most cases under 12L need SFX or SFX-L power supplies (SFX-L is 130mm deep); some trade cooler height against GPU length by configuration.
+- Decide CPU, then cooler, then case.

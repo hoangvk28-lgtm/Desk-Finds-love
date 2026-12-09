@@ -1,11 +1,11 @@
 export const guideSlug = "best-personalized-desk-gifts";
 export const guideTitle = "7 Best Personalized Desk Gifts in 2026";
 export const metaTitle = "Best Personalized Desk Gifts in 2026";
-export const metaDescription = "Seven personalized desk gifts, from custom name plates under $10 to a $99 glass set and engraved organizers, compared on material, size and proofing risk.";
+export const metaDescription = "Seven personalized desk gifts, from custom name plates to a glass clock set and an engraved pen holder, compared on engraving, materials and ordering details.";
 export const mainKeyword = "personalized desk gifts";
 export const introParagraphs = [
-  "A personalized gift is a bet that the recipient will keep it on display, and the bet pays off only if the detail is right: the correct spelling, the correct title, a size that suits the desk. That is why this category is as much about the ordering process as the object.",
-  "The seven picks here are all custom-order items, ranging from three name plates near $10 to a $99 glass desk set. We compared what each listing says about material, size, print or engraving method and customization options. Because custom orders are usually non-returnable, our advice leans toward the picks with clear dimensions and simple, hard-to-get-wrong designs."
+  "A personalized gift is a bet that the recipient will keep it on display, and the bet pays off only if the detail is right: the correct spelling, the correct title and a size that suits the desk. That is why this category is as much about the ordering process as the object. A typo turns a thoughtful gift into a return.",
+  "The seven picks here are all custom-order items, from three name plates at the low end to a black glass desk set with a clock. They also include a wood organizer dock, a walnut name plate, an engraved pen holder and a door and desk plate. We compared personalization method, materials and desk fit from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-10-21";
 export const readTime = "9 min";
@@ -16,7 +16,7 @@ export interface GuideProduct {
   imageUrl: string; amazonUrl: string; description: string; specs: string[]; pros: string[]; cons: string[]; bestFor: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
     "id": "best-personalized-desk-gifts-1",
     "rank": 1,
@@ -27,7 +27,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DIqoS2zvL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0D4D61FSX?tag=deskfinds0d-20",
-    "description": "MOOGCO is a black glass desk name plate with a built-in clock and a pen holder that comes with 2 pens, sold as a custom piece for executive desks and reception areas.\n\nIt costs under $100, many times more than the other name plates here, and is the only one that tells time. Against ExcelMark below, it is flashier and more functional.\n\nBest for a retirement or major promotion. The caveat is that the listing gives few dimensions and the price is hard to justify for casual gifting.",
+    "description": "MOOGCO is a black glass desk name plate with a built-in clock and a pen holder that comes with 2 pens. It is sold as a custom piece for executive desks and reception areas. It is the only name plate here that tells time.\n\nIt costs many times more than the other name plates, so it suits a big occasion. The glass look is executive and memorable. The listing gives few dimensions.\n\nAgainst ExcelMark it is flashier and more functional. Compared with the acrylic plate it is far pricier and sturdier. Choose it for a retirement or major promotion.",
     "specs": [
       "Black glass name plate",
       "Built-in clock",
@@ -40,7 +40,7 @@ export const products: GuideProduct[] = [
       "Memorable gift"
     ],
     "cons": [
-      "Under $100",
+      "Highest tier of the name plates",
       "Few dimensions listed"
     ],
     "bestFor": "Retirements and major promotions"
@@ -55,7 +55,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+RAm-KEL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0HJHHN2Q5?tag=deskfinds0d-20",
-    "description": "SAFESYZ is a birch plywood organizer and phone docking station with compartments for a phone, wallet, keys, watch and pens. It comes blank, as a ready-made Best Dad Ever design or personalized.\n\nIt costs under $40 and does more than any name plate, since it holds everyday items. Against ExcelMark below, it is functional instead of formal.\n\nBest for a dad or partner who drops keys on the desk. The caveat is that plywood is less premium than solid wood.",
+    "description": "SAFESYZ is a birch plywood organizer and phone docking station. It has compartments for a phone, wallet, keys, watch and pens. It comes blank, as a ready-made Best Dad Ever design or personalized.\n\nIt does more than any name plate, since it holds everyday items. It works on a nightstand as well as a desk. It is plywood, not solid wood, and it takes desk space.\n\nAgainst ExcelMark it is functional instead of formal. Compared with the SNXDO pen holder it holds more kinds of items. Choose it for a dad or partner who drops keys on the desk.",
     "specs": [
       "Birch plywood organizer",
       "Phone dock, compartments",
@@ -69,7 +69,8 @@ export const products: GuideProduct[] = [
     ],
     "cons": [
       "Plywood, not solid wood",
-      "Takes desk space"
+      "Takes desk space",
+      "Personalization details need a careful check"
     ],
     "bestFor": "A useful personalized gift"
   },
@@ -83,7 +84,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TJVMm7KNL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B08MKNL29Q?tag=deskfinds0d-20",
-    "description": "ExcelMark is a solid wood name plate in walnut or rosewood, with a 2 by 8 inch digitally printed plate on a 1.75 by 2.25 inch wooden block and gold or other lettering, in 3 style options.\n\nIt costs under $30, and is a classic office look. Against Gowelly below, it uses wood instead of acrylic.\n\nBest for a professional promotion. The caveat is that the printed plate is not engraved.",
+    "description": "ExcelMark is a solid wood name plate in walnut or rosewood. It has a 2 by 8 inch digitally printed plate on a 1.75 by 2.25 inch wooden block, with gold or other lettering. It comes in 3 style options.\n\nIt is a classic office look, and the dimensions are clearly listed. The printed plate is not engraved. It costs more than the acrylic plates.\n\nAgainst Gowelly it uses wood instead of acrylic. Compared with MOOGCO it is plainer and cheaper. Choose it for classic professional gifts such as a promotion.",
     "specs": [
       "2 x 8 inch printed plate",
       "Walnut or rosewood block",
@@ -97,7 +98,7 @@ export const products: GuideProduct[] = [
     ],
     "cons": [
       "Printed, not engraved",
-      "Costs under $30"
+      "Higher tier than the acrylic plates"
     ],
     "bestFor": "Classic professional gifts"
   },
@@ -111,7 +112,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417kivdaG6L._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0FWXPM7WS?tag=deskfinds0d-20",
-    "description": "SNXDO is a solid wood pen holder with laser engraving for a name and message, measuring 6.2 inches wide, 2.7 inches deep and 3.1 inches tall, with two compartments.\n\nIt costs under $25, and is smaller than SAFESYZ. Marketed for teachers, it works for anyone.\n\nBest for a classroom or office thank you. The caveat is that it holds only pens and tools.",
+    "description": "SNXDO is a solid wood pen holder with laser engraving for a name and message. It measures 6.2 inches wide, 2.7 inches deep and 3.1 inches tall, with two compartments. It is marketed for teachers but works for anyone.\n\nIt is smaller than the SAFESYZ organizer and fits small desks. The engraving is real, not printed. It holds only pens and tools.\n\nAgainst the SAFESYZ it is simpler. Compared with the name plates it is useful every day. Choose it for a classroom or office thank you.",
     "specs": [
       "6.2 x 2.7 x 3.1 inches",
       "Laser engraved",
@@ -139,7 +140,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IhvttQzNL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0FWHZYC54?tag=deskfinds0d-20",
-    "description": "Idiyfun is a custom desk name plate made and shipped in the USA, printed with UV-cured ink, in designs from minimalist to classic.\n\nAt under $15 it is the cheapest-feeling option, and a few cents more than the other two small plates. Against ExcelMark, it is much cheaper and uses less costly materials.\n\nBest for a quick gift. The caveat is that the material is not named in the visible listing.",
+    "description": "Idiyfun is a custom desk name plate made and shipped in the USA. It is printed with UV-cured ink in designs from minimalist to classic. It ships next day.\n\nIt is the cheapest-feeling option, and a little more than the other two small plates. Against ExcelMark it costs much less and uses less costly materials. The material is not named in the visible listing.\n\nCompared with Gowelly it is US made but costs slightly more. Choose it for a quick or last-minute gift.",
     "specs": [
       "UV-cured ink printing",
       "Made in the USA",
@@ -167,7 +168,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OWpC6KTOL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B07VFX2M8G?tag=deskfinds0d-20",
-    "description": "My Sign Center makes a laser-engraved name plate for a desk, door or wall, with customizable name and title and a holder included.\n\nIt costs under $15, and the main difference from the acrylic ones is engraving. Against Idiyfun, it adds the option to mount on a door.\n\nBest for offices, schools or hospitals. The caveat is that materials are described generically.",
+    "description": "My Sign Center makes a laser-engraved name plate for a desk, door or wall. The name and title are customizable, and a holder is included. The main difference from the acrylic ones is engraving.\n\nAgainst Idiyfun it adds the option to mount on a door. It suits offices, schools and hospitals. Materials are described generically, and the look is basic.\n\nCompared with ExcelMark it is engraved but less premium. Choose it for offices, schools and clinics.",
     "specs": [
       "Laser engraved",
       "Desk, door or wall use",
@@ -195,7 +196,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bLgzxC3nL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0BM75HS2J?tag=deskfinds0d-20",
-    "description": "Gowelly makes an acrylic name plate printed on the back with high-definition UV ink, produced in a US facility with a choice of styles and fonts.\n\nIt is the cheapest at under $10 and looks clean and modern. Against ExcelMark, it is acrylic rather than wood.\n\nBest for a budget gift that looks clean. The caveat is that acrylic scratches more easily than glass.",
+    "description": "Gowelly makes an acrylic name plate printed on the back with high-definition UV ink. It is produced in a US facility with a choice of styles and fonts. It looks clean and modern.\n\nIt is the cheapest in this guide. Printing on the back helps resist wear. Acrylic scratches more easily than glass.\n\nAgainst ExcelMark it is acrylic rather than wood. Compared with Idiyfun it has more style and font choices. Choose it for a budget gift that looks clean.",
     "specs": [
       "Acrylic block",
       "Back-printed UV ink",
@@ -216,172 +217,188 @@ export const products: GuideProduct[] = [
 ];
 
 export interface BuyingCriterion { criterion: string; explanation: string; }
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Proofing and spelling risk",
-    "explanation": "Custom orders are usually made after you pay, so a typo cannot be returned. Names with accents or unusual spellings are the most common mistake. Read the preview twice and have someone else check it. Check capital letters, hyphens and accents on the preview, since a laser cannot undo a mistake once the plate is cut."
+    "criterion": "Engraved versus printed",
+    "explanation": "Engraving cuts into the material and lasts, while printing sits on the surface and can fade. SNXDO and My Sign Center are laser engraved, and ExcelMark, Idiyfun and Gowelly are printed. Printing on the back, as with Gowelly, protects the ink. Choose engraving for daily handling."
   },
   {
-    "criterion": "Printed versus engraved",
-    "explanation": "Printed text sits on the surface and can fade or scratch, while engraved text is cut into the material and lasts longer. UV ink on acrylic is printed on the back, which protects it. Look for the word engraved or UV-cured in the listing."
+    "criterion": "Material and durability",
+    "explanation": "Glass, wood, acrylic and plywood age differently. The MOOGCO uses glass, ExcelMark walnut or rosewood, SAFESYZ birch plywood and Gowelly acrylic. Acrylic scratches more easily than glass. Match material to the desk."
   },
   {
-    "criterion": "Material and finish",
-    "explanation": "Glass, solid wood, plywood and acrylic differ in feel and durability. Solid wood scratches less visibly than acrylic. Check the material named in the listing. Glass and acrylic show fingerprints and scratches, while solid wood hides wear and ages with a warmer look. Clear acrylic suits a modern desk, walnut or rosewood a traditional one, and black glass an executive look."
+    "criterion": "Accuracy of spelling and titles",
+    "explanation": "A wrong letter ruins the gift. Check the proof, the title and the spelling before ordering. Ask the recipient or a colleague if unsure. Custom items are usually not returnable."
   },
   {
-    "criterion": "Lead time and shipping",
-    "explanation": "Custom items take days to make, and rush options cost more. A gift for a specific date needs margin. Look for 'ships next day' or a stated production time. Allow a week or more for production on top of transit unless a seller states next-day shipping. For a gift due Friday, order two weeks early and confirm the seller states a production window."
+    "criterion": "Ordering and shipping time",
+    "explanation": "Custom pieces take time. Idiyfun ships next day, while others may take longer. Order early for a deadline. Check the production time before choosing."
   },
   {
-    "criterion": "Dimensions and desk fit",
-    "explanation": "A name plate should fit the front edge of a desk, and organizers need depth. A 19 inch organizer overwhelms a small desk. Check the dimensions in inches. A plate 8 inches wide fits a 24 inch front edge, but a pen holder over 6 inches deep crowds a shallow desk."
+    "criterion": "Size and desk fit",
+    "explanation": "A name plate should suit the desk. ExcelMark is 2 by 8 inches, SNXDO is 6.2 by 2.7 by 3.1 inches and the MOOGCO listing gives few dimensions. Measure the space. A big plate can crowd a small desk."
   },
   {
-    "criterion": "Return policy",
-    "explanation": "Personalized goods are often non-returnable. Check whether the seller will remake it if there is a defect. Read the policy before ordering. If the policy says remake only, treat the proof as your only chance to catch an error. Ask whether a seller will remake a plate for a typo they made and whether proofs are free."
+    "criterion": "Function versus formality",
+    "explanation": "A name plate is formal, while an organizer or pen holder is used daily. SAFESYZ holds a phone and keys, and SNXDO holds pens. Decide whether the recipient prefers useful or formal. Retirements often suit formal pieces."
   }
 ];
 
 export interface HowWeEvaluatedItem { title: string; description: string; }
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
     "title": "Personalization method",
-    "description": "We separated laser engraving on SNXDO and My Sign Center from UV printing on Idiyfun, Gowelly and ExcelMark. Engraving cuts into the material and tends to hold up to cleaning, while UV ink suits color and logos, and one seller notes that printing the back of acrylic protects it from wear."
+    "description": "We compared engraving and printing. SNXDO and My Sign Center are laser engraved, and the others are printed. Durability counted."
   },
   {
     "title": "Materials and desk fit",
-    "description": "Sizes range from ExcelMark's 2 x 8 inch plate to SNXDO's 6.2 x 2.7 x 3.1 inch pen holder, and materials include walnut, rosewood, birch plywood, acrylic and black glass. We checked each against a typical front-edge name plate position and a small desk's depth."
+    "description": "We looked at glass, wood, acrylic and plywood, plus listed dimensions. ExcelMark and SNXDO list sizes clearly, and MOOGCO lists few. Clear specs scored higher."
   },
   {
-    "title": "Order risk and proofing",
-    "description": "Custom goods are made after payment and are often non-returnable, so spelling errors are costly. We looked for preview proofs, remake policies and any listing note about special characters, and we gave credit to sellers that state a policy instead of staying silent."
+    "title": "Ordering clarity and shipping",
+    "description": "We noted ordering options and ship times. Idiyfun ships next day. Listings that hide key details scored lower."
   },
   {
-    "title": "Lead time and delivery",
-    "description": "Idiyfun advertises next-day shipping and made-in-USA production, and Gowelly lists US production. We noted that production time was not stated by every seller, which matters for a gift due on a specific date, so we gave a clear timeframe more weight."
+    "title": "Function and occasion fit",
+    "description": "We matched each gift to an occasion. MOOGCO suits retirements, SAFESYZ suits dads and SNXDO suits teachers. Occasion fit mattered."
   },
   {
-    "title": "Price against the gift",
-    "description": "Prices run from under $10 for the acrylic and printed plates up to near $100 for the MOOGCO glass plate with a clock and pen set. We asked who each suits: a quick coworker gift, a desk-warming present for a new hire, or an executive gift."
+    "title": "Value",
+    "description": "We weighed price tier against materials and personalization. Gowelly is cheapest, and MOOGCO is the premium. Value was judged for each tier."
   }
 ];
 
 export interface HowToChooseSection { subheading: string; intro?: string; table?: { headers: string[]; rows: string[][] }; cards?: { label: string; text: string }[]; note?: string; }
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
     "subheading": "By Occasion",
+    "intro": "Match the gift to the moment.",
     "table": {
       "headers": [
-        "Your situation",
+        "Occasion",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Major promotion or retirement",
-          "MOOGCO Custom Black Glass Name Plate with Clock"
+          "Retirement or major promotion",
+          "MOOGCO Custom Black Glass Name Plate with Clock."
         ],
         [
-          "New job at a classic office",
-          "ExcelMark Personalized Walnut Desk Name Plate"
+          "Dad or partner who drops keys",
+          "SAFESYZ Personalized Wood Desk Organizer Dock."
         ],
         [
-          "Father or partner gift",
-          "SAFESYZ Personalized Wood Desk Organizer Dock"
+          "Professional promotion",
+          "ExcelMark Personalized Walnut Desk Name Plate."
         ],
         [
-          "Teacher or mentor thank-you",
-          "SNXDO Engraved Solid Wood Pen Holder"
+          "Teacher or mentor thank you",
+          "SNXDO Engraved Solid Wood Pen Holder."
         ],
         [
-          "Door and desk both",
-          "My Sign Center Personalized Desk or Door Name Plate"
+          "Last-minute gift",
+          "Idiyfun Ship Next Day Custom Desk Name Plate."
+        ],
+        [
+          "Office, school or clinic door",
+          "My Sign Center Personalized Desk or Door Name Plate."
+        ],
+        [
+          "Budget, clean look",
+          "Gowelly Custom Acrylic Desk Name Plate."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Price range",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $10",
-          "Gowelly Custom Acrylic Desk Name Plate"
+          "Entry tier",
+          "Gowelly Custom Acrylic Name Plate."
         ],
         [
-          "Under $15",
-          "Idiyfun Ship Next Day Custom Desk Name Plate"
+          "Entry to mid tier",
+          "Idiyfun or My Sign Center."
         ],
         [
-          "$20 to $25",
-          "SNXDO Engraved Solid Wood Pen Holder"
+          "Mid tier",
+          "SNXDO Engraved Wood Pen Holder."
         ],
         [
-          "$25 to $30",
-          "ExcelMark Personalized Walnut Desk Name Plate"
+          "Mid to premium tier",
+          "ExcelMark Walnut Name Plate or SAFESYZ Organizer."
         ],
         [
-          "Over $90",
-          "MOOGCO Custom Black Glass Name Plate with Clock"
+          "Premium tier",
+          "MOOGCO Black Glass Name Plate with Clock."
         ]
       ]
     }
   },
   {
     "subheading": "Engraved vs Printed",
+    "intro": "Permanence against cost.",
     "cards": [
       {
         "label": "Engraved",
-        "text": "Text is cut into the surface, so it lasts and feels premium. SNXDO Engraved Solid Wood Pen Holder and My Sign Center Personalized Desk or Door Name Plate fall here."
+        "text": "Cut into the material and lasts. SNXDO and My Sign Center fit here."
       },
       {
         "label": "Printed",
-        "text": "Text is printed with UV ink, and can wear if the surface is scratched. ExcelMark Personalized Walnut Desk Name Plate, Idiyfun Ship Next Day Custom Desk Name Plate and Gowelly Custom Acrylic Desk Name Plate fall here."
+        "text": "Sits on the surface and costs less. ExcelMark, Idiyfun and Gowelly fit here."
       }
     ],
-    "note": "Choose engraved for long-term gifts and printed when speed or price matters."
+    "note": "Choose engraved for daily use and printed for a display piece."
   },
   {
-    "subheading": "Function Beyond the Name",
+    "subheading": "By Material",
+    "intro": "Choose by how it looks and ages.",
     "table": {
       "headers": [
-        "Your preference",
+        "Preference",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Holds phone and keys",
-          "SAFESYZ Personalized Wood Desk Organizer Dock"
+          "Glass, executive",
+          "MOOGCO."
         ],
         [
-          "Tells the time",
-          "MOOGCO Custom Black Glass Name Plate with Clock"
+          "Walnut or rosewood",
+          "ExcelMark."
         ],
         [
-          "Holds pens",
-          "SNXDO Engraved Solid Wood Pen Holder"
+          "Solid wood, engraved",
+          "SNXDO."
         ],
         [
-          "Just a name",
-          "Gowelly Custom Acrylic Desk Name Plate"
+          "Plywood, functional",
+          "SAFESYZ."
+        ],
+        [
+          "Acrylic, modern",
+          "Gowelly."
         ]
       ]
     }
   },
   {
-    "subheading": "For Tight Deadlines Specifically",
+    "subheading": "For Workplace Milestones Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "A seller that says ships next day, a simple design with few fields and a US source."
+        "text": "A classic look, correct title and spelling, and a size that fits the desk."
       },
       {
         "label": "In this comparison",
-        "text": "Idiyfun Ship Next Day Custom Desk Name Plate ships next day, and Gowelly Custom Acrylic Desk Name Plate is made in a US facility."
+        "text": "ExcelMark suits promotions, and MOOGCO suits retirements."
       }
     ]
   },
@@ -390,41 +407,41 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "The occasion is a milestone and the person has a proper desk. MOOGCO Custom Black Glass Name Plate with Clock and ExcelMark Personalized Walnut Desk Name Plate show effort."
+        "text": "The occasion is a major milestone. MOOGCO adds a clock and glass finish."
       },
       {
         "label": "Save if",
-        "text": "It is a casual thank-you. Gowelly Custom Acrylic Desk Name Plate and Idiyfun Ship Next Day Custom Desk Name Plate cost under $15."
+        "text": "It is a casual thank you. Gowelly and Idiyfun cover it."
       }
     ]
   }
 ];
 
 export interface FaqItem { q: string; a: string; }
-export const faq: FaqItem[] = [
-  {
-    "q": "Can I return a personalized gift?",
-    "a": "Usually not for a change of mind. Personalized goods are made after you order, so most sellers accept returns only for defects or production mistakes, and some will remake a plate that has a seller-side typo. Read the policy before paying, and double-check spelling on the preview."
-  },
+export const faq : FaqItem[] = [
   {
     "q": "Engraved or printed, which lasts longer?",
-    "a": "Engraved text is cut into the material and tends to last longer under wiping and handling, as on SNXDO and My Sign Center. UV ink can last for years too, and Gowelly prints on the back of acrylic so the surface protects it, but a printed face can scratch."
+    "a": "Engraved lasts longer because it is cut into the material. SNXDO and My Sign Center are engraved. Printed plates like Gowelly protect the ink by printing on the back."
   },
   {
-    "q": "Is the glass name plate with a clock worth the premium?",
-    "a": "Only for an executive or reception desk gift. MOOGCO's black glass plate adds a clock and a pen holder with two pens, which makes it a showpiece, but it costs several times the acrylic plates. For a coworker or a new hire, ExcelMark's walnut or Gowelly's acrylic is plenty."
+    "q": "What mistake do buyers make with personalized gifts?",
+    "a": "Not proofing the text. A wrong spelling or title ruins it. Check the details twice before ordering."
   },
   {
-    "q": "How long does production take?",
-    "a": "It varies and often is not stated. Idiyfun advertises next-day shipping, while most other sellers list a production window plus transit. If the gift has a date, order at least two weeks ahead, confirm the production time in the listing, and avoid rush options that skip the proof."
+    "q": "Is the MOOGCO worth the premium?",
+    "a": "For a retirement or major promotion, yes. It adds a clock and pen holder in glass. For a casual gift, ExcelMark or Gowelly is enough."
   },
   {
-    "q": "What if the name has special characters?",
-    "a": "Check the listing and ask the seller before ordering. Accents and unusual spellings are the most common errors, and an engraved plate cannot be corrected afterward. Spell it exactly as the recipient does, add a note if needed and review the preview carefully."
+    "q": "How long does a custom order take?",
+    "a": "It varies. Idiyfun ships next day, while others take longer. Check the production time and order early."
   },
   {
-    "q": "How do I clean a name plate?",
-    "a": "Wipe wood with a dry or barely damp cloth and avoid soaking it. Acrylic and glass can take a soft cloth and mild soap, but harsh alcohol cleaners can cloud acrylic and fade printed text. Engraved plates tolerate more wiping than printed ones, but none should be scrubbed."
+    "q": "Can I return a personalized item?",
+    "a": "Usually not, since it is made to order. Confirm the spelling before purchase. Contact the seller if it arrives with an error."
+  },
+  {
+    "q": "How do I clean a wood or acrylic plate?",
+    "a": "Wipe wood with a dry or barely damp cloth and acrylic with a soft cloth. Avoid harsh cleaners that dull acrylic. Keep wood away from water."
   }
 ];
 

@@ -1,11 +1,11 @@
 export const guideSlug = "best-digital-notebooks-with-expandable-storage";
 export const guideTitle = "5 Best Digital Notebooks with Expandable Storage in 2026";
 export const metaTitle = "Best Digital Notebooks with Expandable Storage";
-export const metaDescription = "Honest disclosure: true removable-card expandable storage is rare on premium E Ink notebooks. We ranked by actual fixed storage tier instead,.";
+export const metaDescription = "Five digital notebooks compared on storage, since none has a removable card slot: fixed 64GB tiers, cloud workarounds, refurbished value and the reMarkable 2.";
 export const mainKeyword = "digital notebook expandable storage";
 export const introParagraphs = [
-  "We need to correct an assumption here: none of the leading E Ink notebooks, Kindle Scribe, reMarkable, XPPen, BOOX, currently ship with a user-accessible microSD or removable storage slot as a standard feature across the board. What buyers actually control is which fixed storage tier they purchase.",
-  "So instead of a false expandable-storage roundup, we ranked these by their largest available fixed storage tier, since that's the real lever for anyone who needs more room for notes, PDFs, or books."
+  "We need to correct an assumption here. None of the leading E Ink notebooks, the Kindle Scribe, reMarkable, XPPen or BOOX, currently ship with a user-accessible microSD or removable storage slot as a standard feature. What buyers actually control is which fixed storage tier they purchase. Plan for the size you need on day one.",
+  "So instead of a false promise, this guide compares the largest fixed storage tiers and the ways to stretch them. The five picks are the Kindle Scribe Colorsoft 64GB, the BOOX Note Air 5 C with 64GB and Android cloud apps, a Like-New Kindle Scribe 64GB, a new 16GB Kindle Scribe and the reMarkable 2. We used listing details, not personal use."
 ];
 export const lastUpdated = "2026-08-08";
 export const readTime = "7 min";
@@ -18,184 +18,293 @@ export interface GuideProduct {
 export interface BuyingCriterion { criterion: string; explanation: string; }
 export interface FaqItem { q: string; a: string; }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "b0fc1vjjfp-storagedn",
-    rank: 1,
-    badge: "Largest Fixed Storage",
-    name: "Amazon Kindle Scribe Colorsoft 64GB",
-    price: "$679.99",
-    rating: "n/a",
-    reviews: "0",
-    imageUrl: "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FC1VJJFP?tag=deskfinds0d-20",
-    description: "64GB is the largest fixed capacity in this comparison, not expandable via removable card but the most storage you can buy in a single configuration.\n\nIt earns the top spot in this comparison over BOOX Note Air 5 C for one main reason. Largest fixed storage tier in this comparison. On price, it's actually priced above BOOX Note Air 5 C, which is worth weighing if cost is your deciding factor between the two.\n\nWorth knowing before you decide: Largest fixed storage tier in this comparison. On the other side, Not truly expandable, capacity is fixed at purchase, no removable card slot. That's the main tradeoff to weigh against everything above.",
-    specs: ["64GB fixed storage","Color E Ink display","No removable card slot"],
-    pros: ["Largest fixed storage tier in this comparison"],
-    cons: ["Not truly expandable, capacity is fixed at purchase, no removable card slot"],
-    bestFor: "Buyers who want maximum available storage and understand it's a fixed tier, not expandable.",
+    "id": "b0fc1vjjfp-storagedn",
+    "rank": 1,
+    "badge": "Largest Fixed Storage",
+    "name": "Amazon Kindle Scribe Colorsoft 64GB",
+    "price": "$679.99",
+    "rating": "n/a",
+    "reviews": "0",
+    "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=deskfinds0d-20",
+    "description": "The Kindle Scribe Colorsoft has 64GB of fixed storage, the largest fixed capacity in this comparison. It has a color E Ink display and no removable card slot. It offers the most storage you can buy in a single configuration.\n\nIt is not expandable, so capacity is fixed at purchase. That makes sizing correct on day one important. It costs more than the BOOX.\n\nAgainst the BOOX it has the same capacity but a closed ecosystem. Compared with the Like-New Kindle Scribe it is new with color but costs far more. Choose it for maximum available storage in new condition.",
+    "specs": [
+      "64GB fixed storage",
+      "Color E Ink display",
+      "No removable card slot"
+    ],
+    "pros": [
+      "Largest fixed storage tier in this comparison",
+      "Color E Ink display",
+      "New condition with full warranty",
+      "Ample space for many notebooks"
+    ],
+    "cons": [
+      "Not truly expandable, capacity is fixed at purchase",
+      "No removable card slot",
+      "Higher tier than the refurbished 64GB"
+    ],
+    "bestFor": "Buyers who want maximum available storage and understand it's a fixed tier, not expandable."
   },
   {
-    id: "b0fr4kxmkf-storagedn",
-    rank: 2,
-    badge: "Best Android-Based Storage Flexibility",
-    name: "BOOX Note Air 5 C, 6GB RAM / 64GB Storage",
-    price: "$529.99",
-    rating: "4.3",
-    reviews: "310",
-    imageUrl: "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FR4KXMKF?tag=deskfinds0d-20",
-    description: "64GB fixed storage matched with Android's cloud-storage app flexibility, you can offload files to cloud services more easily than on closed ecosystems, effectively extending usable capacity even without a physical expansion slot.\n\nOne spot below Amazon Kindle Scribe Colorsoft 64GB in this ranking, it's priced lower than Amazon Kindle Scribe Colorsoft 64GB. The compromise here is straightforward: Still no physical removable card slot. What you gain in return: Same top-tier fixed storage as the Kindle Scribe Colorsoft. Whether that trade is worth it depends on which side matters more for how you'll actually use it.\n\nWorth knowing before you decide: Android cloud app flexibility extends practical usable capacity. On the other side, Still no physical removable card slot. That's the main tradeoff to weigh against everything above.",
-    specs: ["64GB fixed storage, 6GB RAM","Runs Android for cloud storage app flexibility"],
-    pros: ["Same top-tier fixed storage as the Kindle Scribe Colorsoft","Android cloud app flexibility extends practical usable capacity"],
-    cons: ["Still no physical removable card slot"],
-    bestFor: "Buyers who want to supplement fixed storage with flexible cloud app options via Android.",
+    "id": "b0fr4kxmkf-storagedn",
+    "rank": 2,
+    "badge": "Best Android-Based Storage Flexibility",
+    "name": "BOOX Note Air 5 C, 6GB RAM / 64GB Storage",
+    "price": "$529.99",
+    "rating": "4.3",
+    "reviews": "310",
+    "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=deskfinds0d-20",
+    "description": "The BOOX Note Air 5 C has 64GB of fixed storage and 6GB of RAM. It runs Android, so cloud storage apps give flexibility. You can offload files to cloud services more easily than on closed ecosystems.\n\nThat effectively extends usable capacity even without a physical expansion slot. It has the same top-tier fixed storage as the Kindle Scribe Colorsoft. It still has no removable card slot.\n\nAgainst the Kindle Scribe Colorsoft it costs less and adds app flexibility. Compared with the reMarkable 2 it has far more flexibility. Choose it to supplement fixed storage with cloud apps.",
+    "specs": [
+      "64GB fixed storage",
+      "6GB RAM",
+      "Runs Android for cloud storage apps"
+    ],
+    "pros": [
+      "Same top-tier fixed storage as the Kindle Scribe Colorsoft",
+      "Android cloud app flexibility extends usable capacity",
+      "6GB of RAM",
+      "Color E Ink display"
+    ],
+    "cons": [
+      "Still no physical removable card slot",
+      "Cloud use depends on connectivity"
+    ],
+    "bestFor": "Buyers who want to supplement fixed storage with flexible cloud app options via Android."
   },
   {
-    id: "b0d4jkm1s7-storagedn",
-    rank: 3,
-    badge: "Best Value High-Capacity Option",
-    name: "Like-New Amazon Kindle Scribe (64GB)",
-    price: "$323.99",
-    rating: "4.3",
-    reviews: "425",
-    imageUrl: "https://m.media-amazon.com/images/I/31vXCSmH+ML._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D4JKM1S7?tag=deskfinds0d-20",
-    description: "Same 64GB fixed capacity as the new Colorsoft above, in Like-New refurbished condition at less than half the price.\n\nSitting just under BOOX Note Air 5 C, it's priced lower than BOOX Note Air 5 C. Here's the honest tradeoff: Like-New condition means light cosmetic wear is possible. And here's what it gets you instead: Same top storage tier as the new Colorsoft at a fraction of the price. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Same top storage tier as the new Colorsoft at a fraction of the price. On the other side, Like-New condition means light cosmetic wear is possible. That's the main tradeoff to weigh against everything above.",
-    specs: ["64GB fixed storage, Like-New condition"],
-    pros: ["Same top storage tier as the new Colorsoft at a fraction of the price"],
-    cons: ["Like-New condition means light cosmetic wear is possible"],
-    bestFor: "Budget-focused buyers who want maximum storage without paying full price.",
+    "id": "b0d4jkm1s7-storagedn",
+    "rank": 3,
+    "badge": "Best Value High-Capacity Option",
+    "name": "Like-New Amazon Kindle Scribe (64GB)",
+    "price": "$323.99",
+    "rating": "4.3",
+    "reviews": "425",
+    "imageUrl": "https://m.media-amazon.com/images/I/31vXCSmH+ML._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JKM1S7?tag=deskfinds0d-20",
+    "description": "The Like-New Kindle Scribe in 64GB has the same 64GB fixed capacity as the new Colorsoft. It is in Like-New refurbished condition at less than half the price. It is the best value for high capacity.\n\nLike-New means light cosmetic wear is possible. Check the listing's grading terms. Warranty terms on refurbished units may be shorter.\n\nAgainst the Colorsoft it offers the same storage without color for far less. Compared with the new 16GB model it has four times the storage. Choose it for maximum storage without paying full price.",
+    "specs": [
+      "64GB fixed storage, Like-New condition"
+    ],
+    "pros": [
+      "Same top storage tier as the new Colorsoft at a fraction of the cost",
+      "64GB fixed storage",
+      "Like-New certified condition",
+      "Best value for capacity"
+    ],
+    "cons": [
+      "Like-New condition means light cosmetic wear is possible",
+      "Refurbished warranty may be shorter than new"
+    ],
+    "bestFor": "Budget-focused buyers who want maximum storage without paying full price."
   },
   {
-    id: "b0cz9vfqp-storagedn",
-    rank: 4,
-    badge: "Lower Storage, New Condition",
-    name: "Amazon Kindle Scribe (16GB, New)",
-    price: "$399.99",
-    rating: "n/a",
-    reviews: "0",
-    imageUrl: "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=deskfinds0d-20",
-    description: "A quarter of the storage of the top picks above at a higher price than the refurbished 64GB option, included so buyers can see this isn't the best value if storage is the priority.\n\nRanked just behind Like-New Amazon Kindle Scribe, it costs more than Like-New Amazon Kindle Scribe. The real tradeoff against that pick: Least storage of any pick here, at a higher price than the refurbished 64GB option. In exchange, it offers this instead: Full manufacturer warranty as a new unit. That's the swap that decides whether this pick or the one above it is the better fit for your note-taking needs.\n\nWorth knowing before you decide: Full manufacturer warranty as a new unit. On the other side, Least storage of any pick here, at a higher price than the refurbished 64GB option. That's the main tradeoff to weigh against everything above.",
-    specs: ["16GB fixed storage","New condition, full warranty"],
-    pros: ["Full manufacturer warranty as a new unit"],
-    cons: ["Least storage of any pick here, at a higher price than the refurbished 64GB option"],
-    bestFor: "Buyers who specifically want a new-unit warranty and don't need maximum storage.",
+    "id": "b0cz9vfqp-storagedn",
+    "rank": 4,
+    "badge": "Lower Storage, New Condition",
+    "name": "Amazon Kindle Scribe (16GB, New)",
+    "price": "$399.99",
+    "rating": "n/a",
+    "reviews": "0",
+    "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=deskfinds0d-20",
+    "description": "The new Kindle Scribe in 16GB has a quarter of the storage of the top picks. It costs more than the refurbished 64GB option. It is included so buyers can see it is not the best value if storage is the priority.\n\nIt carries a full manufacturer warranty and is in new condition. The 16GB is enough for light use. It suits buyers who do not need much space.\n\nAgainst the Like-New 64GB it costs more for less storage. Compared with the reMarkable 2 it has a reading ecosystem. Choose it if you want a new-unit warranty and do not need maximum storage.",
+    "specs": [
+      "16GB fixed storage",
+      "New condition, full warranty"
+    ],
+    "pros": [
+      "Full manufacturer warranty as a new unit",
+      "New condition",
+      "Enough for light use",
+      "Established Kindle ecosystem"
+    ],
+    "cons": [
+      "Least storage of any pick here",
+      "Higher tier than the refurbished 64GB option"
+    ],
+    "bestFor": "Buyers who specifically want a new-unit warranty and don't need maximum storage."
   },
   {
-    id: "b08hdl3xjr-storagedn",
-    rank: 5,
-    badge: "Most Proven, Fixed Storage Tier",
-    name: "reMarkable 2 with Marker Plus",
-    price: "$449.00",
-    rating: "4.4",
-    reviews: "1,354",
-    imageUrl: "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08HDL3XJR?tag=deskfinds0d-20",
-    description: "The largest, highest-rated review base of any device here, though storage is a fixed tier without a removable expansion option, same as the rest of the lineup.\n\nOne spot below Amazon Kindle Scribe in this ranking, it costs more than Amazon Kindle Scribe. The compromise here is straightforward: No removable storage expansion, same limitation as the rest of the lineup. What you gain in return: Largest, most proven review base in this comparison. Whether that trade is worth it depends on which side matters more for how you'll actually use it.\n\nWorth knowing before you decide: Largest, most proven review base in this comparison. On the other side, No removable storage expansion, same limitation as the rest of the lineup. That's the main tradeoff to weigh against everything above.",
-    specs: ["Fixed storage tier, check current spec","Marker Plus stylus included"],
-    pros: ["Largest, most proven review base in this comparison"],
-    cons: ["No removable storage expansion, same limitation as the rest of the lineup"],
-    bestFor: "Buyers who prioritize the most field-tested device and can work within its fixed storage tier.",
+    "id": "b08hdl3xjr-storagedn",
+    "rank": 5,
+    "badge": "Most Proven, Fixed Storage Tier",
+    "name": "reMarkable 2 with Marker Plus",
+    "price": "$449.00",
+    "rating": "4.4",
+    "reviews": "1,354",
+    "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=deskfinds0d-20",
+    "description": "The reMarkable 2 with Marker Plus has the largest, best-regarded feedback pool of any device here. Its storage is a fixed tier without a removable expansion option, like the rest of the lineup. The Marker Plus stylus is included.\n\nThe listing says to check the current spec for the storage size. It is a writing-focused device. It costs more than the Kindle Scribe.\n\nAgainst the Kindle Scribe it is more writing-focused with no card slot either. Compared with the BOOX it has no Android cloud apps. Choose it for the most field-tested device if you can work within its fixed storage.",
+    "specs": [
+      "Fixed storage tier, check current spec",
+      "Marker Plus stylus included"
+    ],
+    "pros": [
+      "Largest, most proven feedback pool in this comparison",
+      "Marker Plus stylus included",
+      "Field-tested writing feel",
+      "Writing-focused ecosystem"
+    ],
+    "cons": [
+      "No removable storage expansion",
+      "Storage size should be checked on the current spec"
+    ],
+    "bestFor": "Buyers who prioritize the most field-tested device and can work within its fixed storage tier."
   }
 ];
 
 export interface HowWeEvaluatedItem { title: string; description: string; }
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
-  { title: "Honest disclosure of no removable storage", description: "We verified no current leading E Ink notebook ships with a user-accessible microSD or removable card slot as standard, and said so directly." },
-  { title: "Fixed storage tier as the real lever", description: "We ranked by the largest available fixed storage configuration for each product line, since that's what buyers actually control." },
-  { title: "Price against storage tier", description: "We compared refurbished versus new pricing at the same storage tier, since the value gap can be significant." },
-  { title: "Cloud/Android flexibility as a partial substitute", description: "We noted where Android-based devices offer more flexible cloud storage app options that can extend practical usable capacity." }
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
+  {
+    "title": "Expansion reality",
+    "description": "We checked each listing for removable storage. None offers it, so we said so plainly. We compared fixed tiers instead."
+  },
+  {
+    "title": "Fixed capacity",
+    "description": "We compared storage tiers. The Kindle Scribe Colorsoft, BOOX and Like-New Scribe offer 64GB, and the new Scribe offers 16GB. More storage earned credit."
+  },
+  {
+    "title": "Cloud and ecosystem flexibility",
+    "description": "We looked at how each device extends storage through the cloud. The BOOX runs Android cloud apps. Closed ecosystems scored lower."
+  },
+  {
+    "title": "Refurbished value",
+    "description": "We weighed Like-New value against new. The Like-New 64GB is the best capacity per tier. Wear and warranty risks were flagged."
+  },
+  {
+    "title": "Track record",
+    "description": "We noted established feedback. The reMarkable 2 has the largest pool. Newer or refurbished listings carried more risk."
+  }
 ];
 
 export interface HowToChooseSection { subheading: string; intro?: string; table?: { headers: string[]; rows: string[][] }; cards?: { label: string; text: string }[]; note?: string; }
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Use Case",
+    "subheading": "By Storage Need",
+    "intro": "Match the tier to your library.",
     "table": {
       "headers": [
-        "What you need it for",
-        "Recommended pick in this comparison"
+        "Your need",
+        "Recommended pick"
       ],
       "rows": [
         [
-          "Everyday note-taking and reading",
-          "Like-New Amazon Kindle Scribe"
+          "Maximum new storage with color",
+          "Amazon Kindle Scribe Colorsoft 64GB."
         ],
         [
-          "AI-assisted or document-heavy work",
-          "Amazon Kindle Scribe Colorsoft 64GB"
+          "Fixed 64GB plus cloud apps",
+          "BOOX Note Air 5 C 64GB."
+        ],
+        [
+          "Most storage per dollar",
+          "Like-New Amazon Kindle Scribe (64GB)."
+        ],
+        [
+          "Light use, new with warranty",
+          "Amazon Kindle Scribe (16GB, New)."
+        ],
+        [
+          "Most field-tested writing device",
+          "reMarkable 2 with Marker Plus."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Price range",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $324",
-          "Like-New Amazon Kindle Scribe"
+          "Entry tier",
+          "Like-New Kindle Scribe (64GB)."
         ],
         [
-          "Mid-range",
-          "reMarkable 2 with Marker Plus"
+          "Entry to mid tier",
+          "Amazon Kindle Scribe (16GB, New)."
         ],
         [
-          "No firm budget ceiling, prioritizing storage or ecosystem",
-          "Amazon Kindle Scribe Colorsoft 64GB"
+          "Mid tier",
+          "reMarkable 2 with Marker Plus."
+        ],
+        [
+          "Mid to premium tier",
+          "BOOX Note Air 5 C."
+        ],
+        [
+          "Premium tier",
+          "Amazon Kindle Scribe Colorsoft 64GB."
         ]
       ]
     }
   },
   {
-    "subheading": "AI Features Included vs Subscription-Gated",
+    "subheading": "Fixed Storage vs Cloud Extension",
+    "intro": "Built-in space against offloading.",
     "cards": [
       {
-        "label": "Included, No Subscription",
-        "text": "AI note tools come with the purchase price, no ongoing cost. In this comparison: check each listing's terms directly."
+        "label": "Fixed storage",
+        "text": "Everything on the device. Kindle Scribe and reMarkable 2 fit here."
       },
       {
-        "label": "Subscription-Gated",
-        "text": "Advanced AI features require an ongoing paid plan on top of the hardware price. In this comparison: none explicitly confirmed in this specific roundup, check the listing before assuming."
+        "label": "Cloud extension",
+        "text": "Offload files to extend capacity. The BOOX Android cloud apps fit here."
       }
     ],
-    "note": "Check each specific listing for current subscription terms, since these change over time."
+    "note": "Choose a bigger fixed tier for simplicity and Android cloud apps for flexibility."
   },
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Use",
+    "intro": "Choose by what you store.",
     "table": {
       "headers": [
-        "What you're weighing",
+        "Use",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest star rating",
-          "reMarkable 2 with Marker Plus"
+          "Large PDF library",
+          "Like-New Kindle Scribe 64GB or Colorsoft 64GB."
         ],
         [
-          "Largest review base (more statistical confidence)",
-          "reMarkable 2 with Marker Plus"
+          "Mostly notes",
+          "reMarkable 2."
+        ],
+        [
+          "Notes plus cloud",
+          "BOOX Note Air 5 C."
+        ],
+        [
+          "Light reading and notes",
+          "Kindle Scribe 16GB."
+        ],
+        [
+          "Color notes",
+          "Kindle Scribe Colorsoft."
         ]
       ]
     }
   },
   {
-    "subheading": "For Handwriting-to-Text Conversion Specifically",
+    "subheading": "For Heavy PDF and Notebook Users Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Explicit confirmation of handwriting-to-text conversion (not just \"AI\" generally), and whether that specific feature is included or requires a subscription."
+        "text": "A 64GB tier, cloud sync and a device you can offload from."
       },
       {
         "label": "In this comparison",
-        "text": "Amazon Kindle Scribe Colorsoft 64GB fits this specifically: Largest fixed storage tier in this comparison."
+        "text": "The Colorsoft, BOOX and Like-New Scribe all offer 64GB."
       }
     ]
   },
@@ -204,46 +313,68 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You want what Amazon Kindle Scribe Colorsoft 64GB offers: Largest fixed storage tier in this comparison. That's a real functional upgrade over the budget picks here, not just a brand markup."
+        "text": "You want color and the largest new tier. The Colorsoft offers both."
       },
       {
         "label": "Save if",
-        "text": "Like-New Amazon Kindle Scribe already covers the essentials: Same top storage tier as the new Colorsoft at a fraction of the price. The main thing you'd be paying extra for elsewhere in this list is features or storage you may not need."
+        "text": "You want 64GB cheaply. The Like-New Scribe covers it."
       }
     ]
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Check whether AI or handwriting-conversion features are included or require a subscription",
-    "explanation": "Digital notebook brands take genuinely different approaches to their software features: some bundle handwriting-to-text conversion, document summarization, and cloud sync into the purchase price, while others, most notably reMarkable's Connect plan, gate the more advanced versions of these same features behind an ongoing monthly subscription that continues costing money long after the initial purchase.\n\nThis is a real total-cost-of-ownership difference that a one-time hardware price comparison completely misses, since a cheaper device with a required subscription can cost more over two or three years than a pricier device with everything included upfront.\n\nCheck the specific listing and manufacturer's website for whether the features you actually want are included in the base purchase or require an ongoing plan, and factor that recurring cost into your real comparison."
+    "criterion": "No removable card slot",
+    "explanation": "None of the leading E Ink notebooks has a user-accessible microSD slot as a standard feature. The storage you buy is the storage you keep. Do not assume expansion later. Choose your tier carefully."
   },
   {
-    "criterion": "Understand that \"AI\" and \"handwriting conversion\" mean different things across different devices",
-    "explanation": "The marketing term \"AI\" gets applied to several genuinely different features across this product category: converting your handwriting into typed text, summarizing a long document or your own notes, organizing notes automatically by topic, or simply offering a chatbot-style writing assistant, and a device marketed heavily around \"AI\" doesn't necessarily include all, or even most, of these specific capabilities.\n\nThis matters because two devices can both claim AI features while actually doing completely different things, so a buyer specifically wanting handwriting-to-text conversion could end up with a device whose \"AI\" feature is actually a summarization tool that doesn't address their actual need at all.\n\nRead the specific feature list rather than the marketing headline, and confirm the device does the exact task you need (handwriting conversion specifically, not just \"AI\" generally) before buying."
+    "criterion": "Fixed tier sizing",
+    "explanation": "Pick storage for your actual needs. 64GB suits large libraries and many notebooks, and 16GB suits light use. The Like-New Kindle Scribe 64GB is the cheapest way to 64GB. Running out means replacing the device."
   },
   {
-    "criterion": "Confirm the stylus situation: included, sold separately, or requiring a specific model",
-    "explanation": "Some digital notebooks include a compatible stylus in the box as part of the purchase price, while others sell the device and stylus as separate purchases, or require a specific proprietary stylus model that isn't interchangeable with a generic capacitive pen, and this distinction can add a meaningful hidden cost on top of the listed device price if you assumed a stylus was included.\n\nBeyond just the cost, stylus quality itself varies in pressure sensitivity, tilt detection, and palm rejection quality, features that matter significantly more for sketching and detailed note-taking than for simple text entry.\n\nCheck the listing specifically for whether a stylus ships in the box, and if writing feel matters to you, look for mentions of pressure levels and palm rejection quality rather than assuming any included stylus performs the same as another."
+    "criterion": "Cloud storage as an extension",
+    "explanation": "Cloud services effectively extend usable capacity. The BOOX Note Air 5 C runs Android and cloud storage apps, while closed ecosystems offer fewer options. Plan to offload files. Connectivity matters."
   },
   {
-    "criterion": "Check the export and sync ecosystem, since notes trapped on one device have limited long-term value",
-    "explanation": "A digital notebook's real usefulness depends heavily on getting your notes and documents off the device and into a format you can actually use elsewhere, whether that's cloud sync to a phone or computer, export to PDF or Word, or direct integration with a note-taking platform like OneNote or Google Drive, and devices differ meaningfully in which of these paths they actually support natively versus not at all.\n\nThis matters concretely for anyone using the device for professional or academic work where notes need to end up in a shared document, an email, or a specific software ecosystem, since a device with limited export options can leave your handwritten notes effectively stranded on the device itself.\n\nCheck the manufacturer's stated export formats and sync options against the specific software or workflow you actually need to feed notes into, rather than assuming any device syncs to everything."
+    "criterion": "Refurbished for more storage",
+    "explanation": "Refurbished units can offer more storage for less. The Like-New Kindle Scribe 64GB beats the new 16GB on capacity. Check grading and warranty. Savings change with listings."
   },
   {
-    "criterion": "Weigh review volume against star rating, especially for newer AI-branded entrants",
-    "explanation": "Established digital notebook brands with years on the market carry review counts in the thousands, giving genuine statistical confidence in their ratings, while newer devices, especially ones marketing themselves heavily around AI features to ride current interest in the category, sometimes carry only a few dozen or a few hundred reviews, which is a meaningfully thinner sample to judge long-term reliability and whether the marketed features actually work as claimed.\n\nThis doesn't mean a newer, less-reviewed device is automatically worse, but it does mean the claims on its listing carry less independently verified weight than a device with years of real-world feedback behind it.\n\nWhen comparing an established brand against a newer AI-branded entrant, check both the star rating and the review count together, and weigh a smaller but heavily AI-marketed device's claims more skeptically until more real-world feedback accumulates."
+    "criterion": "PDF and notebook size",
+    "explanation": "Large PDFs and many notebooks use space. Heavy users need more storage. Light note-takers do not. Estimate your library."
+  },
+  {
+    "criterion": "Ecosystem and sync",
+    "explanation": "Syncing to cloud reduces on-device needs. The reMarkable 2 and Kindle sync through their own services. Check what syncs and what costs extra. A subscription may apply."
   }
 ];
 
-export const faq: FaqItem[] = [
-  { q: "Do any digital notebooks have a removable microSD card slot?", a: "Not as a standard feature on the leading current devices we checked, Kindle Scribe, reMarkable, XPPen, and BOOX all use fixed internal storage." },
-  { q: "What's the best way to get more storage?", a: "Choose the largest fixed storage tier at purchase, since you generally can't add capacity afterward. The 64GB configurations are the largest we found." },
-  { q: "Is refurbished a good way to get more storage for less?", a: "Yes, the Like-New 64GB Kindle Scribe costs less than half the price of the new Colorsoft for the same storage tier." },
-  { q: "Does Android help with storage limitations?", a: "Indirectly, the BOOX Note Air 5 C's Android base allows more flexible cloud storage app options, which can supplement fixed on-device capacity." },
-  { q: "How much storage do I actually need?", a: "Handwritten notes use very little space. If you plan to store a large PDF or book library, prioritize the 64GB tier over 16GB or 32GB options." },
-  { "q": "If you only read one recommendation from this comparison, which pick is it?", a: "Buyers who want maximum available storage and understand it's a fixed tier, not expandable." }
+export const faq : FaqItem[] = [
+  {
+    "q": "Do any digital notebooks have a removable microSD card slot?",
+    "a": "None of the leading ones listed here do. The Kindle Scribe, BOOX and reMarkable models use fixed storage. Choose the tier you need."
+  },
+  {
+    "q": "What is the best way to get more storage?",
+    "a": "Buy a larger fixed tier or use cloud storage. The BOOX runs Android cloud apps, and the Like-New Kindle Scribe 64GB offers capacity cheaply. Plan before buying."
+  },
+  {
+    "q": "Is refurbished a good way to get more storage for less?",
+    "a": "Often yes. The Like-New Kindle Scribe 64GB offers four times the new base model's storage. Check grading and warranty."
+  },
+  {
+    "q": "How much storage do I need?",
+    "a": "Notes use little space, and large PDFs use more. 64GB suits big libraries. 16GB suits light use."
+  },
+  {
+    "q": "Can I free up space on the device?",
+    "a": "Yes. Delete unused files or offload to cloud services. The BOOX makes this easier through Android apps."
+  },
+  {
+    "q": "Will storage be an issue later?",
+    "a": "It can be if your library grows. Fixed storage cannot be expanded. Choose a larger tier if unsure."
+  }
 ];
 
 export const relatedGuides: { href: string; title: string }[] = [

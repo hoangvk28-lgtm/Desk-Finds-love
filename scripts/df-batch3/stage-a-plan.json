@@ -1,0 +1,220 @@
+{
+ "clusters": {
+  "computer": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "computer|pc\\b|desktop|all-in-one|aio",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement|monitor only|keyboard only|mouse only|case only|laptop"
+  },
+  "pc case": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "case|chassis",
+   "ban": "phone|laptop|carrying|hard drive|ssd|refurbish"
+  },
+  "speaker": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "speaker|soundbar|sound bar",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement|car\\b|ceiling|outdoor|party|karaoke|shower|stand only|mount only"
+  },
+  "combo": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "keyboard",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement|keycap|wrist rest only|tray"
+  },
+  "desk item": {
+   "q": [
+    "{kw}"
+   ],
+   "must": ".",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement"
+  },
+  "light bar": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "light bar|lamp|monitor light",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement|led strip|backlight strip"
+  },
+  "usb hub": {
+   "q": [
+    "{kw}"
+   ],
+   "must": "hub",
+   "ban": "refurbish|renewed|case\\b|cover\\b|skin|screen protector|replacement|cable only"
+  }
+ },
+ "guides": [
+  {
+   "slug": "best-all-in-one-computers-for-small-desks",
+   "cluster": "computer",
+   "keyword": "all in one computer 24 inch",
+   "req": "all-in-one|all in one|aio",
+   "minPrice": 250
+  },
+  {
+   "slug": "best-all-in-one-computers-for-home-office",
+   "cluster": "computer",
+   "keyword": "all in one computer home office",
+   "req": "all-in-one|all in one|aio",
+   "minPrice": 250
+  },
+  {
+   "slug": "best-desktop-computers-for-small-spaces",
+   "cluster": "computer",
+   "keyword": "small desktop computer",
+   "req": "desktop|tower|mini|compact",
+   "minPrice": 250
+  },
+  {
+   "slug": "best-small-form-factor-pcs",
+   "cluster": "computer",
+   "keyword": "small form factor desktop pc",
+   "req": "small form factor|sff|compact|mini tower",
+   "minPrice": 250
+  },
+  {
+   "slug": "best-compact-gaming-pcs",
+   "cluster": "computer",
+   "keyword": "compact gaming pc desktop",
+   "req": "gaming",
+   "minPrice": 250
+  },
+  {
+   "slug": "best-mini-itx-pc-cases",
+   "cluster": "pc case",
+   "keyword": "mini itx pc case",
+   "req": "itx"
+  },
+  {
+   "slug": "best-computer-speakers",
+   "cluster": "speaker",
+   "keyword": "computer speakers"
+  },
+  {
+   "slug": "best-computer-speakers-for-small-desks",
+   "cluster": "speaker",
+   "keyword": "compact computer speakers small"
+  },
+  {
+   "slug": "best-usb-powered-computer-speakers",
+   "cluster": "speaker",
+   "keyword": "usb powered computer speakers",
+   "req": "usb"
+  },
+  {
+   "slug": "best-bluetooth-computer-speakers",
+   "cluster": "speaker",
+   "keyword": "bluetooth computer speakers",
+   "req": "bluetooth"
+  },
+  {
+   "slug": "best-computer-speakers-with-subwoofers",
+   "cluster": "speaker",
+   "keyword": "computer speakers with subwoofer",
+   "req": "subwoofer|2\\.1"
+  },
+  {
+   "slug": "best-soundbars-for-computer-monitors",
+   "cluster": "speaker",
+   "keyword": "computer soundbar monitor",
+   "req": "soundbar|sound bar"
+  },
+  {
+   "slug": "best-wireless-keyboard-and-mouse-combos",
+   "cluster": "combo",
+   "keyword": "wireless keyboard and mouse combo",
+   "req": "mouse"
+  },
+  {
+   "slug": "best-compact-keyboard-and-mouse-combos",
+   "cluster": "combo",
+   "keyword": "compact wireless keyboard mouse combo",
+   "req": "mouse"
+  },
+  {
+   "slug": "best-quiet-keyboard-and-mouse-combos",
+   "cluster": "combo",
+   "keyword": "quiet keyboard and mouse combo",
+   "req": "quiet|silent"
+  },
+  {
+   "slug": "best-keyboard-and-mouse-combos-for-mac",
+   "cluster": "combo",
+   "keyword": "keyboard and mouse combo for mac",
+   "req": "mac|apple"
+  },
+  {
+   "slug": "best-desk-shelves",
+   "cluster": "desk item",
+   "keyword": "desk shelf organizer desktop",
+   "req": "shelf|riser|stand"
+  },
+  {
+   "slug": "best-desk-speaker-stands",
+   "cluster": "desk item",
+   "keyword": "desktop speaker stands",
+   "req": "speaker"
+  },
+  {
+   "slug": "best-keyboard-wrist-rests",
+   "cluster": "desk item",
+   "keyword": "keyboard wrist rest",
+   "req": "wrist"
+  },
+  {
+   "slug": "best-mouse-wrist-rests",
+   "cluster": "desk item",
+   "keyword": "mouse wrist rest",
+   "req": "wrist"
+  },
+  {
+   "slug": "best-headphone-hooks-for-under-desk",
+   "cluster": "desk item",
+   "keyword": "headphone hook under desk",
+   "req": "hook|hanger|holder"
+  },
+  {
+   "slug": "best-powered-usb-hubs",
+   "cluster": "usb hub",
+   "keyword": "powered usb hub",
+   "req": "power|adapter"
+  },
+  {
+   "slug": "best-usb-hubs-with-on-off-switches",
+   "cluster": "usb hub",
+   "keyword": "usb hub individual on off switches",
+   "req": "switch"
+  },
+  {
+   "slug": "best-usb-c-hubs-for-macbook",
+   "cluster": "usb hub",
+   "keyword": "usb c hub for macbook",
+   "req": "macbook|mac"
+  },
+  {
+   "slug": "best-monitor-light-bars-for-ultrawide-monitors",
+   "cluster": "light bar",
+   "keyword": "monitor light bar ultrawide",
+   "req": "ultrawide|curved|wide"
+  },
+  {
+   "slug": "best-monitor-light-bars-with-remotes",
+   "cluster": "light bar",
+   "keyword": "monitor light bar with remote",
+   "req": "remote|controller|knob"
+  },
+  {
+   "slug": "best-monitor-light-bars-for-laptops",
+   "cluster": "light bar",
+   "keyword": "laptop light bar clip",
+   "req": "laptop"
+  }
+ ]
+}

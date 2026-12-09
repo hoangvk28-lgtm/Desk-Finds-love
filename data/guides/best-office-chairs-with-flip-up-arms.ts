@@ -1,12 +1,11 @@
 export const guideSlug = "best-office-chairs-with-flip-up-arms";
 export const guideTitle = "8 Best Office Chairs with Flip-Up Arms in 2026";
 export const metaTitle = "Best Office Chairs with Flip-Up Arms in 2026 (Arm Type Guide)";
-export const metaDescription =
-  "8 office chairs we evaluated for flip-up and adjustable armrests, comparing genuine flip-up designs against fixed or unclear arm styles so you know what you're buying.";
+export const metaDescription = "Eight office chairs compared on whether flip-up arms are actually confirmed in the listing, plus tall drafting, 3D armrest and fixed-arm alternatives.";
 export const mainKeyword = "best office chair with flip-up arms";
 export const introParagraphs = [
-  "Flip-up arms let you swing an armrest up and out of the way, useful for tucking a chair fully under a small desk or sliding closer to a keyboard tray without the armrest getting in the way. The term gets used loosely in product listings, though, and some chairs marketed alongside flip-up models actually ship with fixed, 3D-adjustable, or simply unspecified armrests, so it's worth checking a listing's actual wording before assuming every arm in a flip-up roundup flips.",
-  "This guide covers 8 office chairs from a shared product set, most of which explicitly state flip-up or flip-up armrests in their listing titles. A few in this list describe a different arm style, and we call that out directly in each review rather than assuming flip-up capability that isn't stated. Prices range from roughly $40 to $130."
+  "Flip-up arms let you swing an armrest up and out of the way. That is useful for tucking a chair fully under a small desk or sliding closer to a keyboard tray without the armrest getting in the way. The term gets used loosely in listings, though, and some chairs sold alongside flip-up models ship with fixed, 3D-adjustable or simply unspecified arms.",
+  "We sorted the eight picks by what each listing actually states. Four confirm flip-up arms in the title: the executive PU leather and mesh chair, the Primy tall drafting chair and two NEO CHAIR models. The Marsail offers 3D armrests, and the NEO CHAIR mid-back, BestOffice and Furmax do not specify an arm style. We used listing details, not personal use."
 ];
 export const lastUpdated = "2026-07-25";
 export const readTime = "10 min";
@@ -39,262 +38,254 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "leather-flip-up-executive-chair",
-    rank: 1,
-    badge: "Confirmed Flip-Up Arms, Best Overall",
-    name: "Ergonomic Desk Chair, PU Leather Home Office Chair, Swivel Mesh Back, Flip-Up Arms Executive Task Chair",
-    price: "$129.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41tzbvyly7L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09D33BXHL?tag=deskfinds0d-20",
-    description:
-      "This chair states flip-up arms directly in its listing title, and its highest review count in this list gives buyers a solid pool of real feedback to check on how the flip mechanism holds up over time. A PU leather seat and mesh back combine two materials, offering breathability where it matters most while keeping a more polished executive look than an all-mesh chair. Adjustable lumbar support adds another point of fit customization alongside the flip-up arms, useful for sliding fully under a small desk when the arms are raised. It's the highest priced chair in this list, a reasonable cost for the confirmed arm mechanism and higher review volume. Largest review base in this list. Set against that, highest price in this list. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "leather-flip-up-executive-chair",
+    "rank": 1,
+    "badge": "Confirmed Flip-Up Arms, Best Overall",
+    "name": "Ergonomic Desk Chair, PU Leather Home Office Chair, Swivel Mesh Back, Flip-Up Arms Executive Task Chair",
+    "price": "$129.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41tzbvyly7L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09D33BXHL?tag=deskfinds0d-20",
+    "description": "This chair states flip-up arms directly in its listing title. It combines a PU leather seat with a mesh back, which keeps a polished executive look while offering breathability where it matters most. Adjustable lumbar support and a swivel base round it out.\n\nThe flip mechanism is the headline feature, and the listing confirms it rather than implying it. It is the highest priced pick in this list. PU leather runs warmer than an all-mesh seat, and the executive styling takes more visual space than a slim task chair.\n\nAgainst the NEO CHAIR flip-up models it adds adjustable lumbar and a more premium feel. Compared with the Primy it fits standard-height desks. Choose it for a confirmed flip-up chair with executive styling.",
+    "specs": [
       "Confirmed flip-up armrests",
       "PU leather seat, mesh back",
       "Adjustable lumbar support",
       "Swivel base",
       "Executive styling"
     ],
-    pros: [
+    "pros": [
       "Listing explicitly confirms flip-up arms",
-      "Largest review base in this list",
+      "Well-established listing with buyer feedback",
       "Mesh back improves breathability",
       "Adjustable lumbar support"
     ],
-    cons: [
+    "cons": [
       "Highest price in this list",
       "PU leather runs warmer than an all-mesh seat",
-      "Executive styling takes up more visual space than a slim task chair"
+      "Executive styling takes more visual space"
     ],
-    bestFor: "Buyers who want a confirmed flip-up arm chair with executive styling",
+    "bestFor": "Buyers who want a confirmed flip-up arm chair with executive styling"
   },
   {
-    id: "primy-drafting-flip-up-chair",
-    rank: 2,
-    badge: "Confirmed Flip-Up Arms, Best for Standing Desks",
-    name: "Primy Drafting Chair Tall Office Chair with Flip-Up Armrests, Ergonomic Standing Desk Chair with Adjustable Footrest Ring",
-    price: "$108.96",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/31qifS1PZSL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0B41X9SMT?tag=deskfinds0d-20",
-    description:
-      "The Primy is a tall drafting-style chair with confirmed flip-up armrests, built specifically for taller standing desks where you need extra seat height plus an adjustable footrest ring rather than a standard task chair height range. Flipping the arms up here is especially useful for sliding in and out of a taller desk setup without catching the armrest on the desktop edge.\n\nLumbar support and an adjustable footrest ring add real ergonomic value for extended standing-desk use, though the tall design is a specific fit, not a general-purpose replacement for a standard-height desk chair.\n\nA genuine advantage here is that built for taller standing-desk height ranges. The tradeoff is tall design isn't suited to a standard-height desk.",
-    specs: [
+    "id": "primy-drafting-flip-up-chair",
+    "rank": 2,
+    "badge": "Confirmed Flip-Up Arms, Best for Standing Desks",
+    "name": "Primy Drafting Chair Tall Office Chair with Flip-Up Armrests, Ergonomic Standing Desk Chair with Adjustable Footrest Ring",
+    "price": "$108.96",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31qifS1PZSL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT?tag=deskfinds0d-20",
+    "description": "The Primy is a tall drafting-style chair with confirmed flip-up armrests. It is built for taller standing desks where you need extra seat height plus an adjustable footrest ring, not a standard task chair range. Flipping the arms up is especially useful for sliding in and out of a taller desk without catching the armrest on the desktop edge.\n\nThe footrest ring gives your feet a place to rest at height. Lumbar support and executive styling complete the design. The tall design does not suit a standard-height desk, and the ring adds footprint under the desk.\n\nAgainst the executive chair it targets standing desks specifically. Compared with the NEO CHAIR picks it has a drafting height and a footrest ring. Choose it for standing desk setups that need a tall chair with genuine flip-up arms.",
+    "specs": [
       "Confirmed flip-up armrests",
       "Tall drafting chair height range",
       "Adjustable footrest ring",
       "Lumbar support",
       "Executive ergonomic styling"
     ],
-    pros: [
+    "pros": [
       "Listing explicitly confirms flip-up armrests",
       "Built for taller standing-desk height ranges",
       "Adjustable footrest ring included",
-      "Strong review base"
+      "Lumbar support included"
     ],
-    cons: [
-      "Tall design isn't suited to a standard-height desk",
-      "Slightly lower rating than the top pick",
+    "cons": [
+      "Tall design is not suited to a standard-height desk",
+      "Slightly lower rated than the top pick",
       "Footrest ring adds footprint under the desk"
     ],
-    bestFor: "Standing desk setups that need a tall chair with genuine flip-up arms",
+    "bestFor": "Standing desk setups that need a tall chair with genuine flip-up arms"
   },
   {
-    id: "marsail-3d-armrest-chair",
-    rank: 3,
-    badge: "3D Armrests, Not Confirmed Flip-Up",
-    name: "Marsail Ergonomic Office Chair, High Back Mesh with Adjustable Lumbar Support, Rolling Task Chair with 3D Armrests and Headrest",
-    price: "$118.94",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CP22DQQS?tag=deskfinds0d-20",
-    description:
-      "The Marsail's listing describes 3D armrests rather than flip-up arms, and those are two different adjustment systems worth understanding before buying. 3D armrests typically move up and down, forward and back, and pivot inward or outward, giving strong horizontal and depth adjustment, but the listing does not state that they also fold flat against the chair back the way a true flip-up arm does.\n\nWe're including it here because it's part of the same product set as the confirmed flip-up picks and offers genuinely useful arm adjustability, but if tucking fully under a low desk with the arm folded flat is your specific need, verify flip capability with the seller before buying rather than assuming it from the 3D description alone.\n\nHigh back mesh with headrest. On the other hand, listing does not confirm the arms flip up flat. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "marsail-3d-armrest-chair",
+    "rank": 3,
+    "badge": "3D Armrests, Not Confirmed Flip-Up",
+    "name": "Marsail Ergonomic Office Chair, High Back Mesh with Adjustable Lumbar Support, Rolling Task Chair with 3D Armrests and Headrest",
+    "price": "$118.94",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=deskfinds0d-20",
+    "description": "The Marsail's listing describes 3D armrests rather than flip-up arms, and those are two different adjustment systems worth understanding. 3D armrests typically move up and down, forward and back and pivot inward or outward. The listing does not state that they also fold flat against the chair back the way a true flip-up arm does.\n\nThe chair is a high back mesh design with adjustable lumbar support and an adjustable headrest. It has a rolling caster base. Verify with the seller before assuming under-desk flip clearance.\n\nAgainst the confirmed flip-up chairs it offers stronger adjustment but no confirmed flip. Compared with the Furmax it adds a headrest and mesh. Choose it for strong 3D arm adjustment if you can confirm flip capability with the seller.",
+    "specs": [
       "3D adjustable armrests (up/down, forward/back, pivot)",
       "High back mesh design",
       "Adjustable lumbar support",
       "Adjustable headrest",
       "Rolling caster base"
     ],
-    pros: [
+    "pros": [
       "Strong multi-directional armrest adjustment",
       "High back mesh with headrest",
       "Adjustable lumbar support",
-      "Solid review base"
+      "Rolling caster base"
     ],
-    cons: [
+    "cons": [
       "Listing does not confirm the arms flip up flat",
-      "3D adjustment is not the same feature as flip-up",
-      "Verify with the seller before assuming under-desk flip clearance"
+      "3D adjustment is not the same as flip-up",
+      "Verify with the seller before assuming flip clearance"
     ],
-    bestFor: "Buyers who want strong 3D arm adjustability and can confirm flip capability directly with the seller",
+    "bestFor": "Buyers who want strong 3D arm adjustability and can confirm flip capability directly with the seller"
   },
   {
-    id: "neochair-pink-flip-up",
-    rank: 4,
-    badge: "Confirmed Flip-Up Arms, Budget Pick",
-    name: "NEO CHAIR Office Desk Gaming Ergonomic Computer Chair with Adjustable Height, Swivel Rolling Wheels, Flip-Up Arms Mesh Chair for Home",
-    price: "$59.98",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41DJb5724iL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FPLP3BND?tag=deskfinds0d-20",
-    description:
-      "This NEO CHAIR states flip-up arms in its listing title at a price at a budget-friendly price, making it the most affordable confirmed flip-up option in this list. A mesh seat helps with breathability, and the lumbar support and adjustable height cover the basics for a home office task chair. At this price point, the flip mechanism itself is more likely to use a plastic pivot pin rather than metal, which can wear faster than a metal hinge under frequent daily flipping, so buyers who plan to flip the arms up and down constantly rather than occasionally should factor that into long-term durability expectations. Lowest price among confirmed flip-up picks. That's a real strength, but weigh it against the flip side: budget pivot pin material may wear faster with frequent flipping.",
-    specs: [
+    "id": "neochair-pink-flip-up",
+    "rank": 4,
+    "badge": "Confirmed Flip-Up Arms, Budget Pick",
+    "name": "NEO CHAIR Office Desk Gaming Ergonomic Computer Chair with Adjustable Height, Swivel Rolling Wheels, Flip-Up Arms Mesh Chair for Home",
+    "price": "$59.98",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41DJb5724iL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPLP3BND?tag=deskfinds0d-20",
+    "description": "This NEO CHAIR states flip-up arms in its listing title at a budget tier. That makes it the most affordable confirmed flip-up option in this list. A mesh back helps with breathability, and the lumbar support and adjustable height cover the basics for a home office task chair.\n\nAt this tier, the flip mechanism itself is more likely to use a plastic pivot pin rather than a metal one. That may wear faster with frequent flipping. The mesh seat cushioning is thinner than the leather picks.\n\nAgainst the high-back NEO CHAIR it has a standard back. Compared with the executive chair it has fewer premium features. Choose it for a confirmed flip-up chair at the lowest tier in this list.",
+    "specs": [
       "Confirmed flip-up armrests",
       "Mesh chair back",
       "Adjustable height",
       "Swivel rolling wheels",
       "Lumbar support"
     ],
-    pros: [
+    "pros": [
       "Listing explicitly confirms flip-up arms",
       "Lowest price among confirmed flip-up picks",
       "Mesh back for breathability",
-      "Solid review base for the price"
+      "Lumbar support and adjustable height"
     ],
-    cons: [
-      "Budget pivot pin material may wear faster with frequent flipping",
-      "Fewer premium ergonomic features than higher-priced picks",
-      "Mesh seat cushioning is thinner than the leather picks"
+    "cons": [
+      "Budget pivot pin may wear faster with frequent flipping",
+      "Fewer premium ergonomic features",
+      "Mesh seat cushioning is thinner than leather picks"
     ],
-    bestFor: "Buyers who want a confirmed flip-up chair at the lowest price in this list",
+    "bestFor": "Buyers who want a confirmed flip-up chair at the lowest price in this list"
   },
   {
-    id: "neochair-black-flip-up",
-    rank: 5,
-    badge: "Confirmed Flip-Up Armrests, Comfy Adjustable",
-    name: "NEO CHAIR Office Desk Gaming Chair, Computer High Back Mesh with Rolling Wheels, Ergonomic Adjustable Comfy Flip-Up Armrests, Lumbar Support",
-    price: "$58.46",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41g7G7Hgo4L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DKNN49QP?tag=deskfinds0d-20",
-    description:
-      "A near-twin to the previous NEO CHAIR pick, this model also states flip-up armrests directly and adds a high back design for more upper back and shoulder coverage. It's priced almost identically, making the choice between the two mostly a matter of high-back versus standard coverage preference. The same budget pivot pin durability note applies here as with other budget-tier flip-up chairs, so expect the flip mechanism to be less robust over years of frequent daily use than the metal hinges typically found on higher-priced executive chairs in this list. Worth calling out specifically: high back design for more upper-back coverage. The catch is budget pivot pin may wear with frequent flipping.",
-    specs: [
+    "id": "neochair-black-flip-up",
+    "rank": 5,
+    "badge": "Confirmed Flip-Up Armrests, Comfy Adjustable",
+    "name": "NEO CHAIR Office Desk Gaming Chair, Computer High Back Mesh with Rolling Wheels, Ergonomic Adjustable Comfy Flip-Up Armrests, Lumbar Support",
+    "price": "$58.46",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41g7G7Hgo4L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP?tag=deskfinds0d-20",
+    "description": "This second NEO CHAIR is a near-twin to the previous pick. It states flip-up armrests directly and adds a high back design for more upper back and shoulder coverage. It is priced almost identically, so the choice is mostly about high back versus standard coverage.\n\nThe same budget pivot pin durability note applies as with other budget flip-up chairs. It has rolling caster wheels, adjustable height and lumbar support. The lumbar is basic compared to premium models.\n\nAgainst the standard NEO CHAIR it adds a high back. Compared with the Marsail it confirms flip-up but lacks a headrest. Choose it for confirmed flip-up arms plus high-back coverage on a budget.",
+    "specs": [
       "Confirmed flip-up armrests",
       "High back mesh design",
       "Rolling caster wheels",
       "Adjustable height",
       "Lumbar support"
     ],
-    pros: [
+    "pros": [
       "Listing explicitly confirms flip-up armrests",
       "High back design for more upper-back coverage",
-      "Budget-friendly price",
-      "Decent review base"
+      "Budget-friendly tier",
+      "Rolling caster wheels and adjustable height"
     ],
-    cons: [
+    "cons": [
       "Budget pivot pin may wear with frequent flipping",
-      "Slightly lower rating than other confirmed flip-up picks",
+      "Slightly lower rated than other confirmed flip-up picks",
       "Basic lumbar support compared to premium models"
     ],
-    bestFor: "Buyers who want confirmed flip-up arms plus high-back coverage on a budget",
+    "bestFor": "Buyers who want confirmed flip-up arms plus high-back coverage on a budget"
   },
   {
-    id: "neochair-midback-no-arm-detail",
-    rank: 6,
-    badge: "Arm Style Not Specified",
-    name: "NEO CHAIR Office Computer Chair, Mid Back Desk Ergonomic Mesh Gaming Seat, Rolling Wheels, Adjustable Height Swivel for Home Task",
-    price: "$38.98",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41vkBVigJkL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GXX75JN5?tag=deskfinds0d-20",
-    description:
-      "This NEO CHAIR listing does not mention flip-up, folding, or any specific armrest adjustment style at all, unlike its two siblings above in this list. We're flagging that directly rather than assuming it shares the flip-up feature just because it's the same brand and product family, since arm design can differ between similarly named models.\n\nIt's the lowest priced chair in this list and a reasonable basic mid-back option, but if flip-up arms are a must-have for your desk clearance, confirm the exact arm mechanism with the seller before ordering rather than assuming it from the NEO CHAIR name alone.\n\nDecent review base for the price. Set against that, listing does not confirm flip-up or any specific arm type. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "neochair-midback-no-arm-detail",
+    "rank": 6,
+    "badge": "Arm Style Not Specified",
+    "name": "NEO CHAIR Office Computer Chair, Mid Back Desk Ergonomic Mesh Gaming Seat, Rolling Wheels, Adjustable Height Swivel for Home Task",
+    "price": "$38.98",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41vkBVigJkL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXX75JN5?tag=deskfinds0d-20",
+    "description": "This NEO CHAIR listing does not mention flip-up, folding or any specific armrest adjustment style, unlike its two siblings above. We are flagging that directly rather than assuming it shares the feature because it is the same brand. Arm design can differ between similarly named models.\n\nIt is the lowest priced chair in this list. It has a mid back mesh design, rolling caster wheels, adjustable height and a swivel base. The simple mid-back shape fits smaller desks.\n\nAgainst the flip-up NEO CHAIRs it does not confirm the feature. Compared with the BestOffice it has a mesh back instead of a sponge seat. Choose it if you do not specifically need confirmed flip-up arms.",
+    "specs": [
       "Arm adjustment style not specified in listing",
       "Mid back mesh design",
       "Rolling caster wheels",
       "Adjustable height",
       "Swivel base"
     ],
-    pros: [
+    "pros": [
       "Lowest price in this list",
-      "Decent review base for the price",
       "Mesh back for basic breathability",
-      "Simple mid-back design fits smaller desks"
+      "Simple mid-back design fits smaller desks",
+      "Rolling caster wheels and adjustable height"
     ],
-    cons: [
-      "Listing does not confirm flip-up or any specific arm type",
+    "cons": [
+      "Listing does not confirm flip-up or any arm type",
       "Mid back offers less upper coverage than high-back picks",
-      "Confirm arm mechanism with the seller before assuming flip capability"
+      "Confirm the arm mechanism with the seller"
     ],
-    bestFor: "Budget buyers who don't specifically need confirmed flip-up arms",
+    "bestFor": "Budget buyers who don't specifically need confirmed flip-up arms"
   },
   {
-    id: "bestoffice-midback-no-arm-detail",
-    rank: 7,
-    badge: "Arm Style Not Specified",
-    name: "BestOffice Ergonomic Office Chair, Mid-Back Swivel Desk Chair with Breathable Backrest, Lumbar Support, Adjustable Height, Sponge Seat",
-    price: "$38.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41qkMtzBIdL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FQDM23S4?tag=deskfinds0d-20",
-    description:
-      "The BestOffice has by far the largest review count in this entire list, a genuinely useful data point for a budget chair, but its listing does not mention flip-up arms or any specific armrest adjustment style. We're flagging that clearly since it's easy to assume a chair grouped with flip-up models shares that feature when the listing itself doesn't say so.\n\nAt this price it's a solid basic ergonomic chair with breathable backrest and lumbar support, worth considering if flip-up arms aren't a strict requirement for your desk setup.\n\nA genuine advantage here is that very low price. The tradeoff is listing does not confirm flip-up or any specific arm type.",
-    specs: [
+    "id": "bestoffice-midback-no-arm-detail",
+    "rank": 7,
+    "badge": "Arm Style Not Specified",
+    "name": "BestOffice Ergonomic Office Chair, Mid-Back Swivel Desk Chair with Breathable Backrest, Lumbar Support, Adjustable Height, Sponge Seat",
+    "price": "$38.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41qkMtzBIdL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=deskfinds0d-20",
+    "description": "The BestOffice listing does not mention flip-up arms or any specific armrest adjustment style. We are flagging that clearly because it is easy to assume a chair grouped with flip-up models shares that feature. It has a mid-back breathable backrest, lumbar support, adjustable height and a sponge seat cushion.\n\nAt this tier it is a solid basic choice for a home office. It is widely chosen and very low priced. The sponge seat is more basic than the leather or high-density picks.\n\nAgainst the NEO CHAIR mid-back it has a sponge seat instead of mesh. Compared with the Furmax it is lighter on styling. Choose it for a basic, widely chosen chair if you do not require confirmed flip-up arms.",
+    "specs": [
       "Arm adjustment style not specified in listing",
       "Mid-back breathable backrest",
       "Lumbar support",
       "Adjustable height",
       "Sponge seat cushion"
     ],
-    pros: [
-      "Largest review base by far in this list",
+    "pros": [
+      "Widely chosen budget chair",
       "Very low price",
       "Breathable backrest",
       "Lumbar support included"
     ],
-    cons: [
-      "Listing does not confirm flip-up or any specific arm type",
-      "Sponge seat cushioning is more basic than the leather or high-density picks",
-      "Confirm arm mechanism with the seller before assuming flip capability"
+    "cons": [
+      "Listing does not confirm flip-up or any arm type",
+      "Sponge seat cushioning is more basic",
+      "Confirm the arm mechanism with the seller"
     ],
-    bestFor: "Budget buyers who want the most-reviewed option and don't require confirmed flip-up arms",
+    "bestFor": "Budget buyers who want the most-reviewed option and don't require confirmed flip-up arms"
   },
   {
-    id: "furmax-executive-no-arm-detail",
-    rank: 8,
-    badge: "Arm Style Not Specified",
-    name: "Furmax Office Executive Chair, High Back Adjustable Managerial Home Desk Chair, Swivel PU Leather Chair with Lumbar Support",
-    price: "$89.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07T291QPJ?tag=deskfinds0d-20",
-    description:
-      "The Furmax is a high-back PU leather executive chair, but like the two picks above, its listing does not mention flip-up arms or specify any particular armrest adjustment style. It's included here as part of the same product set, and its executive styling and PU leather build make it a reasonable alternative if you're open to a fixed or unspecified armrest in exchange for a more polished managerial look.\n\nIf flip-up capability specifically matters for your desk clearance, prioritize one of the confirmed flip-up picks above and treat this one as a fixed-arm executive alternative unless the seller confirms otherwise.\n\nHigh back for full upper body coverage. On the other hand, listing does not confirm flip-up or any specific arm type. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "furmax-executive-no-arm-detail",
+    "rank": 8,
+    "badge": "Arm Style Not Specified",
+    "name": "Furmax Office Executive Chair, High Back Adjustable Managerial Home Desk Chair, Swivel PU Leather Chair with Lumbar Support",
+    "price": "$89.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=deskfinds0d-20",
+    "description": "The Furmax is a high-back PU leather executive chair, but like the two picks above, its listing does not mention flip-up arms or specify any armrest adjustment style. It is included as part of the same product set. Its executive styling and PU leather build make it a reasonable alternative if you accept a fixed or unspecified armrest.\n\nIt has a high back for full upper body coverage, lumbar support, adjustable height and a swivel base. PU leather runs warmer than mesh. Treat it as a fixed-arm alternative, not a confirmed flip-up pick.\n\nAgainst the confirmed flip-up chairs it trades the feature for polish. Compared with the executive flip-up chair it has no confirmation. Choose it for executive styling if you are open to a fixed or unconfirmed armrest.",
+    "specs": [
       "Arm adjustment style not specified in listing",
       "High back PU leather design",
       "Lumbar support",
       "Adjustable height",
       "Swivel base"
     ],
-    pros: [
+    "pros": [
       "Executive PU leather styling",
       "High back for full upper body coverage",
-      "Solid review base",
+      "Well-established listing",
       "Lumbar support included"
     ],
-    cons: [
-      "Listing does not confirm flip-up or any specific arm type",
-      "PU leather runs warmer than mesh options",
-      "Best treated as a fixed-arm alternative, not a confirmed flip-up pick"
+    "cons": [
+      "Listing does not confirm flip-up or any arm type",
+      "PU leather runs warmer than mesh",
+      "Best treated as a fixed-arm alternative"
     ],
-    bestFor: "Buyers who want executive styling and are open to a fixed or unconfirmed armrest type",
+    "bestFor": "Buyers who want executive styling and are open to a fixed or unconfirmed armrest type"
   }
 ];
 
@@ -303,54 +294,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "Arm mechanism verification",
-    description:
-      "Checked each listing's exact wording to confirm whether it explicitly states flip-up or flip-up armrests, versus 3D-adjustable arms or an unspecified arm type, rather than assuming a shared feature across similarly branded chairs.",
+    "title": "Flip-up confirmation",
+    "description": "We checked whether each listing explicitly states flip-up arms. Four confirm it, and four do not or only offer 3D adjustment. We flagged the gaps."
   },
   {
-    title: "Pivot durability signal",
-    description:
-      "Weighed price tier as a rough signal for pivot pin material, since budget chairs at a budget-friendly price in this list are more likely to use a plastic flip pivot than the metal hinges found on higher-priced executive models.",
+    "title": "Arm mechanism type",
+    "description": "We separated flip-up from 3D and fixed arms. The Marsail's 3D armrests were noted as a different system. Unspecified arms were not credited."
   },
   {
-    title: "Under-desk clearance fit",
-    description:
-      "Considered how each chair's arm height and design would sit once flipped, if confirmed, for sliding fully under a small desk without the armrest catching the desktop edge.",
+    "title": "Desk fit and height",
+    "description": "We looked at standard versus tall chairs. The Primy suits standing desks, and the others suit standard desks. Fit mattered for flip clearance."
   },
   {
-    title: "Lumbar and back coverage",
-    description:
-      "Compared mesh, PU leather, and cushioned back designs alongside lumbar support features, since arm style is only one part of a chair's overall desk fit.",
+    "title": "Build and durability",
+    "description": "We noted materials and pivot pin caveats. Budget flip-up chairs may wear faster. Executive picks scored for a more polished build."
   },
   {
-    title: "Value for price at each tier",
-    description:
-      "Weighed confirmed arm functionality, materials, and review base against price across the range of price points in this comparison in this list, not price or rating alone.",
+    "title": "Value for the feature",
+    "description": "We weighed price tier against confirmed flip-up arms. The NEO CHAIR flip-up models are the cheapest confirmed options. Value was judged against the feature."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Match actual size and capacity to your real need, not the category label alone",
-    "explanation": "Listings for a office chair with flip-up arm often use a size or capacity label (\"compact,\" \"large,\" \"heavy-duty\") that isn't standardized across brands, so the same label can mean meaningfully different actual dimensions or capacity from one product to the next.\n\nThis matters because buying based on the category label rather than the specific listed dimensions or capacity is a common way to end up with something that doesn't actually fit your space or handle your real load.\n\nCheck the listing for exact measurements or a stated capacity figure, and compare that directly against your actual space or need, not just the marketing size category."
+    "criterion": "Confirmed flip-up versus assumed",
+    "explanation": "A listing should state flip-up arms in its title or bullets. Four picks here do, and the Marsail, NEO CHAIR mid-back, BestOffice and Furmax do not. Do not assume a feature from a brand family. Ask the seller if the listing is silent."
   },
   {
-    "criterion": "Verify build material and construction quality from reviews, not just spec-sheet claims",
-    "explanation": "A product description can describe material or construction in flattering terms that don't always hold up under real, sustained use, and the gap between a listing's claimed quality and its actual durability only shows up in how the product performs after weeks or months of real use, not in day-one photos.\n\nThis matters more for anything you'll use daily or under real load, less for occasional light use where durability matters less.\n\nCheck reviews specifically for mentions of how the office chair with flip-up arm holds up over time, not just unboxing-day impressions, and treat a listing's own quality claims as a starting point to verify, not a guarantee."
+    "criterion": "Flip-up versus 3D armrests",
+    "explanation": "3D armrests move up and down, forward and back and pivot, but do not necessarily fold flat. The Marsail has 3D armrests without a confirmed flip. If you need to tuck the chair fully under the desk, confirm a true flip-up. Different systems solve different problems."
   },
   {
-    "criterion": "Confirm any headline feature actually works as advertised, not just that it's listed",
-    "explanation": "A feature appearing in a product's bullet points doesn't guarantee it performs well in practice, some features are functional but limited, and a few are closer to a marketing checkbox than a genuinely useful capability.\n\nThis matters directly if a specific feature is the main reason you're choosing this office chair with flip-up arm over a simpler, cheaper alternative, since a feature that underperforms in practice undermines the whole reason for paying more.\n\nCheck reviews specifically for real-world experiences with the exact feature that matters most to you, not just whether the feature is listed at all."
+    "criterion": "Pivot pin durability",
+    "explanation": "Flip mechanisms at budget tiers often use plastic pivot pins that may wear with frequent flipping. The NEO CHAIR flip-up models carry that note. If you flip daily, favor sturdier designs. Light use is fine."
   },
   {
-    "criterion": "Weigh review count alongside rating, not rating alone",
-    "explanation": "A high star rating built on a small number of reviews carries meaningfully less confidence than a slightly lower rating built on a large, established review base, since a small sample can be skewed by a handful of early, enthusiastic buyers before any longer-term issues would show up in later reviews.\n\nThis matters more for a purchase you're relying on to perform consistently over time, less for a low-stakes, easily replaceable item.\n\nCheck both the star rating and the review count together for any office chair with flip-up arm you're considering, and treat a high rating on a very small review count as a promising but less-proven signal."
+    "criterion": "Desk height and chair height",
+    "explanation": "Standard task chairs suit standard desks, and standing desks need a taller chair. The Primy is a drafting-style chair with a footrest ring. Match the chair to your desk. A flip-up arm helps most where clearance is tight."
   },
   {
-    "criterion": "Check compatibility and fit with your existing setup before ordering",
-    "explanation": "A office chair with flip-up arm that looks like a straightforward fit in photos can still have a compatibility detail, a connector type, a mounting requirement, a size threshold, that doesn't match your existing setup, and this kind of mismatch is one of the most common and avoidable reasons for a return.\n\nThis matters directly if the product needs to physically connect to, mount on, or otherwise integrate with something you already own.\n\nCheck the listing's specific compatibility details against your exact existing setup, not just the general product category, before ordering."
+    "criterion": "Back height and headrest",
+    "explanation": "High backs cover the upper body, and mid backs suit smaller desks. The Marsail adds a headrest, and the high-back NEO CHAIR gives upper-back coverage. Choose by how long you sit. A headrest helps during calls."
+  },
+  {
+    "criterion": "Materials and heat",
+    "explanation": "Mesh breathes, while PU leather and sponge hold heat. The executive flip-up chair combines PU leather and mesh, and the Furmax uses PU leather. Choose by your climate. Long days amplify the difference."
   }
 ];
 
@@ -362,84 +352,136 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Arm Feature",
+    "intro": "Match the chair to the arm style you need.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your need",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest average rating",
-          "Ergonomic Desk Chair"
+          "Confirmed flip-up, executive look",
+          "Ergonomic Desk Chair with Flip-Up Arms, PU Leather Executive."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "Ergonomic Desk Chair"
+          "Confirmed flip-up, standing desk",
+          "Primy Drafting Chair with Flip-Up Armrests."
+        ],
+        [
+          "Confirmed flip-up, budget",
+          "NEO CHAIR Flip-Up Arms Mesh Chair."
+        ],
+        [
+          "Confirmed flip-up, high back, budget",
+          "NEO CHAIR High Back Mesh with Flip-Up Armrests."
+        ],
+        [
+          "Strong 3D adjustment",
+          "Marsail Ergonomic Office Chair with 3D Armrests."
+        ],
+        [
+          "No flip-up needed, budget",
+          "NEO CHAIR Mid Back or BestOffice."
+        ],
+        [
+          "Executive style, fixed arms",
+          "Furmax Office Executive Chair."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $39",
-          "NEO CHAIR Office Computer Chair"
+          "Entry tier",
+          "NEO CHAIR Mid Back or BestOffice."
         ],
         [
-          "Up to $130",
-          "Ergonomic Desk Chair"
+          "Entry to mid tier",
+          "NEO CHAIR Flip-Up models or Furmax."
+        ],
+        [
+          "Mid tier",
+          "Marsail."
+        ],
+        [
+          "Mid to premium tier",
+          "Primy Drafting Chair."
+        ],
+        [
+          "Premium tier",
+          "Ergonomic Desk Chair, PU Leather Flip-Up Arms Executive."
         ]
       ]
     }
   },
   {
-    "subheading": "NEO CHAIR Office Computer Chair vs Ergonomic Desk Chair",
+    "subheading": "Flip-Up vs 3D Armrests",
+    "intro": "Tucking under versus fine adjustment.",
     "cards": [
       {
-        "label": "NEO CHAIR Office Computer Chair",
-        "text": "The lower-priced option in this comparison, worth checking its actual specs and review history against your specific need before assuming it's enough."
+        "label": "Flip-up",
+        "text": "Swings up and out of the way so the chair tucks under the desk. The NEO CHAIR flip-up models, Primy and the executive chair confirm it."
       },
       {
-        "label": "Ergonomic Desk Chair",
-        "text": "The higher-priced option, worth it if it offers real, checkable headroom in build quality, capacity, or features over the cheaper pick."
+        "label": "3D",
+        "text": "Adjusts up, down, forward and pivots, but may not fold away. The Marsail has these."
       }
     ],
-    "note": "Default to NEO CHAIR Office Computer Chair unless your specific need genuinely calls for the pricier pick's extra headroom."
+    "note": "Choose flip-up for tight desks and 3D for fine arm positioning."
   },
   {
-    "subheading": "By Review Base Confidence",
+    "subheading": "By Desk Type",
+    "intro": "Choose by your desk.",
     "table": {
       "headers": [
-        "Your priority",
+        "Desk",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Largest, most-established review base",
-          "Ergonomic Desk Chair"
+          "Small standard desk",
+          "NEO CHAIR Flip-Up Arms Mesh Chair."
+        ],
+        [
+          "Standing desk",
+          "Primy Drafting Chair."
+        ],
+        [
+          "Keyboard tray",
+          "Executive flip-up chair or NEO CHAIR High Back."
+        ],
+        [
+          "Standard desk, 3D arms",
+          "Marsail."
+        ],
+        [
+          "Executive look",
+          "Furmax."
         ]
       ]
     }
   },
   {
-    "subheading": "For a First-Time Buyer Specifically",
+    "subheading": "For Small Desks Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Clear, specific dimensions or capacity and a real, established review history, not just marketing language."
+        "text": "A confirmed flip-up arm, a mid or high back that matches your space and a flat-folding arm."
       },
       {
         "label": "In this comparison",
-        "text": "Ergonomic Desk Chair is worth checking against its listed specs before buying, given its strong review base."
+        "text": "NEO CHAIR flip-up models confirm the feature at a low tier."
       }
     ]
   },
@@ -448,40 +490,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You need real durability and feature depth for regular use, where Ergonomic Desk Chair's build gives real headroom over the cheaper picks."
+        "text": "You want executive styling with confirmed flip-up arms. The PU leather executive chair offers it."
       },
       {
         "label": "Save if",
-        "text": "You only need this for light or occasional use, where NEO CHAIR Office Computer Chair covers the same job at a lower price."
+        "text": "Budget matters most. NEO CHAIR flip-up models confirm the feature for less."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "Do all the chairs in this list actually have flip-up arms?",
-    a: "No. Four chairs in this list, the Leather Flip-Up Executive, Primy Drafting, and both NEO CHAIR high-back models, explicitly state flip-up arms in their listings. Three others, the NEO CHAIR Mid Back, BestOffice, and Furmax, do not specify their arm type, and the Marsail describes 3D adjustable arms, a different feature from flip-up. We call this out directly in each review.",
+    "q": "How can I tell if a chair really has flip-up arms?",
+    "a": "Look for flip-up or flip arms in the listing title or bullets. Four picks here confirm it. If the listing is silent, ask the seller."
   },
   {
-    q: "What's the difference between flip-up arms and 3D armrests?",
-    a: "Flip-up arms pivot upward and fold flat against the chair back to clear desk space. 3D armrests, like the Marsail's, typically adjust up and down, forward and back, and pivot inward or outward for typing posture, but that doesn't necessarily mean they also fold flat. The two features solve different problems and aren't interchangeable.",
+    "q": "What mistake do buyers make with flip-up arms?",
+    "a": "Assuming 3D or adjustable arms flip up. The Marsail has 3D armrests without a confirmed flip. Confirm before buying."
   },
   {
-    q: "Are plastic flip-up pivots less durable than metal ones?",
-    a: "Generally yes. A plastic pivot pin, more common on budget chairs under roughly $60 in this list, can wear or crack faster than a metal hinge under frequent daily flipping. If you'll flip the arms multiple times a day for years, a higher-priced chair with a metal hinge is the safer long-term choice.",
+    "q": "Is the executive flip-up chair worth more than the NEO CHAIR?",
+    "a": "If you want adjustable lumbar and a polished look, yes. The NEO CHAIR flip-up models confirm the feature for less. Budget pivot pins may wear faster."
   },
   {
-    q: "Why does arm height matter when the arms are down?",
-    a: "Armrests should sit roughly 23 to 26 inches from the floor when lowered, close to elbow height at a standard desk. An armrest that sits too high in its down position causes shoulder tension over long sitting sessions, even on a chair with otherwise strong flip-up functionality.",
+    "q": "How do I tuck the chair under the desk?",
+    "a": "Flip the arms up, roll the chair forward and check clearance. The Primy suits taller desks. Test before relying on it."
   },
   {
-    q: "Can a flipped-up arm hit overhead shelving?",
-    a: "It can. Flipping an arm upward increases the chair's vertical profile, and if you store or roll the chair under a low shelf, hutch, or wall cabinet, measure that clearance with the arm raised before assuming it fits.",
+    "q": "How long do flip mechanisms last?",
+    "a": "It depends on the build. Budget pivot pins may wear with frequent flipping. Metal mechanisms last longer."
   },
   {
-    q: "What should I do if a chair's listing doesn't mention flip-up arms?",
-    a: "Don't assume flip capability just because the chair appears alongside confirmed flip-up models or shares a brand name. Contact the seller directly to confirm the exact arm mechanism before ordering if flip-up is a requirement for your desk setup.",
+    "q": "Can I use a Furmax if I do not need flip-up arms?",
+    "a": "Yes. It offers executive styling and a high back, but the listing does not specify the armrest type. Treat it as a fixed-arm option."
   }
 ];
 

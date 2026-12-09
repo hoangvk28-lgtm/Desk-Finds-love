@@ -1,0 +1,6 @@
+- Powered hubs help most with bus-hungry devices like external drives; unpowered hubs share the host's limited bus power.
+- Charging pass-through wattage on hubs ranges from about 60W to 125W; match or exceed the laptop charger rating.
+- Base Apple M1 MacBooks support one external display natively; a plain HDMI hub does not add a second. Multiple displays need DisplayLink with a driver. Confirm the exact limit on Apple's current documentation for the chip.
+- HDMI on cheap hubs may be limited to 4K30; check 4K60 support.
+- Check USB version and port speed per port, and whether ports share bandwidth.
+- Individual switches help cut power to devices; check which ports are data vs charging.

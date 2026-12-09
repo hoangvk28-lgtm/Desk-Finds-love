@@ -1,12 +1,11 @@
 export const guideSlug = "best-murphy-beds-with-desks";
 export const guideTitle = "8 Best Murphy Beds with Desks in 2026";
 export const metaTitle = "Best Murphy Beds with Desks in 2026 (Desk Integration Guide)";
-export const metaDescription =
-  "8 murphy beds with desks compared for desk item weight limits, outlet planning, and monitor arm compatibility, plus honest notes on which are real desk-bed combos.";
+export const metaDescription = "Eight Murphy beds compared on desk fit: two DIY piston kits, five cabinet beds with storage or charging, and a twin, with honest notes on missing desks.";
 export const mainKeyword = "murphy bed with desk";
 export const introParagraphs = [
-  "A murphy bed with desk sounds like a simple two-in-one, but the desk half is where most of the buying mistakes happen. Some listings marketed alongside desk-focused search terms are actually plain murphy beds with no desk surface at all, just a folding cabinet bed included here as a space-saving alternative. Others genuinely integrate a fold-down or fixed desk into the cabinet face, but with real limits on what you can leave sitting on that surface when the bed comes down.",
-  "This guide focuses on desk integration specifically: which of these 8 picks actually include a usable desk surface, how much weight that surface can hold when the bed folds down, and what outlet and monitor arm planning looks like before installation. Below are the picks we evaluated based on product specs and buyer feedback, ranging from an under-$200 DIY hardware kit to an under-$700 assembled cabinet bed."
+  "A Murphy bed with desk sounds like a simple two-in-one, but the desk half is where most of the buying mistakes happen. Some listings marketed alongside desk-focused searches are actually plain Murphy beds with no desk surface at all, just a folding cabinet bed included as a space-saving alternative. Others integrate a fold-down desk, but only if you build it.",
+  "This guide focuses on desk integration: which of these eight picks actually give you a work surface. In practice none ship with a desk. Two are DIY piston kits you build a cabinet around, five are assembled cabinet beds with storage, charging or lights, and one is a twin. We compared those details from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-07-25";
 export const readTime = "10 min";
@@ -39,243 +38,243 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "create-a-bed-queen-vertical",
-    rank: 1,
-    badge: "Best Vertical Murphy Bed Kit",
-    name: "Create-A-Bed Queen Size Deluxe Murphy Bed Kit, Vertical",
-    price: "$299.00",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51H6j9qVxwL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B00CYPV29W?tag=deskfinds0d-20",
-    description:
-      "This is a hardware kit, not a finished desk-bed combo, so it is honestly a bed-only mechanism you build a cabinet around rather than a product with a desk surface out of the box. Buyers who want desk integration typically pair this piston-driven vertical mechanism with a custom cabinet face that includes a fold-down desk panel, which means the desk portion is entirely your own build quality, not something rated here.\n\nAs a mechanism, it uses gas pistons for a smooth, controlled lower and lift, which matters if you plan to build in a desk surface since a jerky spring mechanism can jostle items left on a shelf above. Budget for a separate cabinet or carpentry cost on top of the kit price if the desk feature matters to you.\n\nThat's a real strength, but weigh it against the flip side: no desk surface included, bed-only mechanism.",
-    specs: [
+    "id": "create-a-bed-queen-vertical",
+    "rank": 1,
+    "badge": "Best Vertical Murphy Bed Kit",
+    "name": "Create-A-Bed Queen Size Deluxe Murphy Bed Kit, Vertical",
+    "price": "$299.00",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51H6j9qVxwL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00CYPV29W?tag=deskfinds0d-20",
+    "description": "The Create-A-Bed Queen Deluxe is a hardware kit, not a finished desk-bed combo. It is a bed-only vertical mechanism with gas piston operation that you build a cabinet around. The cabinet is not included, and it is made in North America.\n\nBuyers who want desk integration typically pair it with a custom cabinet face that includes a fold-down desk panel. That makes the desk portion entirely your own build quality. Piston pressure degrades over years and eventually needs a full replacement.\n\nAgainst the budget kit it is a more established mechanism. Compared with the assembled cabinet beds it needs carpentry. Choose it if you are a DIY builder who wants to design a desk-integrated cabinet around a proven mechanism.",
+    "specs": [
       "Vertical queen size mechanism",
       "Gas piston operation",
       "Hardware kit, cabinet not included",
       "Made in North America"
     ],
-    pros: [
+    "pros": [
       "Smooth, controlled piston operation",
       "Flexible for a custom desk cabinet build",
       "Mechanism made in North America",
+      "Vertical queen mechanism"
     ],
-    cons: [
+    "cons": [
       "No desk surface included, bed-only mechanism",
-      "Requires separate cabinet and carpentry work",
-      "Piston pressure degrades over years and eventually needs full replacement"
+      "Requires a separate cabinet and carpentry",
+      "Piston pressure degrades over years and needs full replacement"
     ],
-    bestFor: "DIY builders who want to design their own desk-integrated cabinet around a proven mechanism",
+    "bestFor": "DIY builders who want to design their own desk-integrated cabinet around a proven mechanism"
   },
   {
-    id: "queen-murphy-hardware-kit-vertical",
-    rank: 2,
-    badge: "Best Budget DIY Kit",
-    name: "Queen Size Murphy Bed Hardware Kit, Vertical Wall Bed Frame with Gas Pistons",
-    price: "$197.00",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51h1vyv6ZdL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B017701FUE?tag=deskfinds0d-20",
-    description:
-      "Like the Create-A-Bed kit above, this is a bed-only hardware mechanism, not a desk-bed combo, and the listing title makes no desk claim at all. It includes gas pistons and three step-by-step guides, aimed at buyers building a full cabinet themselves, with the desk face being an entirely separate design decision on your part. It is the lowest cost mechanism in this list, which leaves more of the budget for a well-built desk cabinet face if that is the goal. Because you are sourcing the cabinet and desk panel separately, item weight limits and desk depth depend entirely on the materials you choose, not on anything this kit specifies. Worth calling out specifically: detailed build guides included. The catch is no desk surface included, bed-only mechanism.",
-    specs: [
+    "id": "queen-murphy-hardware-kit-vertical",
+    "rank": 2,
+    "badge": "Best Budget DIY Kit",
+    "name": "Queen Size Murphy Bed Hardware Kit, Vertical Wall Bed Frame with Gas Pistons",
+    "price": "$197.00",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51h1vyv6ZdL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B017701FUE?tag=deskfinds0d-20",
+    "description": "Like the Create-A-Bed kit, this is a bed-only hardware mechanism, and the listing title makes no desk claim at all. It includes gas pistons and three step-by-step guides. It is aimed at buyers building a full cabinet themselves.\n\nThe desk face is a separate design decision on your part. It is the lowest cost mechanism in this list, which leaves more budget for a well-made cabinet and desk panel. The piston pairs eventually need full replacement, not individual parts.\n\nAgainst the Create-A-Bed kit it costs less but has less track record. Compared with the cabinet beds it needs a full build. Choose it if you are a budget-focused DIY builder who can source your own cabinet and desk materials.",
+    "specs": [
       "Vertical queen size mechanism",
       "Gas piston operation",
       "3 step-by-step build guides included",
       "Made in North America"
     ],
-    pros: [
+    "pros": [
       "Lowest price mechanism in this list",
       "Detailed build guides included",
-      "Three step-by-step build guides included",
+      "Three step-by-step build guides",
+      "Vertical queen mechanism made in North America"
     ],
-    cons: [
+    "cons": [
       "No desk surface included, bed-only mechanism",
       "Full cabinet and desk build is on you",
-      "Piston pairs eventually need full replacement, not individual parts"
+      "Piston pairs eventually need full replacement"
     ],
-    bestFor: "Budget-focused DIY builders comfortable sourcing their own cabinet and desk materials",
+    "bestFor": "Budget-focused DIY builders comfortable sourcing their own cabinet and desk materials"
   },
   {
-    id: "yoobure-queen-murphy-charging",
-    rank: 3,
-    badge: "Best Assembled Desk-Adjacent Cabinet",
-    name: "Yoobure Queen Murphy Bed with Charging Station, Rattan Cabinet Bed with Storage Drawers",
-    price: "$459.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51JtI3bjGFL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GQM56Y2N?tag=deskfinds0d-20",
-    description:
-      "The Yoobure title does not mention a desk either, so treat this as a storage-focused cabinet bed with a built-in charging station rather than a true desk-integrated unit. Its foldable platform and storage drawers make it a reasonable space-saving alternative for a room that needs a nearby small side table or existing desk rather than a fold-down work surface built into the cabinet.\n\nThe charging station is a genuine desk-adjacent feature worth noting, useful for keeping phones and small devices charged near the bed.\n\nStorage drawers add functional space. Set against that, no integrated desk surface despite home office marketing. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "yoobure-queen-murphy-charging",
+    "rank": 3,
+    "badge": "Best Assembled Desk-Adjacent Cabinet",
+    "name": "Yoobure Queen Murphy Bed with Charging Station, Rattan Cabinet Bed with Storage Drawers",
+    "price": "$459.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51JtI3bjGFL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQM56Y2N?tag=deskfinds0d-20",
+    "description": "The Yoobure title does not mention a desk, so treat it as a storage-focused cabinet bed with a built-in charging station rather than a true desk-integrated unit. It has a foldable queen platform and storage drawers. It has a rattan cabinet finish.\n\nIt is a reasonable space-saving alternative for a room that needs a small side table or existing desk. The charging station sits near the bed. It costs more than the bare hardware kits.\n\nAgainst the AMERLIFE it has a rattan finish and a similar feature set. Compared with the DIY kits it is fully assembled. Choose it for a finished cabinet bed with charging convenience if you already have a separate desk.",
+    "specs": [
       "Queen size foldable platform",
       "Built-in charging station",
       "Storage drawers included",
       "Rattan cabinet finish"
     ],
-    pros: [
+    "pros": [
       "Built-in charging station near the bed",
       "Storage drawers add functional space",
-      "Fully assembled cabinet, not a bare mechanism"
+      "Fully assembled cabinet, not a bare mechanism",
+      "Rattan cabinet finish"
     ],
-    cons: [
+    "cons": [
       "No integrated desk surface despite home office marketing",
-      "Higher price than the bare hardware kits"
+      "Higher tier than the bare hardware kits"
     ],
-    bestFor: "Buyers who want a finished cabinet bed with charging convenience but already have a separate desk",
+    "bestFor": "Buyers who want a finished cabinet bed with charging convenience but already have a separate desk"
   },
   {
-    id: "amerlife-queen-murphy-storage",
-    rank: 4,
-    badge: "Best Storage-Focused Cabinet Bed",
-    name: "AMERLIFE Queen Murphy Bed with Storage and Charging Station",
-    price: "$499.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51Og-FctXuL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DGL5B76J?tag=deskfinds0d-20",
-    description:
-      "AMERLIFE's title again lists storage and charging, not a desk, so this is another bed-only unit included as a space-saving alternative rather than a genuine desk-bed combo. It works well in a home office corner where a separate small desk sits nearby and the murphy bed simply reclaims floor space when not in use.\n\nBudget for a stand-alone desk purchase separately if desk work is the priority, since nothing about this cabinet's design accommodates a fold-down or fixed work surface.\n\nA genuine advantage here is that charging station and storage built in. The tradeoff is no desk surface, despite frequent home office search association.",
-    specs: [
+    "id": "amerlife-queen-murphy-storage",
+    "rank": 4,
+    "badge": "Best Storage-Focused Cabinet Bed",
+    "name": "AMERLIFE Queen Murphy Bed with Storage and Charging Station",
+    "price": "$499.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Og-FctXuL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGL5B76J?tag=deskfinds0d-20",
+    "description": "The AMERLIFE title lists storage and charging, not a desk, so it is another bed-only unit included as a space-saving alternative. It is a queen Murphy bed with built-in storage compartments and a charging station. It has an assembled cabinet design.\n\nIt works well in a home office corner where a separate small desk sits nearby. The bed reclaims floor space when not in use. Budget for a stand-alone desk if desk work is the priority.\n\nAgainst the Yoobure it focuses on storage. Compared with the Hlivelood beds it has no built-in lights. Choose it for an assembled storage bed if you plan a separate nearby desk.",
+    "specs": [
       "Queen size murphy bed",
       "Built-in storage compartments",
       "Charging station included",
       "Assembled cabinet design"
     ],
-    pros: [
+    "pros": [
       "Charging station and storage built in",
-      "Fully assembled, no separate cabinet build needed",
+      "Fully assembled, no cabinet build needed",
       "Storage cabinet plus charging in one unit",
+      "Queen size"
     ],
-    cons: [
-      "No desk surface, despite frequent home office search association",
-      "Requires a separate desk purchase for actual desk work",
-      "Higher price for a bed-only unit"
+    "cons": [
+      "No desk surface despite home office search association",
+      "Requires a separate desk purchase",
+      "Higher tier for a bed-only unit"
     ],
-    bestFor: "Buyers who want an assembled storage bed and already plan a separate nearby desk",
+    "bestFor": "Buyers who want an assembled storage bed and already plan a separate nearby desk"
   },
   {
-    id: "hlivelood-full-chest-bed",
-    rank: 5,
-    badge: "Compact Full-Size Chest Bed",
-    name: "Hlivelood Full Size Murphy Chest Bed with Drawer and Charging Station",
-    price: "$349.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/516I1SJ4lqL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DNKM6NRF?tag=deskfinds0d-20",
-    description:
-      "This full-size chest bed folds into a multifunctional storage cabinet with a drawer and charging station, but again the title makes no desk claim, so it belongs in this guide as a bed-only space-saving alternative, not a desk combo. The chest cabinet format gives it more of a dresser-like presence when closed, which can double as a stand for a laptop or small desk items even without a built-in fold-down surface.\n\nAt full size rather than queen, it suits a smaller room footprint than most other picks here.\n\nChest cabinet top can hold a laptop or lamp when closed. That's a real strength, but weigh it against the flip side: no integrated desk surface.",
-    specs: [
+    "id": "hlivelood-full-chest-bed",
+    "rank": 5,
+    "badge": "Compact Full-Size Chest Bed",
+    "name": "Hlivelood Full Size Murphy Chest Bed with Drawer and Charging Station",
+    "price": "$349.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/516I1SJ4lqL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNKM6NRF?tag=deskfinds0d-20",
+    "description": "This full-size chest bed folds into a multifunctional storage cabinet with a drawer and charging station. The title makes no desk claim, so it belongs here as a bed-only space-saving alternative. It has a farmhouse wood finish.\n\nThe chest cabinet format gives it a dresser-like presence when closed. That can double as a stand for a laptop or small desk items even without a fold-down surface. The full-size sleeping space is smaller than the queen picks.\n\nAgainst the queen cabinets it has a smaller footprint. Compared with the twin it sleeps more. Choose it for smaller rooms that want a compact bed-only unit doubling as light storage furniture.",
+    "specs": [
       "Full size murphy bed",
       "Chest cabinet with drawer",
       "Charging station included",
       "Farmhouse wood finish"
     ],
-    pros: [
+    "pros": [
       "Smaller full-size footprint fits tighter rooms",
       "Chest cabinet top can hold a laptop or lamp when closed",
-      "Charging station and drawer add convenience"
+      "Charging station and drawer add convenience",
+      "Farmhouse finish"
     ],
-    cons: [
+    "cons": [
       "No integrated desk surface",
-      "Full size sleeping space is smaller than queen picks"
+      "Full-size sleeping space is smaller than the queen picks"
     ],
-    bestFor: "Smaller rooms that want a compact bed-only unit doubling as light storage furniture",
+    "bestFor": "Smaller rooms that want a compact bed-only unit doubling as light storage furniture"
   },
   {
-    id: "hlivelood-queen-led-white",
-    rank: 6,
-    badge: "Best with Built-In Lighting",
-    name: "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Rustic White",
-    price: "$639.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/515sMh7j30L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DXZVVHCG?tag=deskfinds0d-20",
-    description:
-      "This queen cabinet bed adds two built-in LED lights, a genuinely useful feature for a home office corner even though the unit itself has no desk surface and should be treated as a bed-only pick. The gas struts provide a controlled fold and the no-box-spring design simplifies setup, but any desk work still requires a separate desk placed nearby. It sits toward the higher end of this list for a bed-only unit, with the LED lighting being the main premium feature over the AMERLIFE or Yoobure picks. Worth calling out specifically: gas struts give controlled, smooth operation. The catch is no desk surface, bed-only unit.",
-    specs: [
+    "id": "hlivelood-queen-led-white",
+    "rank": 6,
+    "badge": "Best with Built-In Lighting",
+    "name": "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Rustic White",
+    "price": "$639.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/515sMh7j30L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXZVVHCG?tag=deskfinds0d-20",
+    "description": "This Hlivelood queen cabinet bed adds two built-in LED lights, a useful feature for a home office corner. The unit has no desk surface and should be treated as a bed-only pick. Gas struts give a controlled fold, and the no-box-spring design simplifies setup.\n\nAny desk work still requires a separate desk placed nearby. It sits toward the higher end of this list for a bed-only unit. It has the lowest rating among the assembled cabinet picks.\n\nAgainst the brown version it is the same build in rustic white. Compared with the AMERLIFE it adds lighting. Choose it for built-in lighting in a home office corner if you will add a separate desk.",
+    "specs": [
       "Queen size murphy bed",
       "2 built-in LED lights",
       "Gas strut mechanism",
       "No box spring needed"
     ],
-    pros: [
-      "Built-in LED lighting is a genuine convenience feature",
+    "pros": [
+      "Built-in LED lighting is a convenience feature",
       "Gas struts give controlled, smooth operation",
-      "No box spring simplifies mattress setup"
+      "No box spring simplifies mattress setup",
+      "Rustic white finish"
     ],
-    cons: [
+    "cons": [
       "No desk surface, bed-only unit",
-      "Higher price than comparable bed-only cabinets",
+      "Higher tier than comparable bed-only cabinets",
       "Lowest rating among the assembled cabinet picks"
     ],
-    bestFor: "Buyers who want built-in lighting for a home office corner and will add a separate desk",
+    "bestFor": "Buyers who want built-in lighting for a home office corner and will add a separate desk"
   },
   {
-    id: "hlivelood-queen-led-brown",
-    rank: 7,
-    badge: "Same Build, Brown Finish",
-    name: "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Brown",
-    price: "$699.98",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51XE-SiCWBL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FFSTT5LQ?tag=deskfinds0d-20",
-    description:
-      "This is the same LED-equipped queen cabinet bed as the rustic white pick above, just in a brown finish and priced a moderate amount higher. Like its counterpart, it is a bed-only unit with no built-in desk surface, so plan on a separate desk if this is going into a home office. Choose this one purely on finish preference rather than function, since the mechanism, lighting, and gas strut design are identical to the white version. Gas struts give smooth, controlled operation. Set against that, no desk surface, bed-only unit. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "hlivelood-queen-led-brown",
+    "rank": 7,
+    "badge": "Same Build, Brown Finish",
+    "name": "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Brown",
+    "price": "$699.98",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XE-SiCWBL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFSTT5LQ?tag=deskfinds0d-20",
+    "description": "This is the same LED-equipped queen cabinet bed as the rustic white pick, in a brown finish and priced a moderate amount higher. Like its counterpart, it is a bed-only unit with no built-in desk surface. Plan on a separate desk if this goes into a home office.\n\nChoose it purely on finish preference rather than function. The mechanism, lighting and gas strut design are identical to the white one. It is the highest priced pick in this list.\n\nAgainst the white version it costs more for a different color. Compared with the AMERLIFE it adds lights. Choose it if you prefer a brown finish and accept paying more for it.",
+    "specs": [
       "Queen size murphy bed",
       "2 built-in LED lights",
       "Gas strut mechanism",
       "Brown wood finish"
     ],
-    pros: [
+    "pros": [
       "Built-in LED lighting",
       "Gas struts give smooth, controlled operation",
-      "No box spring needed"
+      "No box spring needed",
+      "Brown wood finish"
     ],
-    cons: [
+    "cons": [
       "No desk surface, bed-only unit",
       "Highest price in this list",
       "Identical function to the cheaper white finish"
     ],
-    bestFor: "Buyers who prefer a brown finish and are fine paying more for it over the white version",
+    "bestFor": "Buyers who prefer a brown finish and are fine paying more for it over the white version"
   },
   {
-    id: "livauvead-twin-charging-white",
-    rank: 8,
-    badge: "Best Compact Twin Option",
-    name: "LIVAUVEAD Twin Size Murphy Bed with Charging Station and Drawer, White",
-    price: "$249.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51iWQRI54lL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0F13Q522K?tag=deskfinds0d-20",
-    description:
-      "This twin size murphy bed is the smallest sleeping footprint in this list, which frees up more floor space for a proper desk setup once the bed is folded away, even though the unit itself has no built-in desk surface. The charging station and drawer add small conveniences without adding much cabinet depth. It is one of the more affordable assembled options here, a reasonable pick for a dorm-style room or guest office where twin sleeping capacity is enough and the extra reclaimed floor space matters more than a larger bed size. A genuine advantage here is that affordable price for an assembled unit. The tradeoff is no desk surface, bed-only unit.",
-    specs: [
+    "id": "livauvead-twin-charging-white",
+    "rank": 8,
+    "badge": "Best Compact Twin Option",
+    "name": "LIVAUVEAD Twin Size Murphy Bed with Charging Station and Drawer, White",
+    "price": "$249.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51iWQRI54lL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13Q522K?tag=deskfinds0d-20",
+    "description": "This twin Murphy bed has the smallest sleeping footprint in this list. That frees up more floor space for a proper desk setup once the bed is folded away. The unit itself has no built-in desk surface.\n\nThe charging station and drawer add small conveniences without adding much cabinet depth. It is one of the more affordable assembled options here. It suits a dorm-style room or guest office.\n\nAgainst the queen and full beds it sleeps fewer people but takes less room. Compared with the DIY kits it is assembled. Choose it for rooms where twin size is enough and free floor space matters most.",
+    "specs": [
       "Twin size murphy bed",
       "Charging station included",
       "Storage drawer",
       "White finish"
     ],
-    pros: [
+    "pros": [
       "Smallest footprint, frees more floor space for a desk",
-      "Affordable price for an assembled unit",
-      "Charging station and drawer add convenience"
+      "Affordable for an assembled unit",
+      "Charging station and drawer add convenience",
+      "White finish"
     ],
-    cons: [
+    "cons": [
       "No desk surface, bed-only unit",
       "Twin size limits sleeping capacity"
     ],
-    bestFor: "Dorm-style rooms or guest offices where twin size is enough and maximizing free floor space matters most",
+    "bestFor": "Dorm-style rooms or guest offices where twin size is enough and maximizing free floor space matters most"
   }
 ];
 
@@ -284,54 +283,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "True desk integration vs bed-only design",
-    description:
-      "Checked each product title and listing for an actual fold-down or fixed desk surface, rather than assuming home-office marketing language meant a desk was included.",
+    "title": "Desk integration honesty",
+    "description": "We checked every listing for a built-in desk. None includes one, and we said so plainly. Beds were judged as bed-only picks."
   },
   {
-    title: "Item weight limits on any desk-adjacent surface",
-    description:
-      "Weighed how much a cabinet top, chest surface, or nearby desk could reasonably hold, and whether tall items would need to be cleared before lowering the bed.",
+    "title": "Kit versus assembled",
+    "description": "We separated DIY kits from finished cabinets. The Create-A-Bed and budget kits need a build. Skill needs were flagged."
   },
   {
-    title: "Outlet and charging accessibility",
-    description:
-      "Noted which units include a built-in charging station versus requiring separate outlet planning behind the cabinet once installed.",
+    "title": "Mechanism and durability",
+    "description": "We noted gas pistons and struts and their wear. The kits warn about piston degradation. Replacement paths mattered."
   },
   {
-    title: "Mechanism type and long-term reliability",
-    description:
-      "Distinguished gas piston mechanisms from spring mechanisms where specified, since piston pairs eventually need full replacement while springs can be individually serviced.",
+    "title": "Size and footprint",
+    "description": "We compared twin, full and queen sizes. The twin frees the most floor space. Fit mattered."
   },
   {
-    title: "Value for price across bed-only and cabinet-included options",
-    description:
-      "Weighed price against included features like storage, lighting, and charging, factoring in whether buyers still need to source a separate desk.",
+    "title": "Extras and value",
+    "description": "We weighed charging, lights and storage against price tier. The Hlivelood beds add lights, and the budget kit is cheapest. Value was judged per use."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Verify the desk surface is real and usable, not just marketing alongside a plain murphy bed",
-    "explanation": "Some products marketed alongside desk-focused search terms are actually plain murphy beds with no integrated desk surface at all, just a folding cabinet bed that happens to show up in these results, while others genuinely build a fold-down or fixed desk into the cabinet face.\n\nThis distinction matters directly if desk integration is the actual reason you're buying, discovering after purchase that a \"murphy bed with desk\" has no real desk surface is a common and entirely avoidable disappointment.\n\nCheck the listing photos and description specifically for a described, dimensioned desk surface, not just the presence of desk-related keywords in the title."
+    "criterion": "Does it actually include a desk",
+    "explanation": "Check the listing for a fold-down desk surface. None of these eight includes one, and two are bare kits. Do not assume a desk from the home office label. Budget for a separate desk or build your own."
   },
   {
-    "criterion": "Check the desk surface's weight limit for items left sitting when the bed folds down",
-    "explanation": "A fold-down desk built into a murphy bed cabinet has a real weight limit on what can safely sit on it when the bed mechanism operates, and unlike a standalone desk, that weight isn't just about the desk holding items, it's about whether those items interfere with or get damaged by the folding motion itself.\n\nThis matters directly for anyone planning to leave a monitor, laptop, or other equipment on the desk regularly, some cabinet beds require clearing the desk completely before folding, while others accommodate lighter items left in place.\n\nCheck the listing specifically for the desk's stated weight capacity and whether it requires being cleared before folding, not just the bed's own mattress weight rating."
+    "criterion": "Hardware kit versus finished cabinet",
+    "explanation": "Kits give a mechanism but need a cabinet, while cabinet beds arrive assembled. The Create-A-Bed and budget kits need carpentry. The Yoobure, AMERLIFE and Hlivelood beds do not. Match to your skill."
   },
   {
-    "criterion": "Plan outlet and monitor arm placement before installation, not after",
-    "explanation": "A murphy bed with desk changes position between folded-up and folded-down states, meaning any outlet you'll use for a monitor, lamp, or charger needs to remain accessible in both positions, and a monitor arm clamped to the desk edge needs clearance to move with the mechanism without hitting the wall or cabinet frame.\n\nThis matters because retrofitting outlet access or monitor arm clearance after installation is far more difficult than planning it beforehand, especially if the unit is wall-mounted.\n\nCheck the listing for outlet cutout or pass-through details, and measure your intended monitor arm's clearance needs against the cabinet's fold range before ordering."
+    "criterion": "Gas piston or strut quality",
+    "explanation": "Pistons and struts give controlled folding but wear over time. The two kits warn that piston pressure degrades over years. Check the replacement path. A failed piston is a safety matter."
   },
   {
-    "criterion": "Match room ceiling height and wall space to your specific model's clearance requirements",
-    "explanation": "Murphy bed cabinets require specific minimum ceiling height and wall clearance to operate the folding mechanism safely, and these requirements vary between models and mattress sizes, a queen-size unit needs meaningfully more clearance than a twin, and horizontal-mounted units have different wall-width requirements than vertical ones.\n\nThis matters because a unit that doesn't fit your room's actual ceiling height or wall dimensions simply can't be installed safely regardless of how good the desk integration looks in photos.\n\nCheck the listing's specific minimum ceiling height and wall clearance requirements against your room's actual measured dimensions before ordering, not just the general size category."
+    "criterion": "Bed size and footprint",
+    "explanation": "Twin, full and queen sizes change floor space. The LIVAUVEAD twin is the smallest, and the Hlivelood chest bed is full. Measure your room. A queen needs more clearance."
   },
   {
-    "criterion": "Consider professional installation versus DIY assembly for a mechanism you'll operate daily",
-    "explanation": "A murphy bed's folding mechanism sees repeated daily stress if used as a genuine daily-fold desk-bed combo, and installation quality directly affects long-term safety and smooth operation, a mechanism installed slightly out of alignment can bind, sag, or wear unevenly over time.\n\nThis matters more for a unit that folds daily as part of an active desk-bed routine, less for one that stays in one position most of the time.\n\nCheck whether the listing includes or recommends professional installation, and factor that cost and time into your total decision if you're not confident assembling a wall-mounted mechanical system yourself."
+    "criterion": "Charging, lights and storage extras",
+    "explanation": "Extras add convenience. The Yoobure and AMERLIFE include charging, and the Hlivelood queen adds LED lights. Decide which you will use. Extras raise cost."
+  },
+  {
+    "criterion": "Weight and desk planning",
+    "explanation": "If you build a desk face, weight on a folding panel matters. Do not leave heavy items on it when lowering. Plan outlets and cable routing. Check wall studs."
   }
 ];
 
@@ -343,73 +341,136 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Real Desk Integration",
+    "subheading": "By Build Approach",
+    "intro": "Match the pick to how you will use it.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your approach",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Genuine, usable desk surface confirmed",
-          "Create"
+          "Build a desk cabinet, proven mechanism",
+          "Create-A-Bed Queen Deluxe Murphy Bed Kit."
         ],
         [
-          "Most-reviewed, strongest reliability signal",
-          "Create"
+          "Build a desk cabinet, budget",
+          "Queen Size Murphy Bed Hardware Kit with Gas Pistons."
+        ],
+        [
+          "Finished cabinet with charging",
+          "Yoobure Queen Murphy Bed with Charging Station."
+        ],
+        [
+          "Storage and charging, assembled",
+          "AMERLIFE Queen Murphy Bed with Storage and Charging."
+        ],
+        [
+          "Compact full size",
+          "Hlivelood Full Size Murphy Chest Bed."
+        ],
+        [
+          "Built-in lights",
+          "Hlivelood Queen Murphy Bed with 2 LED Lights (White or Brown)."
+        ],
+        [
+          "Smallest footprint",
+          "LIVAUVEAD Twin Size Murphy Bed."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $197",
-          "Queen Size Murphy Bed Hardware Kit"
+          "Entry tier",
+          "Budget DIY kit or LIVAUVEAD Twin."
         ],
         [
-          "Up to $700",
-          "Hlivelood Queen Size Murphy Bed with 2 LED Lights"
+          "Entry to mid tier",
+          "Hlivelood Full Size Chest Bed."
+        ],
+        [
+          "Mid tier",
+          "Yoobure or AMERLIFE."
+        ],
+        [
+          "Mid to premium tier",
+          "Hlivelood Queen with LED Lights (White)."
+        ],
+        [
+          "Premium tier",
+          "Hlivelood Queen with LED Lights (Brown)."
         ]
       ]
     }
   },
   {
-    "subheading": "Built-In Storage vs Desk-Only",
+    "subheading": "DIY Kit vs Assembled Cabinet",
+    "intro": "Control against convenience.",
     "cards": [
       {
-        "label": "Built-in storage",
-        "text": "Adds shelving or cabinet space beyond just the desk, useful in a smaller room. In this comparison: Yoobure Queen Murphy Bed with Charging Station, AMERLIFE Queen Murphy Bed with Storage and Charging Station, Hlivelood Full Size Murphy Chest Bed with Drawer and Charging Station, LIVAUVEAD Twin Size Murphy Bed with Charging Station and Drawer."
+        "label": "DIY kit",
+        "text": "Build your own desk-integrated cabinet. Create-A-Bed and the budget kit fit here, but need carpentry."
       },
       {
-        "label": "Desk-only",
-        "text": "Simpler, focuses cabinet space on the fold-down desk itself. In this comparison: Create, Queen Size Murphy Bed Hardware Kit, Hlivelood Queen Size Murphy Bed with 2 LED Lights, Hlivelood Queen Size Murphy Bed with 2 LED Lights."
+        "label": "Assembled cabinet",
+        "text": "Ready to use with charging or lights but no desk. Yoobure, AMERLIFE, Hlivelood and LIVAUVEAD fit here."
       }
     ],
-    "note": "Default to desk-only unless extra built-in storage genuinely solves a real space problem for you."
+    "note": "Choose a kit if you want a desk and an assembled cabinet if you want a bed now."
   },
   {
-    "subheading": "By Room Clearance Requirements",
-    "note": "Check each pick's listed minimum ceiling height and wall clearance against your room's actual measured dimensions before buying, not just the general size category. Create is the most-reviewed option here if you want the safer bet."
+    "subheading": "By Room Size",
+    "intro": "Choose by space.",
+    "table": {
+      "headers": [
+        "Room",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "Dorm or guest office",
+          "LIVAUVEAD Twin."
+        ],
+        [
+          "Small room",
+          "Hlivelood Full Size Chest Bed."
+        ],
+        [
+          "Standard bedroom office",
+          "Yoobure, AMERLIFE or Hlivelood Queen."
+        ],
+        [
+          "Custom built-in wall",
+          "Create-A-Bed or the budget kit."
+        ],
+        [
+          "Needs reading light",
+          "Hlivelood Queen with LED Lights."
+        ]
+      ]
+    }
   },
   {
-    "subheading": "For a Studio Apartment Specifically",
+    "subheading": "For Home Offices Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Verified real desk integration with a stated weight limit, plus confirmed ceiling height and wall clearance for your specific room."
+        "text": "A real work surface, enough clearance and outlet planning. Most picks need a separate desk."
       },
       {
         "label": "In this comparison",
-        "text": "Create is worth checking against its listed clearance requirements before buying, given its strong review base."
+        "text": "The DIY kits let you build a desk panel, and the cabinet beds pair with a nearby desk."
       }
     ]
   },
@@ -418,40 +479,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You'll fold the unit daily as part of an active desk-bed routine, where Hlivelood Queen Size Murphy Bed with 2 LED Lights's build quality and mechanism give real headroom over the cheaper picks."
+        "text": "You want lights or a finish upgrade. The Hlivelood queen beds offer them."
       },
       {
         "label": "Save if",
-        "text": "The bed stays in one position most of the time, where Queen Size Murphy Bed Hardware Kit covers the same job at a lower price."
+        "text": "You can build. The budget kit costs the least."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "Do any of these murphy beds actually include a desk?",
-    a: "No. Despite frequent association with desk-bed combo searches, none of the 8 products in this guide include a built-in fold-down desk surface based on their listing titles and specs. The Create-A-Bed and Queen Murphy Hardware Kit are bare mechanisms you can build a custom desk cabinet around, while the rest are assembled bed-only cabinets best paired with a separate nearby desk.",
+    "q": "How much weight can I leave on a desk surface when lowering a Murphy bed?",
+    "a": "None of these picks ships with a desk surface. If you build one with a kit, do not leave heavy items on it when lowering. Plan the panel for light loads."
   },
   {
-    q: "How much weight can I leave on a desk surface when lowering a murphy bed?",
-    a: "As a general rule, keep items under 40 lbs on any desk or shelf surface near the bed when lowering it, and remove anything taller than about 16 inches, like a monitor or desk lamp, since the swinging cabinet face needs clearance during the fold.",
+    "q": "Should I choose a gas piston or spring mechanism?",
+    "a": "Gas pistons, used in both kits here, fold smoothly and controlled. They degrade over years and eventually need replacement. Check how replacement works."
   },
   {
-    q: "Should I choose a gas piston or spring mechanism?",
-    a: "Gas pistons, used in both hardware kits in this guide, give a smoother, more controlled lower and lift but lose pressure over years and must eventually be replaced as a full pair, typically $100-200. Spring mechanisms in other kits can sometimes be individually serviced, which may be more cost-effective for long-term daily use.",
+    "q": "What outlet planning should I do before installing a Murphy bed near a desk?",
+    "a": "Plan outlets near the cabinet and desk before installing. The Yoobure and AMERLIFE have charging stations, but a desk needs its own power. Avoid cords across the fold path."
   },
   {
-    q: "What outlet planning should I do before installing a murphy bed near a desk?",
-    a: "Any wall outlet behind the installed cabinet becomes inaccessible. If you plan a desk with a lamp, monitor, or charging strip nearby, run an extension cord through a baseboard hole or plan outlet placement before the cabinet is mounted, since this is the most common post-installation complaint buyers report.",
+    "q": "Does any pick include a desk?",
+    "a": "No. All eight are bed-only. Two are kits you build a desk panel on, and the rest need a nearby desk."
   },
   {
-    q: "How much floor space does a queen murphy bed need when it's down?",
-    a: "Plan for roughly 85-90 inches of clear floor space from the wall when a queen murphy bed is lowered. The desk area near the cabinet becomes unusable during that time, so this guide's picks work best in rooms with enough depth to accommodate both functions at different times.",
+    "q": "Do I need a box spring?",
+    "a": "Not for the Hlivelood queen beds, which are no-box-spring designs. Check each listing for mattress needs. Mattress thickness affects whether the cabinet closes."
   },
   {
-    q: "What mattress thickness works best in these cabinets?",
-    a: "Most queen murphy bed cabinets accommodate mattresses up to about 10-12 inches thick. If you want to keep the bed made with linens without clearing it before folding, an 8-9 inch mattress fits more comfortably within the cabinet's interior depth.",
+    "q": "How hard is assembly?",
+    "a": "Assembled cabinets need assembly but not carpentry. The kits need full cabinet building. Allow time and help for any Murphy bed."
   }
 ];
 

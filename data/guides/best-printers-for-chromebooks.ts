@@ -1,12 +1,11 @@
 export const guideSlug = "best-printers-for-chromebooks";
 export const guideTitle = "7 Best Printers for Chromebooks in 2026";
 export const metaTitle = "Best Printers for Chromebooks in 2026 (IPP Everywhere Explained)";
-export const metaDescription =
-  "7 printers we evaluated for Chromebook households, plus why IPP Everywhere driverless printing, not brand, is the real compatibility requirement to check first.";
+export const metaDescription = "7 printers we evaluated for Chromebook households, plus why IPP Everywhere driverless printing, not brand, is the real compatibility requirement to check first.";
 export const mainKeyword = "printer for chromebook";
 export const introParagraphs = [
-  "Chromebooks can't install traditional manufacturer print drivers the way Windows or Mac can, so printing depends on a different technical path: driverless printing over IPP Everywhere, the standard that replaced Google Cloud Print. This constraint is rarely explained clearly, which leaves buyers assuming any wireless printer will simply work with ChromeOS.",
-  "Below are 7 printers we evaluated for standard wireless and AirPrint-style protocol support, the kind that generally works with ChromeOS's driverless printing setup. None of these listings explicitly advertise ChromeOS or IPP Everywhere certification in their titles, so we're framing this honestly: check the specific model's current Chromebook compatibility page before buying rather than assuming support from wireless capability alone."
+  "Chromebooks cannot install traditional manufacturer print drivers the way Windows or Mac can, so printing depends on a different technical path: driverless printing over IPP Everywhere, the standard that replaced Google Cloud Print. That constraint is rarely explained clearly, which leaves buyers assuming any wireless printer will simply work with ChromeOS. The truth is that standard wireless support usually works, but confirming it before you buy saves a return.",
+  "Below are seven printers evaluated for standard wireless and AirPrint-style protocol support, from the compact HP DeskJet 4355 and Canon PIXMA TR4720 to the Epson EcoTank ET-2800 and ET-4800 ink tank models, the Brother MFC-J1360DW and DCP-L2640DW, and the Canon PIXMA TS5320. None of the listings explicitly advertise ChromeOS or IPP Everywhere certification, so check each model's current Chromebook compatibility page before ordering rather than assuming support from wireless capability alone."
 ];
 export const lastUpdated = "2026-07-25";
 export const readTime = "9 min";
@@ -39,230 +38,223 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "hp-deskjet-4355-chromebook",
-    rank: 1,
-    badge: "Best Budget Wireless All-in-One",
-    name: "HP DeskJet 4355 Wireless All-in-One Color Inkjet Printer",
-    price: "$69.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GLD9K9LF?tag=deskfinds0d-20",
-    description:
-      "The DeskJet 4355 supports standard wireless printing that generally works with ChromeOS's driverless printing setup over IPP Everywhere, though HP's listing doesn't explicitly call out ChromeOS or Chromebook certification. It's a low-cost entry point for a household that mostly needs occasional document and photo printing from a Chromebook.\n\nBefore buying specifically for a Chromebook, check HP's current support page for this model to confirm IPP Everywhere or Google Cloud Print successor compatibility, since driver-based features some HP printers offer on Windows or Mac won't apply the same way from ChromeOS.\n\nStandard wireless generally compatible with ChromeOS driverless printing. On the other hand, no explicit ChromeOS/IPP Everywhere certification listed. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "hp-deskjet-4355-chromebook",
+    "rank": 1,
+    "badge": "Best Budget Wireless All-in-One",
+    "name": "HP DeskJet 4355 Wireless All-in-One Color Inkjet Printer",
+    "price": "$69.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=deskfinds0d-20",
+    "description": "The HP DeskJet 4355 supports standard wireless printing that generally works with the driverless setup ChromeOS uses over IPP Everywhere. HP's listing does not explicitly call out ChromeOS or Chromebook certification. It is a wireless all-in-one that prints, scans and copies, with a compact footprint and a three month Instant Ink trial included.\n\nIt is a low-cost entry point for a household that mostly needs occasional document and photo printing from a Chromebook. The tradeoff is that standard cartridges mean a higher cost per page, and driver-based features HP offers on Windows or Mac will not apply the same way from ChromeOS. Print settings are more limited than a full driver install.\n\nBefore buying specifically for a Chromebook, check HP's support page for this model to confirm IPP Everywhere compatibility. Against the Canon PIXMA TR4720 it lacks an automatic document feeder, and against the Epson EcoTank ET-2800 it will cost more in ink over time for anyone who prints often. Choose it when light use and a small desk matter more than running cost.",
+    "specs": [
       "Wireless all-in-one: print, scan, copy",
       "Standard wireless protocol support",
       "3-month Instant Ink trial included",
       "AI-capable setup features",
       "Compact footprint"
     ],
-    pros: [
-      "Low upfront cost",
-      "Standard wireless generally compatible with ChromeOS driverless printing",
-      "Compact for small desks",
-      "Simple setup"
+    "pros": [
+      "Low upfront cost for light printing",
+      "Standard wireless usually works with ChromeOS",
+      "Compact enough for small desks",
+      "Simple setup for casual users"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
-      "Limited print settings from ChromeOS versus a full driver install on other platforms",
-      "Standard cartridges, higher cost per page"
+    "cons": [
+      "No explicit ChromeOS certification in the listing",
+      "Cartridge ink means higher cost per page",
+      "Fewer print settings from ChromeOS"
     ],
-    bestFor: "A budget Chromebook household with light printing needs",
+    "bestFor": "A budget Chromebook household with light printing needs"
   },
   {
-    id: "canon-pixma-tr4720-chromebook",
-    rank: 2,
-    badge: "Best with ADF for Chromebook Scanning",
-    name: "Canon PIXMA TR4720 All-in-One Wireless Printer",
-    price: "$69.00",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09CDXKNB9?tag=deskfinds0d-20",
-    description:
-      "The PIXMA TR4720 includes an auto document feeder alongside standard wireless printing, useful for a Chromebook user scanning multi-page documents through ChromeOS's built-in scanning support rather than a manufacturer's dedicated app. Its wireless setup follows the same general protocols that typically support driverless ChromeOS printing.\n\nCanon doesn't advertise explicit Chromebook certification for this model, so confirm current IPP Everywhere support on Canon's compatibility page before buying if Chromebook printing is your primary use case rather than a secondary one.\n\nLow upfront cost. That's a real strength, but weigh it against the flip side: no explicit ChromeOS/IPP Everywhere certification listed.",
-    specs: [
+    "id": "canon-pixma-tr4720-chromebook",
+    "rank": 2,
+    "badge": "Best with ADF for Chromebook Scanning",
+    "name": "Canon PIXMA TR4720 All-in-One Wireless Printer",
+    "price": "$69.00",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=deskfinds0d-20",
+    "description": "The Canon PIXMA TR4720 pairs standard wireless printing with an auto document feeder and built-in fax. Its wireless setup follows the general protocols that typically support driverless ChromeOS printing, and it also offers mobile printing support. Canon does not advertise explicit Chromebook certification for this model.\n\nThe feeder is the reason to pick it. A Chromebook user can scan multi-page documents through ChromeOS's built-in scanning support instead of a manufacturer app, which is awkward on a flatbed alone. The tradeoffs are standard cartridges that can dry out when idle and print settings that are more limited than a full driver install.\n\nAgainst the HP DeskJet 4355 it adds the feeder and fax at a similar tier, and against the Epson EcoTank ET-4800 it gives up the ink tank system and Ethernet. Confirm current IPP Everywhere support on Canon's compatibility page if Chromebook printing is your main use. It suits a household that scans paperwork regularly and prints a modest amount.",
+    "specs": [
       "Auto document feeder",
       "Built-in fax",
       "Standard wireless protocol support",
       "Mobile printing support",
       "Low price point"
     ],
-    pros: [
-      "ADF useful for ChromeOS built-in scanning",
+    "pros": [
+      "Auto document feeder helps ChromeOS scanning",
       "Low upfront cost",
-      "Standard wireless generally compatible with ChromeOS driverless printing",
+      "Standard wireless usually works with ChromeOS",
       "Compact for tight desk space"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
-      "ChromeOS print settings are more limited than a full driver install",
-      "Standard cartridges carry idle-ink drying risk"
+    "cons": [
+      "No explicit ChromeOS certification listed",
+      "Cartridges can dry out when idle",
+      "ChromeOS print settings are limited"
     ],
-    bestFor: "A Chromebook household that also scans multi-page documents regularly",
+    "bestFor": "A Chromebook household that also scans multi-page documents regularly"
   },
   {
-    id: "epson-ecotank-et-2800-chromebook",
-    rank: 3,
-    badge: "Best Ink Tank for Chromebook Value",
-    name: "Epson EcoTank ET-2800 Wireless Color All-in-One",
-    price: "$199.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B096N8DN2H?tag=deskfinds0d-20",
-    description:
-      "The ET-2800's cartridge-free ink tank system pairs with standard wireless printing that generally works with ChromeOS's driverless setup, giving Chromebook households a lower long-run ink cost without any additional Chromebook-specific consideration. As with the other picks here, Epson doesn't explicitly certify this model for ChromeOS in its listing.\n\nBefore buying, check Epson's current IPP Everywhere or driverless printing support page for this exact model, since driverless compatibility can differ even between similar EcoTank models depending on firmware version.\n\nWorth calling out specifically: standard wireless generally compatible with ChromeOS driverless printing. The catch is no explicit ChromeOS/IPP Everywhere certification listed.",
-    specs: [
+    "id": "epson-ecotank-et-2800-chromebook",
+    "rank": 3,
+    "badge": "Best Ink Tank for Chromebook Value",
+    "name": "Epson EcoTank ET-2800 Wireless Color All-in-One",
+    "price": "$199.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=deskfinds0d-20",
+    "description": "The Epson EcoTank ET-2800 uses a cartridge-free ink tank system with standard wireless printing that generally works with ChromeOS's driverless setup. It includes scanning and copying and is compact enough for a small desk. Epson does not explicitly certify this model for ChromeOS in its listing.\n\nIts appeal is lower long-run ink cost for a Chromebook household that prints regularly, with refills instead of frequent cartridge swaps. The refill process is simple, and you avoid the cartridge replacement cycle of the cheaper inkjets. The tradeoffs are a higher upfront cost than the cheapest cartridge printers and a basic feature set with no document feeder.\n\nBefore buying, check Epson's driverless printing support page for this exact model, since compatibility can differ between similar EcoTank models depending on firmware. Against the ET-4800 it is smaller but lacks the feeder and Ethernet, and against the HP DeskJet 4355 it costs more now but less to run. Choose it if you print every week and want to stop worrying about ink.",
+    "specs": [
       "Cartridge-free ink tank system",
       "Standard wireless protocol support",
       "Scan and copy included",
       "Lower long-run ink cost",
       "Compact for a small desk"
     ],
-    pros: [
-      "Lower long-run ink cost for regular Chromebook printing",
-      "Standard wireless generally compatible with ChromeOS driverless printing",
-      "No cartridge to replace often",
+    "pros": [
+      "Lower long-run ink cost for regular printing",
+      "Standard wireless usually works with ChromeOS",
+      "No small cartridges to replace often",
       "Simple refill process"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
-      "Higher upfront cost than the cheapest cartridge inkjets",
-      "Basic feature set, no ADF"
+    "cons": [
+      "No explicit ChromeOS certification listed",
+      "Higher upfront cost than cheap inkjets",
+      "Basic feature set with no document feeder"
     ],
-    bestFor: "A Chromebook household that prints regularly and wants lower ink cost over time",
+    "bestFor": "A Chromebook household that prints regularly and wants lower ink cost over time"
   },
   {
-    id: "epson-ecotank-et-4800-chromebook",
-    rank: 4,
-    badge: "Best Ink Tank with ADF and Ethernet",
-    name: "Epson EcoTank ET-4800 Wireless All-in-One",
-    price: "$199.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09P45LR5T?tag=deskfinds0d-20",
-    description:
-      "The ET-4800 adds an ADF and Ethernet on top of the same ink tank system, giving a Chromebook-based home office an option to connect over a wired network if wireless driverless printing runs into setup issues on a particular router. Its scan and copy functions work through ChromeOS's built-in tools rather than a dedicated app.\n\nAs with the ET-2800, Epson's listing doesn't explicitly certify Chromebook or IPP Everywhere compatibility, so check Epson's current support page for this model, particularly if you plan to rely on the Ethernet connection option for ChromeOS printing reliability.\n\nADF for multi-page scanning. Set against that, no explicit ChromeOS/IPP Everywhere certification listed. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "epson-ecotank-et-4800-chromebook",
+    "rank": 4,
+    "badge": "Best Ink Tank with ADF and Ethernet",
+    "name": "Epson EcoTank ET-4800 Wireless All-in-One",
+    "price": "$199.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T?tag=deskfinds0d-20",
+    "description": "The Epson EcoTank ET-4800 adds an automatic document feeder and Ethernet on top of the same ink tank system. It also offers wireless connectivity, scan, copy and fax. A Chromebook home office gets the option to connect over a wired network if wireless driverless printing runs into trouble on a particular router.\n\nThat wired fallback is its distinguishing strength, along with the feeder for multi-page scanning through ChromeOS's built-in tools. The tradeoffs are a larger footprint than the ET-2800 and a higher price than the entry cartridge inkjets. Epson's listing does not explicitly certify Chromebook or IPP Everywhere compatibility.\n\nCheck Epson's current support page for this model, particularly if you plan to rely on the Ethernet connection for ChromeOS printing reliability. Compared with the Canon PIXMA TR4720 it keeps the feeder but adds ink tanks and Ethernet. Against the Brother MFC-J1360DW it trades the on-device display for a wired option. It fits a home office that scans often and wants lower ink cost.",
+    "specs": [
       "Cartridge-free ink tank system",
       "Automatic document feeder",
       "Ethernet + wireless connectivity",
       "Scan, copy, fax included",
       "Lower long-run ink cost"
     ],
-    pros: [
-      "Ethernet option as a wireless-driverless-printing fallback",
-      "ADF for multi-page scanning",
+    "pros": [
+      "Ethernet fallback if wireless setup struggles",
+      "Feeder for multi-page scanning",
       "Lower long-run ink cost",
       "Fax available if needed"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
+    "cons": [
+      "No explicit ChromeOS certification listed",
       "Larger footprint than the ET-2800",
       "Pricier than the entry cartridge inkjets"
     ],
-    bestFor: "A Chromebook home office wanting a wired fallback option and ADF",
+    "bestFor": "A Chromebook home office wanting a wired fallback option and ADF"
   },
   {
-    id: "brother-mfc-j1360dw-chromebook",
-    rank: 5,
-    badge: "Best with Display for Setup Troubleshooting",
-    name: "Brother Work Smart MFC-J1360DW Wireless Color Inkjet All-in-One",
-    price: "$109.98",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41LqmhjzXHL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FGC43YCL?tag=deskfinds0d-20",
-    description:
-      "The MFC-J1360DW's 1.8-inch color display makes it easier to confirm the printer's network status and IP address directly on the device, useful when troubleshooting a driverless printing connection from ChromeOS's more limited settings menu. Automatic duplex printing is included alongside standard wireless support.\n\nBrother doesn't advertise explicit Chromebook certification for this model either, so verify current IPP Everywhere support on Brother's compatibility page before buying, especially since ChromeOS's print settings won't expose the same troubleshooting detail as Windows or Mac.\n\nA genuine advantage here is that duplex printing included. The tradeoff is no explicit ChromeOS/IPP Everywhere certification listed.",
-    specs: [
+    "id": "brother-mfc-j1360dw-chromebook",
+    "rank": 5,
+    "badge": "Best with Display for Setup Troubleshooting",
+    "name": "Brother Work Smart MFC-J1360DW Wireless Color Inkjet All-in-One",
+    "price": "$109.98",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41LqmhjzXHL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL?tag=deskfinds0d-20",
+    "description": "The Brother MFC-J1360DW has a 1.8 inch color display and automatic duplex printing alongside standard wireless support. It uses LC501 series ink cartridges and sits at a mid budget tier. The display lets you confirm network status and the IP address right on the printer.\n\nThat matters on a Chromebook, because ChromeOS's print settings do not expose the same troubleshooting detail as Windows or Mac. When a driverless connection fails, seeing the address on the device helps you work out whether the problem is the network or the printer. Duplex printing is a useful extra for school and work paperwork.\n\nBrother does not advertise explicit Chromebook certification for this model, so verify current IPP Everywhere support on Brother's compatibility page. Against the HP DeskJet 4355 it adds a display and duplexing for a modest step up, but it still uses standard cartridges with ongoing ink cost. Compared with the Epson EcoTank ET-2800 it costs less to buy and more to feed. Choose it if on-device troubleshooting is worth the premium.",
+    "specs": [
       "1.8\" color display",
       "Automatic duplex printing",
       "Standard wireless protocol support",
       "LC501 series ink cartridges",
       "Mid-budget pricing"
     ],
-    pros: [
-      "Display helps confirm network status during ChromeOS setup",
+    "pros": [
+      "Display helps confirm network status during setup",
       "Duplex printing included",
-      "Standard wireless generally compatible with ChromeOS driverless printing",
+      "Standard wireless usually works with ChromeOS",
       "Reasonable price for the feature set"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
-      "Standard cartridges, ongoing ink cost",
-      "ChromeOS print settings are more limited than a full driver install"
+    "cons": [
+      "No explicit ChromeOS certification listed",
+      "Cartridges mean ongoing ink cost",
+      "ChromeOS print settings are limited"
     ],
-    bestFor: "A Chromebook household that wants an on-device screen for connection troubleshooting",
+    "bestFor": "A Chromebook household that wants an on-device screen for connection troubleshooting"
   },
   {
-    id: "brother-dcp-l2640dw-chromebook",
-    rank: 6,
-    badge: "Best Laser for Text-Heavy Chromebook Printing",
-    name: "Brother DCP-L2640DW Wireless Compact Monochrome Laser Printer",
-    price: "$209.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CPLFTPCV?tag=deskfinds0d-20",
-    description:
-      "For a Chromebook household that mostly prints text documents, like school assignments or work paperwork, this monochrome laser's standard wireless support and duplex printing pair with a lower cost per page than any inkjet in this list. Alexa compatibility is a bonus for households with smart speakers already set up.\n\nAs with the other picks, Brother's listing doesn't explicitly certify ChromeOS compatibility, so confirm current driverless printing support on Brother's site, particularly since ChromeOS printing settings expose fewer options than a full driver install would on another platform.\n\nDuplex printing built in. On the other hand, no explicit ChromeOS/IPP Everywhere certification listed. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "brother-dcp-l2640dw-chromebook",
+    "rank": 6,
+    "badge": "Best Laser for Text-Heavy Chromebook Printing",
+    "name": "Brother DCP-L2640DW Wireless Compact Monochrome Laser Printer",
+    "price": "$209.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=deskfinds0d-20",
+    "description": "The Brother DCP-L2640DW is a compact monochrome laser with standard wireless support, duplex printing and a 250 sheet paper tray. It also works with Alexa. For a household that mostly prints text, such as school assignments or work paperwork, it has a lower cost per page than any inkjet here.\n\nThe large tray reduces refills, and duplex cuts paper use on longer documents. The tradeoffs are plain: it is monochrome only, so photos and color charts are out, and the upfront price is higher than the inkjet picks. Brother's listing does not explicitly certify ChromeOS compatibility.\n\nConfirm current driverless printing support on Brother's site, since ChromeOS exposes fewer options than a full driver install would on another platform. Against the Brother MFC-J1360DW it gives up color and the display in exchange for laser economy. Compared with the Epson EcoTank ET-2800 it is better for text and worse for graphics. Choose it for a high, mostly text-based print volume.",
+    "specs": [
       "Monochrome laser engine",
       "Duplex printing",
       "Standard wireless protocol support",
       "Works with Alexa",
       "250-sheet paper tray"
     ],
-    pros: [
-      "Lower cost per page for text-heavy Chromebook printing",
+    "pros": [
+      "Lower cost per page for text-heavy printing",
       "Duplex printing built in",
-      "Standard wireless generally compatible with ChromeOS driverless printing",
-      "Large paper tray reduces refills"
+      "Large tray reduces refills",
+      "Standard wireless usually works with ChromeOS"
     ],
-    cons: [
-      "No explicit ChromeOS/IPP Everywhere certification listed",
+    "cons": [
+      "No explicit ChromeOS certification listed",
       "Monochrome only",
       "Higher upfront price than the inkjet picks"
     ],
-    bestFor: "A Chromebook household with high, mostly text-based print volume",
+    "bestFor": "A Chromebook household with high, mostly text-based print volume"
   },
   {
-    id: "canon-pixma-ts5320-chromebook",
-    rank: 7,
-    badge: "Best with AirPrint-Style Wireless",
-    name: "Canon PIXMA TS5320 All-in-One Wireless Printer with AirPrint",
-    price: "$113.49",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41QF6tPh3FL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07W69LJ41?tag=deskfinds0d-20",
-    description:
-      "The PIXMA TS5320 explicitly advertises AirPrint support, and printers with confirmed AirPrint compatibility are generally more likely to also support IPP Everywhere, the same underlying standard ChromeOS relies on for driverless printing, since both protocols share common ground. That makes this one of the more reassuring picks in this list, though it's still not an explicit Chromebook certification.\n\nConfirm current ChromeOS compatibility on Canon's support page before buying, since AirPrint support and full IPP Everywhere driverless support, while related, aren't guaranteed to be identical across every firmware version.\n\nWireless all-in-one with scan and copy. That's a real strength, but weigh it against the flip side: airPrint support doesn't guarantee full IPP Everywhere ChromeOS certification.",
-    specs: [
+    "id": "canon-pixma-ts5320-chromebook",
+    "rank": 7,
+    "badge": "Best with AirPrint-Style Wireless",
+    "name": "Canon PIXMA TS5320 All-in-One Wireless Printer with AirPrint",
+    "price": "$113.49",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41QF6tPh3FL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07W69LJ41?tag=deskfinds0d-20",
+    "description": "The Canon PIXMA TS5320 explicitly advertises AirPrint support. Printers with confirmed AirPrint compatibility are generally more likely to also support IPP Everywhere, the standard ChromeOS relies on for driverless printing, because both protocols share common ground. It is a wireless all-in-one with scan and copy and works with Alexa.\n\nThat makes it one of the more reassuring picks for a Chromebook household, though it is still not an explicit Chromebook certification. AirPrint support and full IPP Everywhere support are related but not guaranteed to be identical across firmware versions. It uses standard cartridges, so ink cost is ongoing, and there is no document feeder.\n\nConfirm current ChromeOS compatibility on Canon's support page before buying. Against the Canon PIXMA TR4720 it trades the feeder and fax for the AirPrint claim and a more modern feature set. Compared with the HP DeskJet 4355 it sits at a mid price for the added protocol assurance. Choose it if you want the closest thing to a confirmed driverless-friendly protocol in this list.",
+    "specs": [
       "AirPrint support advertised",
       "Wireless all-in-one",
       "Works with Alexa",
       "Standard cartridge inkjet",
       "Compact design"
     ],
-    pros: [
-      "Advertised AirPrint support suggests broader driverless protocol compatibility",
+    "pros": [
+      "Advertised AirPrint hints at broader driverless support",
       "Wireless all-in-one with scan and copy",
       "Works with Alexa",
       "Mid-range price for the feature set"
     ],
-    cons: [
-      "AirPrint support doesn't guarantee full IPP Everywhere ChromeOS certification",
-      "Standard cartridges, ongoing ink cost",
-      "No ADF included"
+    "cons": [
+      "AirPrint does not guarantee ChromeOS certification",
+      "Cartridges mean ongoing ink cost",
+      "No document feeder included"
     ],
-    bestFor: "A Chromebook household that wants the closest thing to a confirmed driverless-friendly protocol in this list",
+    "bestFor": "A Chromebook household that wants the closest thing to a confirmed driverless-friendly protocol in this list"
   }
 ];
 
@@ -271,49 +263,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "Standard wireless protocol support",
-    description: "Checked whether each printer supports standard wireless printing protocols that generally underpin ChromeOS's driverless IPP Everywhere setup, since Chromebooks can't install traditional manufacturer drivers.",
+    "title": "Driverless protocol support",
+    "description": "ChromeOS relies on IPP Everywhere, so we checked each listing for standard wireless support and AirPrint-style protocols. None of the seven names Chromebook certification, so we flagged that honestly rather than implying it. The Canon PIXMA TS5320 earned a small credit for advertising AirPrint."
   },
   {
-    title: "Honest certification status",
-    description: "Flagged that none of these listings explicitly advertise ChromeOS or IPP Everywhere certification, and recommended checking each manufacturer's current compatibility page before buying rather than assuming support.",
+    "title": "Scanning and document handling",
+    "description": "Chromebooks scan through built-in tools, so we looked at whether a feeder is included. The Canon PIXMA TR4720 and Epson EcoTank ET-4800 have one, while the DeskJet 4355 and EcoTank ET-2800 rely on a flatbed. A feeder made multi-page scanning much more practical, so it counted in favor."
   },
   {
-    title: "AirPrint support as a compatibility signal",
-    description: "Weighed advertised AirPrint support as a modest positive signal for broader driverless protocol compatibility, since AirPrint and IPP Everywhere share underlying standards, without treating it as a guarantee.",
+    "title": "Running cost over time",
+    "description": "We compared ink tank models with cartridge models and the monochrome laser, since ink cost often outweighs the sticker price. The Epson EcoTank pair and Brother DCP-L2640DW have the lower long-run cost. Cartridge inkjets such as the HP DeskJet 4355 scored lower for frequent printing."
   },
   {
-    title: "Feature usefulness from ChromeOS",
-    description: "Considered ADF, duplex, and display features specifically for how they function through ChromeOS's built-in, more limited print and scan settings rather than a manufacturer's full driver interface.",
+    "title": "Setup and troubleshooting aids",
+    "description": "ChromeOS exposes fewer printer settings than other systems, so on-device help matters. The Brother MFC-J1360DW display and the ET-4800 Ethernet port both help when wireless setup stalls. We gave credit for features that make a failed connection easier to diagnose."
   },
   {
-    title: "Value for a Chromebook-first household",
-    description: "Balanced upfront cost and long-run ink cost against the reality that a Chromebook household can't use every advanced driver feature a printer offers on Windows or Mac.",
+    "title": "Footprint and desk fit",
+    "description": "Many Chromebook buyers have a small desk or a shared family space. We noted compact bodies such as the DeskJet 4355 and the larger footprint of the ET-4800. A printer that suits the space and the print volume scored better than one that excels at only one."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Match actual size and capacity to your real need, not the category label alone",
-    "explanation": "Listings for a printer often use a size or capacity label (\"compact,\" \"large,\" \"heavy-duty\") that isn't standardized across brands, so the same label can mean meaningfully different actual dimensions or capacity from one product to the next.\n\nThis matters because buying based on the category label rather than the specific listed dimensions or capacity is a common way to end up with something that doesn't actually fit your space or handle your real load.\n\nCheck the listing for exact measurements or a stated capacity figure, and compare that directly against your actual space or need, not just the marketing size category."
+    "criterion": "IPP Everywhere driverless support",
+    "explanation": "ChromeOS prints through IPP Everywhere, so that standard matters more than the brand on the box. A printer that supports it will usually appear on the network and print with no driver at all. Look for IPP Everywhere, driverless or Mopria mentions, and confirm them on the maker's support page rather than the retail listing. None of the seven printers here advertise explicit ChromeOS certification, so the check is on you."
   },
   {
-    "criterion": "Verify build material and construction quality from reviews, not just spec-sheet claims",
-    "explanation": "A product description can describe material or construction in flattering terms that don't always hold up under real, sustained use, and the gap between a listing's claimed quality and its actual durability only shows up in how the product performs after weeks or months of real use, not in day-one photos.\n\nThis matters more for anything you'll use daily or under real load, less for occasional light use where durability matters less.\n\nCheck reviews specifically for mentions of how the printer holds up over time, not just unboxing-day impressions, and treat a listing's own quality claims as a starting point to verify, not a guarantee."
+    "criterion": "AirPrint as a hint, not a guarantee",
+    "explanation": "AirPrint and IPP Everywhere share common ground, so a printer that advertises AirPrint is more likely to work driverless with a Chromebook. The Canon PIXMA TS5320 is the one pick here that says so. It is still only a signal, because firmware versions can differ. Treat it as a reason to look closer, not as proof."
   },
   {
-    "criterion": "Confirm any headline feature actually works as advertised, not just that it's listed",
-    "explanation": "A feature appearing in a product's bullet points doesn't guarantee it performs well in practice, some features are functional but limited, and a few are closer to a marketing checkbox than a genuinely useful capability.\n\nThis matters directly if a specific feature is the main reason you're choosing this printer over a simpler, cheaper alternative, since a feature that underperforms in practice undermines the whole reason for paying more.\n\nCheck reviews specifically for real-world experiences with the exact feature that matters most to you, not just whether the feature is listed at all."
+    "criterion": "Scanning through ChromeOS",
+    "explanation": "Chromebooks scan through built-in tools rather than a full manufacturer app, so a flatbed alone makes multi-page scanning slow. An automatic document feeder fixes that. The Canon PIXMA TR4720 and Epson EcoTank ET-4800 both include one. If you digitize paperwork often, a feeder is worth more than extra print speed."
   },
   {
-    "criterion": "Weigh review count alongside rating, not rating alone",
-    "explanation": "A high star rating built on a small number of reviews carries meaningfully less confidence than a slightly lower rating built on a large, established review base, since a small sample can be skewed by a handful of early, enthusiastic buyers before any longer-term issues would show up in later reviews.\n\nThis matters more for a purchase you're relying on to perform consistently over time, less for a low-stakes, easily replaceable item.\n\nCheck both the star rating and the review count together for any printer you're considering, and treat a high rating on a very small review count as a promising but less-proven signal."
+    "criterion": "Ink tank versus cartridge cost",
+    "explanation": "Cartridge printers such as the HP DeskJet 4355 and Canon PIXMA TS5320 cost less to buy but more per page, and idle cartridges can dry out. The Epson EcoTank ET-2800 and ET-4800 use refillable tanks with lower long-run ink cost. If you print weekly, the tank model usually wins over a year or two. If you print a few times a month, the cheap inkjet is fine."
   },
   {
-    "criterion": "Check compatibility and fit with your existing setup before ordering",
-    "explanation": "A printer that looks like a straightforward fit in photos can still have a compatibility detail, a connector type, a mounting requirement, a size threshold, that doesn't match your existing setup, and this kind of mismatch is one of the most common and avoidable reasons for a return.\n\nThis matters directly if the product needs to physically connect to, mount on, or otherwise integrate with something you already own.\n\nCheck the listing's specific compatibility details against your exact existing setup, not just the general product category, before ordering."
+    "criterion": "Wired fallback and setup visibility",
+    "explanation": "Wireless driverless printing can fail on a quirky router, and ChromeOS shows little troubleshooting detail. The Epson EcoTank ET-4800 offers Ethernet as a fallback, and the Brother MFC-J1360DW has a 1.8 inch display that shows network status. Either feature makes it easier to separate a printer fault from a network fault. That is valuable for anyone who does not want to call support."
+  },
+  {
+    "criterion": "Laser versus inkjet for text",
+    "explanation": "A monochrome laser such as the Brother DCP-L2640DW gives a low cost per page and sharp text, plus duplex and a 250 sheet tray. It cannot print color, so photos and charts are out. If most of your printing is school assignments or work paperwork, a laser is the practical choice. For mixed use, one of the inkjets is better."
   }
 ];
 
@@ -325,84 +321,136 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Primary Need",
+    "intro": "Pick by what you do most with the printer.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your need",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest average rating",
-          "HP DeskJet 4355 Wireless All"
+          "Light printing on a tight budget",
+          "HP DeskJet 4355 Wireless All-in-One."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "HP DeskJet 4355 Wireless All"
+          "Scanning multi-page paperwork",
+          "Canon PIXMA TR4720 with its automatic document feeder."
+        ],
+        [
+          "Regular printing with low ink cost",
+          "Epson EcoTank ET-2800."
+        ],
+        [
+          "Wired fallback plus feeder",
+          "Epson EcoTank ET-4800."
+        ],
+        [
+          "Easy troubleshooting on a screen",
+          "Brother MFC-J1360DW with its 1.8 inch display."
+        ],
+        [
+          "Mostly text documents",
+          "Brother DCP-L2640DW monochrome laser."
+        ],
+        [
+          "Closest thing to confirmed driverless support",
+          "Canon PIXMA TS5320 with advertised AirPrint."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $69",
-          "Canon PIXMA TR4720 All"
+          "Entry tier",
+          "HP DeskJet 4355 or Canon PIXMA TR4720 for low upfront cost."
         ],
         [
-          "Up to $210",
-          "Brother DCP"
+          "Entry to mid tier with AirPrint",
+          "Canon PIXMA TS5320."
+        ],
+        [
+          "Mid tier with display and duplex",
+          "Brother MFC-J1360DW."
+        ],
+        [
+          "Mid tier with lower ink cost",
+          "Epson EcoTank ET-2800."
+        ],
+        [
+          "Premium tier",
+          "Epson EcoTank ET-4800 or Brother DCP-L2640DW, depending on color or text needs."
         ]
       ]
     }
   },
   {
-    "subheading": "Canon PIXMA TR4720 All vs Brother DCP",
+    "subheading": "Ink Tank vs Cartridge",
+    "intro": "Upfront cost against cost to run.",
     "cards": [
       {
-        "label": "Canon PIXMA TR4720 All",
-        "text": "The lower-priced option in this comparison, worth checking its actual specs and review history against your specific need before assuming it's enough."
+        "label": "Ink tank",
+        "text": "Refillable tanks keep the long-run ink cost down and mean fewer replacements. Epson EcoTank ET-2800 and ET-4800 are the two tank picks, and they suit weekly printing."
       },
       {
-        "label": "Brother DCP",
-        "text": "The higher-priced option, worth it if it offers real, checkable headroom in build quality, capacity, or features over the cheaper pick."
+        "label": "Cartridge",
+        "text": "Lower to buy, higher to feed, and idle cartridges can dry out. HP DeskJet 4355, Canon PIXMA TR4720, Canon PIXMA TS5320 and Brother MFC-J1360DW are the cartridge picks, and they suit occasional use."
       }
     ],
-    "note": "Default to Canon PIXMA TR4720 All unless your specific need genuinely calls for the pricier pick's extra headroom."
+    "note": "Choose a tank model if you print every week and a cartridge model if you print a few times a month."
   },
   {
-    "subheading": "By Review Base Confidence",
+    "subheading": "By Connection Reliability",
+    "intro": "Driverless wireless can be finicky, so decide how much help you want.",
     "table": {
       "headers": [
-        "Your priority",
+        "Preference",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Largest, most-established review base",
-          "HP DeskJet 4355 Wireless All"
+          "Wired Ethernet as a backup",
+          "Epson EcoTank ET-4800."
+        ],
+        [
+          "On-device network status",
+          "Brother MFC-J1360DW."
+        ],
+        [
+          "AirPrint-style protocol signal",
+          "Canon PIXMA TS5320."
+        ],
+        [
+          "Plain wireless, simple setup",
+          "HP DeskJet 4355."
+        ],
+        [
+          "Laser with duplex and a big tray",
+          "Brother DCP-L2640DW."
         ]
       ]
     }
   },
   {
-    "subheading": "For a First-Time Buyer Specifically",
+    "subheading": "For Students and Home Learning Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Clear, specific dimensions or capacity and a real, established review history, not just marketing language."
+        "text": "Duplex printing to save paper, a low cost per page for assignments, and a feeder if you scan worksheets. Confirm IPP Everywhere support first."
       },
       {
         "label": "In this comparison",
-        "text": "HP DeskJet 4355 Wireless All is worth checking against its listed specs before buying, given its strong review base."
+        "text": "Brother DCP-L2640DW covers text assignments cheaply with duplex and a 250 sheet tray. Canon PIXMA TR4720 adds a feeder for scanning worksheets."
       }
     ]
   },
@@ -411,36 +459,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You need real durability and feature depth for regular use, where Brother DCP's build gives real headroom over the cheaper picks."
+        "text": "You print every week or scan paperwork. Epson EcoTank ET-4800 adds Ethernet and a feeder, and Brother DCP-L2640DW lowers text cost per page."
       },
       {
         "label": "Save if",
-        "text": "You only need this for light or occasional use, where Canon PIXMA TR4720 All covers the same job at a lower price."
+        "text": "You print only occasionally. HP DeskJet 4355 and Canon PIXMA TR4720 cover basic needs at the lower end of this guide."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "Will any wireless printer work with a Chromebook?",
-    a: "Not necessarily. Chromebooks require IPP Everywhere, a driverless printing standard, since they can't install traditional manufacturer drivers. A printer being wireless is a prerequisite but not a guarantee of ChromeOS compatibility, so check the specific model's current support page before buying.",
+    "q": "Will any wireless printer work with a Chromebook?",
+    "a": "Most modern wireless printers do, because ChromeOS uses driverless printing over IPP Everywhere. Support still varies by model and firmware, and none of the seven picks here advertise explicit ChromeOS certification. Check the maker's support page for your exact model before you buy."
   },
   {
-    q: "What is IPP Everywhere and why does it matter for Chromebooks?",
-    a: "IPP Everywhere is the driverless printing standard that succeeded Google Cloud Print, letting a Chromebook discover and print to a compatible printer over the network without installing manufacturer software. It's the actual technical requirement for Chromebook printing, more relevant than brand or price.",
+    "q": "What is the common mistake when buying a printer for a Chromebook?",
+    "a": "The usual mistake is assuming a printer that works on Windows or Mac will work the same way on ChromeOS. Features that rely on a downloaded driver or app do not apply, and print settings are more limited. Confirm driverless support first and treat the app extras as optional."
   },
   {
-    q: "Does AirPrint support mean a printer works with Chromebooks too?",
-    a: "It's a helpful signal but not a guarantee. AirPrint and IPP Everywhere share underlying protocol standards, so a printer with advertised AirPrint support, like the Canon PIXMA TS5320 in this list, is somewhat more likely to work smoothly with ChromeOS, but confirm directly with the manufacturer before buying specifically for a Chromebook.",
+    "q": "Is the Epson EcoTank worth it over the HP DeskJet 4355?",
+    "a": "If you print weekly, yes. The EcoTank ET-2800 costs more upfront but has a lower long-run ink cost and fewer cartridge swaps. If you print only a few pages a month, the HP DeskJet 4355 is cheaper to buy and perfectly adequate."
   },
   {
-    q: "Why does ChromeOS show fewer printer settings than Windows?",
-    a: "ChromeOS's built-in print dialog is designed around driverless IPP Everywhere printing, which exposes basic settings like paper size and copies but not the detailed tray selection or maintenance tools available through a full manufacturer driver on Windows or Mac. This is a ChromeOS-wide limitation, not specific to any printer in this list.",
+    "q": "How do I add a printer on a Chromebook?",
+    "a": "Make sure the printer and Chromebook are on the same network. Open Settings, choose Printers, then Add a printer, and pick it from the list of nearby printers. A driverless model should appear and print without any extra software, and a test page confirms it is working."
   },
   {
-    q: "None of these printers say \"Chromebook compatible\" on the box. Is that a problem?",
-    a: "It's common across the printer market, not unique to these models. Most manufacturers don't prominently advertise IPP Everywhere or Chromebook certification even when a printer supports it. Search the exact model name plus \"IPP Everywhere\" or \"Chromebook\" on the manufacturer's current support page to confirm before purchasing.",
+    "q": "Can a Chromebook scan to a printer with a feeder?",
+    "a": "Yes, ChromeOS includes built-in scanning support, and a feeder makes multi-page documents practical. The Canon PIXMA TR4720 and Epson EcoTank ET-4800 both have one. Without a feeder you must place each page on the glass by hand."
+  },
+  {
+    "q": "How do I keep an inkjet from drying out?",
+    "a": "Print a page every week or two so ink keeps flowing, and keep the printer powered down properly. Cartridge models such as the HP DeskJet 4355 and Canon PIXMA TR4720 are more prone to idle drying. An ink tank model such as the Epson EcoTank ET-2800 or a laser such as the Brother DCP-L2640DW is more forgiving."
   }
 ];
 

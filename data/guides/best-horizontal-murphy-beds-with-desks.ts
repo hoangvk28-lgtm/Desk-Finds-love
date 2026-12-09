@@ -1,12 +1,11 @@
 export const guideSlug = "best-horizontal-murphy-beds-with-desks";
 export const guideTitle = "8 Best Horizontal Murphy Beds with Desks in 2026";
 export const metaTitle = "Best Horizontal Murphy Beds with Desks in 2026 (Orientation Guide)";
-export const metaDescription =
-  "8 horizontal murphy bed picks compared on wall-width requirements, ceiling thresholds, and room layout, with honest flags on which listings actually confirm horizontal orientation.";
+export const metaDescription = "Eight picks for horizontal Murphy beds for low ceilings: one confirmed kit, two twin cabinets, and listings that are unconfirmed or vertical, none with a desk.";
 export const mainKeyword = "horizontal murphy bed with desk";
 export const introParagraphs = [
-  "A horizontal murphy bed folds sideways along the wall instead of standing up vertically, and it solves a specific problem: rooms with ceilings under 88 inches (7 feet 4 inches), ceiling fans, sloped ceilings, or ductwork that a vertical cabinet cannot clear. The tradeoff is that horizontal orientation trades ceiling clearance for clear wall width, typically needing 84-92 inches of unbroken wall space, which can actually be harder to find in a small room than vertical ceiling height.",
-  "This guide focuses specifically on horizontal orientation: the wall-width requirement, the ceiling height threshold where horizontal becomes the right call, how the lower stowed cabinet profile of 65-70 inches changes desk height, and room layout clearance for adjacent furniture. Below are the 8 picks we evaluated based on product specs and buyer feedback, and we flag honestly which listings actually confirm horizontal orientation versus those that do not state it at all."
+  "A horizontal Murphy bed folds sideways along the wall instead of standing up vertically. It solves a specific problem: rooms with ceilings under 88 inches (7 feet 4 inches), ceiling fans, sloped ceilings or ductwork that a vertical cabinet cannot clear. The tradeoff is that horizontal orientation trades ceiling clearance for clear wall width.",
+  "Only three of the eight picks here confirm horizontal orientation in the listing: the Create-A-Bed queen kit and two SOFTSEA twin cabinets. Four queen cabinets do not state orientation and appear vertical, and one hardware kit is explicitly vertical. None includes a desk. We compared orientation honesty, wall width and extras from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-07-26";
 export const readTime = "11 min";
@@ -39,242 +38,243 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "create-a-bed-queen-horizontal",
-    rank: 1,
-    badge: "Best Confirmed Horizontal Kit",
-    name: "Create-A-Bed Queen Size Deluxe Murphy Bed Kit, Horizontal",
-    price: "$299.00",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51+rNYpilUL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B00CYQ5PPI?tag=deskfinds0d-20",
-    description:
-      "This is the only pick in this guide whose listing title explicitly confirms horizontal orientation on a queen-size mechanism, making it the clearest choice if you have already confirmed your room needs horizontal rather than vertical. Like its vertical counterpart, it is a bare hardware kit, not a finished cabinet, so any desk surface is your own build.\n\nFor horizontal orientation, plan for 84-92 inches of clear wall width rather than the ceiling clearance a vertical unit needs.\n\nThat's a real strength, but weigh it against the flip side: no desk surface included, bed-only mechanism.",
-    specs: [
+    "id": "create-a-bed-queen-horizontal",
+    "rank": 1,
+    "badge": "Best Confirmed Horizontal Kit",
+    "name": "Create-A-Bed Queen Size Deluxe Murphy Bed Kit, Horizontal",
+    "price": "$299.00",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+rNYpilUL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00CYQ5PPI?tag=deskfinds0d-20",
+    "description": "This is the only pick in this guide whose listing title explicitly confirms horizontal orientation on a queen-size mechanism. That makes it the clearest choice if you have already confirmed your room needs horizontal rather than vertical. Like its vertical counterpart, it is a bare hardware kit, not a finished cabinet.\n\nAny desk surface is your own build. For horizontal orientation, plan for 84 to 92 inches of clear wall width, which some rooms lack. It uses gas pistons and is made in North America.\n\nAgainst the SOFTSEA cabinets it is queen size but needs a build. Compared with the unconfirmed cabinets it confirms orientation. Choose it if you have confirmed enough clear wall width and want a proven horizontal mechanism to build around.",
+    "specs": [
       "Horizontal queen size mechanism",
       "Gas piston operation",
       "Hardware kit, cabinet not included",
       "Made in North America"
     ],
-    pros: [
-      "Only pick here with confirmed horizontal orientation in the listing title",
+    "pros": [
+      "Only pick with confirmed horizontal orientation in the title for queen",
       "Smooth, controlled piston operation",
       "Hardware-only kit pairs with your own cabinet",
+      "Made in North America"
     ],
-    cons: [
+    "cons": [
       "No desk surface included, bed-only mechanism",
-      "Requires 84-92 inches of clear wall width, which some rooms lack",
+      "Requires 84 to 92 inches of clear wall width",
       "Full cabinet and desk build is on you"
     ],
-    bestFor: "Buyers who have confirmed their room has enough clear wall width and want a proven horizontal mechanism to build a cabinet around",
+    "bestFor": "Buyers who have confirmed their room has enough clear wall width and want a proven horizontal mechanism to build a cabinet around"
   },
   {
-    id: "softsea-twin-horizontal",
-    rank: 2,
-    badge: "Best Compact Horizontal Cabinet",
-    name: "SOFTSEA Twin Size Horizontal Murphy Bed, Wood Hideaway Cabinet with Metal Legs",
-    price: "$419.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51SDkKKPuhL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DK3KNV8X?tag=deskfinds0d-20",
-    description:
-      "SOFTSEA's listing confirms horizontal orientation on a twin size cabinet, the smallest footprint in this guide, which requires the least wall width of any pick here. Metal legs support the folded cabinet, and it is explicitly marketed for home office small spaces. It is a mid-range price for an assembled twin cabinet. Worth calling out specifically: smallest footprint requires the least wall width. The catch is no desk surface, bed-only cabinet.",
-    specs: [
+    "id": "softsea-twin-horizontal",
+    "rank": 2,
+    "badge": "Best Compact Horizontal Cabinet",
+    "name": "SOFTSEA Twin Size Horizontal Murphy Bed, Wood Hideaway Cabinet with Metal Legs",
+    "price": "$419.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51SDkKKPuhL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK3KNV8X?tag=deskfinds0d-20",
+    "description": "SOFTSEA's listing confirms horizontal orientation on a twin size cabinet, the smallest footprint in this guide. It requires the least wall width of any pick here. Metal legs support the folded cabinet, and it is marketed for home office small spaces.\n\nIt is a mid-range tier for an assembled twin cabinet. It has a foldable wall bed frame in a white finish. It has no desk surface, and twin size limits sleeping capacity.\n\nAgainst the drawer version it has no drawers. Compared with the queen kit it is assembled and smaller. Choose it for small rooms with limited wall width where a twin horizontal cabinet fits best.",
+    "specs": [
       "Horizontal twin size cabinet",
       "Wood construction with metal legs",
       "Foldable wall bed frame",
       "White finish"
     ],
-    pros: [
+    "pros": [
       "Confirmed horizontal orientation",
       "Smallest footprint requires the least wall width",
       "Foldable wall bed frame with metal legs",
+      "White finish"
     ],
-    cons: [
+    "cons": [
       "No desk surface, bed-only cabinet",
       "Twin size limits sleeping capacity"
     ],
-    bestFor: "Small rooms with limited wall width where a twin horizontal cabinet is the best fit",
+    "bestFor": "Small rooms with limited wall width where a twin horizontal cabinet is the best fit"
   },
   {
-    id: "softsea-twin-horizontal-drawers",
-    rank: 3,
-    badge: "Best Horizontal Twin with Drawers",
-    name: "SOFTSEA Twin Size Horizontal Murphy Bed with Drawers, Walnut Top",
-    price: "$369.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/511m-YvEUjL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FK9WL95D?tag=deskfinds0d-20",
-    description:
-      "This is SOFTSEA's twin horizontal cabinet with added drawers and a walnut top, which can double as a small surface for a laptop or lamp when the bed is stowed, though it is not a true fold-down desk. Horizontal orientation is confirmed directly in the listing title. It is the lowest price confirmed-horizontal pick in this guide. Drawers add storage the drawer-less SOFTSEA sibling lacks. Set against that, no true fold-down desk, walnut top is a surface accent, not a work desk. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "softsea-twin-horizontal-drawers",
+    "rank": 3,
+    "badge": "Best Horizontal Twin with Drawers",
+    "name": "SOFTSEA Twin Size Horizontal Murphy Bed with Drawers, Walnut Top",
+    "price": "$369.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/511m-YvEUjL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK9WL95D?tag=deskfinds0d-20",
+    "description": "This is SOFTSEA's twin horizontal cabinet with added drawers and a walnut top. The top can double as a small surface for a laptop or lamp when the bed is stowed, though it is not a true fold-down desk. Horizontal orientation is confirmed directly in the title.\n\nIt is the lowest-cost confirmed-horizontal pick in this guide. The drawers add storage the drawer-less SOFTSEA lacks. The walnut top is a surface accent, not a work desk.\n\nAgainst the plain SOFTSEA it adds drawers and a walnut top. Compared with the queen kit it is a ready cabinet. Choose it for a small room wanting a twin horizontal cabinet with drawer storage on a tight budget.",
+    "specs": [
       "Horizontal twin size cabinet",
       "Built-in drawers",
       "Walnut top surface",
       "Foldable wall bed frame"
     ],
-    pros: [
+    "pros": [
       "Confirmed horizontal orientation",
-      "Drawers add storage the drawer-less SOFTSEA sibling lacks",
-      "Lowest price among confirmed-horizontal cabinets here"
+      "Drawers add storage the drawer-less sibling lacks",
+      "Lowest price among confirmed-horizontal cabinets here",
+      "Walnut top surface"
     ],
-    cons: [
-      "No true fold-down desk, walnut top is a surface accent, not a work desk"
+    "cons": [
+      "No true fold-down desk, the walnut top is an accent",
+      "Twin size limits sleeping capacity"
     ],
-    bestFor: "Small rooms wanting a twin horizontal cabinet with added drawer storage on a tight budget",
+    "bestFor": "Small rooms wanting a twin horizontal cabinet with added drawer storage on a tight budget"
   },
   {
-    id: "hlivelood-queen-led-brown-36",
-    rank: 4,
-    badge: "Orientation Not Confirmed, Verify Before Ordering",
-    name: "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Brown",
-    price: "$699.98",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51XE-SiCWBL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FFSTT5LQ?tag=deskfinds0d-20",
-    description:
-      "Flagging this honestly: the listing title does not state horizontal or vertical orientation, and based on the cabinet proportions in the product photos, it appears to be a standard vertical queen cabinet, not horizontal. We include it here because it surfaces in horizontal murphy bed searches, but verify orientation directly with the seller before assuming it fits a horizontal-only room.\n\nIt has built-in LED lighting and a gas strut mechanism, with a solid 141-rating review base. If your room genuinely needs horizontal orientation due to low ceiling height, do not rely on this listing without confirming orientation first.\n\nA genuine advantage here is that built-in LED lighting. The tradeoff is orientation not confirmed in the listing, appears vertical based on photos, not horizontal.",
-    specs: [
+    "id": "hlivelood-queen-led-brown-36",
+    "rank": 4,
+    "badge": "Orientation Not Confirmed, Verify Before Ordering",
+    "name": "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Brown",
+    "price": "$699.98",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XE-SiCWBL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFSTT5LQ?tag=deskfinds0d-20",
+    "description": "Flagging this honestly: the listing title does not state horizontal or vertical orientation, and based on the cabinet proportions in the photos, it appears to be a standard vertical queen cabinet. We include it because it surfaces in horizontal Murphy bed searches. Verify orientation with the seller before assuming it fits a horizontal-only room.\n\nIt has built-in LED lighting and a gas strut mechanism. It is a bed-only unit with no desk. Ordering the wrong orientation for a low-ceiling room is the real risk.\n\nAgainst the confirmed-horizontal picks it carries orientation risk. Compared with the rustic white version it is the brown finish. Choose it only if you have confirmed vertical orientation works for your ceiling.",
+    "specs": [
       "Queen size murphy bed (orientation not stated)",
       "2 built-in LED lights",
       "Gas strut mechanism",
       "Brown finish"
     ],
-    pros: [
+    "pros": [
       "Built-in LED lighting",
       "Gas strut mechanism for controlled fold",
       "Brown finish with two built-in LED lights",
+      "Fully assembled cabinet"
     ],
-    cons: [
-      "Orientation not confirmed in the listing, appears vertical based on photos, not horizontal",
+    "cons": [
+      "Orientation not confirmed, appears vertical based on photos",
       "No desk surface, bed-only unit",
       "Risk of ordering the wrong orientation for a low-ceiling room"
     ],
-    bestFor: "Buyers who have confirmed vertical orientation actually works for their ceiling height, despite finding this in horizontal searches",
+    "bestFor": "Buyers who have confirmed vertical orientation actually works for their ceiling height, despite finding this in horizontal searches"
   },
   {
-    id: "hlivelood-queen-led-white-36",
-    rank: 5,
-    badge: "Orientation Not Confirmed, Verify Before Ordering",
-    name: "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Rustic White",
-    price: "$639.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/515sMh7j30L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DXZVVHCG?tag=deskfinds0d-20",
-    description:
-      "Flagging this the same way as the brown variant above: this listing does not state horizontal or vertical orientation, and it appears to be the same vertical-profile cabinet in a rustic white finish rather than a confirmed horizontal design. Do not assume it fits a low-ceiling room without confirming orientation directly.\n\nIt shares the same 2 built-in LED lights, gas strut mechanism, and 141-rating review base as the brown variant. Choose based on finish preference only if you have already separately confirmed vertical orientation works for your ceiling height.\n\nBuilt-in LED lighting. That's a real strength, but weigh it against the flip side: orientation not confirmed in the listing, appears vertical based on photos, not horizontal.",
-    specs: [
+    "id": "hlivelood-queen-led-white-36",
+    "rank": 5,
+    "badge": "Orientation Not Confirmed, Verify Before Ordering",
+    "name": "Hlivelood Queen Size Murphy Bed with 2 LED Lights, Rustic White",
+    "price": "$639.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/515sMh7j30L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXZVVHCG?tag=deskfinds0d-20",
+    "description": "Flagging this the same way as the brown variant: the listing does not state horizontal or vertical orientation. It appears to be the same vertical-profile cabinet in a rustic white finish rather than a confirmed horizontal design. Do not assume it fits a low-ceiling room without confirming orientation.\n\nIt shares the same 2 built-in LED lights and gas strut mechanism. The rustic white finish suits lighter rooms. It is a bed-only unit.\n\nAgainst the brown version it differs only in finish. Compared with the SOFTSEA cabinets it is queen but unconfirmed. Choose it only if you have confirmed vertical orientation works and prefer a white finish.",
+    "specs": [
       "Queen size murphy bed (orientation not stated)",
       "2 built-in LED lights",
       "Gas strut mechanism",
       "Rustic white finish"
     ],
-    pros: [
+    "pros": [
       "Built-in LED lighting",
       "Gas strut mechanism for controlled fold",
       "Rustic white finish suits lighter rooms",
+      "Fully assembled cabinet"
     ],
-    cons: [
-      "Orientation not confirmed in the listing, appears vertical based on photos, not horizontal",
+    "cons": [
+      "Orientation not confirmed, appears vertical based on photos",
       "No desk surface, bed-only unit",
-      "Risk of ordering the wrong orientation for a low-ceiling room"
+      "Risk of ordering the wrong orientation for a low ceiling"
     ],
-    bestFor: "Buyers who have confirmed vertical orientation actually works for their ceiling height and prefer a white finish",
+    "bestFor": "Buyers who have confirmed vertical orientation actually works for their ceiling height and prefer a white finish"
   },
   {
-    id: "yoobure-queen-murphy-charging-36",
-    rank: 6,
-    badge: "Orientation Not Confirmed, Verify Before Ordering",
-    name: "Yoobure Queen Murphy Bed with Charging Station, Rattan Cabinet Bed with Storage Drawers",
-    price: "$459.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51JtI3bjGFL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GQM56Y2N?tag=deskfinds0d-20",
-    description:
-      "This listing does not state orientation either, and no desk feature is mentioned. Treat this as an unconfirmed-orientation storage cabinet with a charging station, not a verified horizontal pick, and confirm directly with the seller if your room specifically requires horizontal clearance.\n\nIf your ceiling height genuinely requires horizontal orientation, prioritize the confirmed-horizontal SOFTSEA or Create-A-Bed picks above over this one.\n\nWorth calling out specifically: storage drawers add functional space. The catch is orientation not confirmed, do not assume horizontal fit.",
-    specs: [
+    "id": "yoobure-queen-murphy-charging-36",
+    "rank": 6,
+    "badge": "Orientation Not Confirmed, Verify Before Ordering",
+    "name": "Yoobure Queen Murphy Bed with Charging Station, Rattan Cabinet Bed with Storage Drawers",
+    "price": "$459.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51JtI3bjGFL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQM56Y2N?tag=deskfinds0d-20",
+    "description": "This listing does not state orientation either, and no desk feature is mentioned. Treat it as an unconfirmed-orientation storage cabinet with a charging station, not a verified horizontal pick. Confirm with the seller if your room specifically requires horizontal clearance.\n\nIt is a queen foldable platform with storage drawers and a rattan cabinet finish. It is fully assembled. If your ceiling needs horizontal orientation, prioritize the confirmed-horizontal SOFTSEA or Create-A-Bed picks.\n\nAgainst the AMERLIFE it has a rattan finish and drawers. Compared with the Hlivelood beds it has charging but no lights. Choose it only if you have confirmed vertical works and want charging convenience.",
+    "specs": [
       "Queen size foldable platform (orientation not stated)",
       "Built-in charging station",
       "Storage drawers included",
       "Rattan cabinet finish"
     ],
-    pros: [
+    "pros": [
       "Built-in charging station",
       "Storage drawers add functional space",
-      "Fully assembled cabinet"
+      "Fully assembled cabinet",
+      "Rattan cabinet finish"
     ],
-    cons: [
+    "cons": [
       "Orientation not confirmed, do not assume horizontal fit",
       "No desk surface despite home office marketing"
     ],
-    bestFor: "Buyers who have already confirmed vertical orientation works and want charging convenience over a confirmed horizontal design",
+    "bestFor": "Buyers who have already confirmed vertical orientation works and want charging convenience over a confirmed horizontal design"
   },
   {
-    id: "amerlife-queen-murphy-storage-36",
-    rank: 7,
-    badge: "Orientation Not Confirmed, Verify Before Ordering",
-    name: "AMERLIFE Queen Murphy Bed with Storage and Charging Station",
-    price: "$499.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51Og-FctXuL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DGL5B76J?tag=deskfinds0d-20",
-    description:
-      "Another unconfirmed-orientation pick: AMERLIFE's listing does not specify horizontal or vertical, and it should not be assumed to fit a low-ceiling horizontal-only room without direct confirmation. No desk surface is included either.\n\nConfirm orientation with the seller before ordering if you specifically need horizontal clearance.\n\nCharging station and storage built in. Set against that, orientation not confirmed, do not assume horizontal fit. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "amerlife-queen-murphy-storage-36",
+    "rank": 7,
+    "badge": "Orientation Not Confirmed, Verify Before Ordering",
+    "name": "AMERLIFE Queen Murphy Bed with Storage and Charging Station",
+    "price": "$499.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Og-FctXuL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGL5B76J?tag=deskfinds0d-20",
+    "description": "This is another unconfirmed-orientation pick. AMERLIFE's listing does not specify horizontal or vertical and should not be assumed to fit a low-ceiling horizontal-only room. No desk surface is included.\n\nIt has a charging station and storage compartments in an assembled cabinet design. Confirm orientation with the seller before ordering if you need horizontal clearance. It needs a separate desk for work.\n\nAgainst the Yoobure it focuses on storage. Compared with the confirmed-horizontal picks it carries orientation risk. Choose it only if you have confirmed vertical orientation works.",
+    "specs": [
       "Queen size murphy bed (orientation not stated)",
       "Built-in storage compartments",
       "Charging station included",
       "Assembled cabinet design"
     ],
-    pros: [
+    "pros": [
       "Charging station and storage built in",
       "Fully assembled cabinet",
       "Storage compartments built into the cabinet",
+      "Queen size"
     ],
-    cons: [
+    "cons": [
       "Orientation not confirmed, do not assume horizontal fit",
       "No desk surface, bed-only unit",
-      "Requires a separate desk purchase for actual desk work"
+      "Requires a separate desk for desk work"
     ],
-    bestFor: "Buyers who have already confirmed vertical orientation works and want a solid review base over a confirmed horizontal design",
+    "bestFor": "Buyers who have already confirmed vertical orientation works and want a solid review base over a confirmed horizontal design"
   },
   {
-    id: "queen-murphy-hardware-kit-vertical-36",
-    rank: 8,
-    badge: "Orientation Mismatch: This Is Vertical, Not Horizontal",
-    name: "Queen Size Murphy Bed Hardware Kit, Vertical Wall Bed Frame with Gas Pistons",
-    price: "$197.00",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/51h1vyv6ZdL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B017701FUE?tag=deskfinds0d-20",
-    description:
-      "Flagging this clearly: this listing title explicitly says Vertical, which directly contradicts this guide's horizontal focus. It appears in this guide's underlying data because it is commonly cross-shopped alongside horizontal searches, but it is not a horizontal product and will not solve a low-ceiling clearance problem.\n\nIf your room's ceiling height is the reason you are shopping for horizontal, skip this pick entirely and choose the Create-A-Bed Horizontal kit or a SOFTSEA horizontal cabinet instead.\n\nA genuine advantage here is that lowest price in this guide. The tradeoff is orientation mismatch: this is vertical, not horizontal, and will not solve a low-ceiling problem.",
-    specs: [
+    "id": "queen-murphy-hardware-kit-vertical-36",
+    "rank": 8,
+    "badge": "Orientation Mismatch: This Is Vertical, Not Horizontal",
+    "name": "Queen Size Murphy Bed Hardware Kit, Vertical Wall Bed Frame with Gas Pistons",
+    "price": "$197.00",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51h1vyv6ZdL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B017701FUE?tag=deskfinds0d-20",
+    "description": "Flagging this clearly: the listing title explicitly says Vertical, which contradicts this guide's horizontal focus. It appears in this guide's data because it is commonly cross-shopped alongside horizontal searches. It is not a horizontal product and will not solve a low-ceiling clearance problem.\n\nIf your ceiling height is the reason you are shopping for horizontal, skip this pick. It is a bare gas piston mechanism with no desk surface. It is the lowest cost pick in this guide.\n\nAgainst the Create-A-Bed horizontal kit it is vertical and cheaper. Compared with the SOFTSEA cabinets it needs a build. Choose it only if you realize your ceiling is tall enough for vertical.",
+    "specs": [
       "Vertical queen size mechanism (not horizontal)",
       "Gas piston operation",
       "Hardware kit, cabinet not included",
       "Made in North America"
     ],
-    pros: [
+    "pros": [
       "Lowest price in this guide",
       "Well-regarded piston mechanism",
       "Gas pistons assist the lift",
+      "Hardware kit for a custom cabinet"
     ],
-    cons: [
-      "Orientation mismatch: this is vertical, not horizontal, and will not solve a low-ceiling problem",
+    "cons": [
+      "Orientation mismatch: this is vertical, not horizontal",
       "No desk surface included",
       "Not a genuine fit for this guide's horizontal focus"
     ],
-    bestFor: "Buyers who realize their ceiling is actually tall enough for vertical and do not need horizontal after all",
+    "bestFor": "Buyers who realize their ceiling is actually tall enough for vertical and do not need horizontal after all"
   }
 ];
 
@@ -283,54 +283,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "Verified orientation claim against the listing title",
-    description:
-      "Checked whether each listing title explicitly states horizontal or vertical orientation, since only 3 of 8 picks in this guide's underlying data confirm horizontal, 4 do not state orientation at all, and 1 explicitly states vertical.",
+    "title": "Orientation confirmation",
+    "description": "We checked every title for horizontal or vertical. Three confirm horizontal, four are unstated and one is vertical. We labeled each."
   },
   {
-    title: "Clear wall width requirement for horizontal units",
-    description:
-      "Weighed the 84-92 inches of clear, unbroken wall width a horizontal cabinet needs, since this can be a harder requirement to meet in a small room than the ceiling clearance a vertical unit needs.",
+    "title": "Wall width needs",
+    "description": "We noted clear wall width requirements. The twin SOFTSEA needs the least, and the queen kit needs 84 to 92 inches. Room fit mattered."
   },
   {
-    title: "Ceiling height threshold for choosing horizontal over vertical",
-    description:
-      "Considered the roughly 88 inch (7 foot 4 inch) ceiling height threshold below which horizontal becomes the practical choice, along with sloped ceilings, ceiling fans, or ductwork that rule out vertical regardless of height.",
+    "title": "Desk honesty",
+    "description": "We checked for a desk surface. None has one, and we said so plainly. Accents were not counted as desks."
   },
   {
-    title: "Stowed cabinet profile and desk height impact",
-    description:
-      "Noted that a horizontal cabinet's lower 65-70 inch stowed profile changes any adjacent desk or surface height compared to a taller vertical cabinet, which affects ergonomics if you place a desk beside it.",
+    "title": "Kit versus assembled",
+    "description": "We compared DIY and finished cabinets. The Create-A-Bed kit needs a build. Skill needs were flagged."
   },
   {
-    title: "Room layout and adjacent furniture clearance",
-    description:
-      "Factored in the roughly 80 inches of clear floor space needed perpendicular to the wall when a horizontal bed is open, since this affects where adjacent furniture like a desk or dresser can be placed.",
+    "title": "Extras and value",
+    "description": "We weighed lights, charging and drawers against price tier. The SOFTSEA with drawers is the lowest-cost confirmed horizontal. Value was judged per use."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Verify the desk surface is real and usable, not just marketing alongside a plain murphy bed",
-    "explanation": "Some products marketed alongside desk-focused search terms are actually plain murphy beds with no integrated desk surface at all, just a folding cabinet bed that happens to show up in these results, while others genuinely build a fold-down or fixed desk into the cabinet face.\n\nThis distinction matters directly if desk integration is the actual reason you're buying, discovering after purchase that a \"murphy bed with desk\" has no real desk surface is a common and entirely avoidable disappointment.\n\nCheck the listing photos and description specifically for a described, dimensioned desk surface, not just the presence of desk-related keywords in the title."
+    "criterion": "Confirmed orientation",
+    "explanation": "Orientation must be stated in the listing. Only the Create-A-Bed horizontal kit and two SOFTSEA cabinets confirm horizontal. Others do not state it or are vertical. Ask the seller if unsure."
   },
   {
-    "criterion": "Check the desk surface's weight limit for items left sitting when the bed folds down",
-    "explanation": "A fold-down desk built into a murphy bed cabinet has a real weight limit on what can safely sit on it when the bed mechanism operates, and unlike a standalone desk, that weight isn't just about the desk holding items, it's about whether those items interfere with or get damaged by the folding motion itself.\n\nThis matters directly for anyone planning to leave a monitor, laptop, or other equipment on the desk regularly, some cabinet beds require clearing the desk completely before folding, while others accommodate lighter items left in place.\n\nCheck the listing specifically for the desk's stated weight capacity and whether it requires being cleared before folding, not just the bed's own mattress weight rating."
+    "criterion": "Ceiling height and clearance",
+    "explanation": "Horizontal beds suit ceilings under 88 inches, ceiling fans and sloped ceilings. A vertical cabinet cannot clear those. Measure your ceiling and obstructions. A wrong choice will not fit."
   },
   {
-    "criterion": "Plan outlet and monitor arm placement before installation, not after",
-    "explanation": "A murphy bed with desk changes position between folded-up and folded-down states, meaning any outlet you'll use for a monitor, lamp, or charger needs to remain accessible in both positions, and a monitor arm clamped to the desk edge needs clearance to move with the mechanism without hitting the wall or cabinet frame.\n\nThis matters because retrofitting outlet access or monitor arm clearance after installation is far more difficult than planning it beforehand, especially if the unit is wall-mounted.\n\nCheck the listing for outlet cutout or pass-through details, and measure your intended monitor arm's clearance needs against the cabinet's fold range before ordering."
+    "criterion": "Clear wall width",
+    "explanation": "Horizontal orientation needs clear wall width. Plan for 84 to 92 inches for the queen kit. Twin SOFTSEA cabinets need less. Measure with furniture in place."
   },
   {
-    "criterion": "Match room ceiling height and wall space to your specific model's clearance requirements",
-    "explanation": "Murphy bed cabinets require specific minimum ceiling height and wall clearance to operate the folding mechanism safely, and these requirements vary between models and mattress sizes, a queen-size unit needs meaningfully more clearance than a twin, and horizontal-mounted units have different wall-width requirements than vertical ones.\n\nThis matters because a unit that doesn't fit your room's actual ceiling height or wall dimensions simply can't be installed safely regardless of how good the desk integration looks in photos.\n\nCheck the listing's specific minimum ceiling height and wall clearance requirements against your room's actual measured dimensions before ordering, not just the general size category."
+    "criterion": "Desk surface",
+    "explanation": "None of these picks includes a desk. The SOFTSEA with drawers has a walnut top accent, not a work desk. Plan a separate desk or build one. Do not assume."
   },
   {
-    "criterion": "Consider professional installation versus DIY assembly for a mechanism you'll operate daily",
-    "explanation": "A murphy bed's folding mechanism sees repeated daily stress if used as a genuine daily-fold desk-bed combo, and installation quality directly affects long-term safety and smooth operation, a mechanism installed slightly out of alignment can bind, sag, or wear unevenly over time.\n\nThis matters more for a unit that folds daily as part of an active desk-bed routine, less for one that stays in one position most of the time.\n\nCheck whether the listing includes or recommends professional installation, and factor that cost and time into your total decision if you're not confident assembling a wall-mounted mechanical system yourself."
+    "criterion": "Kit versus assembled cabinet",
+    "explanation": "The Create-A-Bed kit needs a full build, while SOFTSEA and the unconfirmed cabinets arrive assembled. Match to your skills. A kit gives control. An assembled cabinet saves time."
+  },
+  {
+    "criterion": "Size and sleeping capacity",
+    "explanation": "Twin saves wall width but sleeps one. Queen sleeps two but needs more width. The SOFTSEA cabinets are twin. Choose by who sleeps there."
   }
 ];
 
@@ -342,73 +341,136 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Ceiling and Wall",
+    "intro": "Match the pick to your room.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your room",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest average rating",
-          "SOFTSEA Twin Size Horizontal Murphy Bed"
+          "Low ceiling, wide wall, queen, DIY",
+          "Create-A-Bed Queen Murphy Bed Kit, Horizontal."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "Create"
+          "Low ceiling, narrow wall, twin",
+          "SOFTSEA Twin Size Horizontal Murphy Bed."
+        ],
+        [
+          "Low ceiling, twin with drawers",
+          "SOFTSEA Twin Horizontal Murphy Bed with Drawers."
+        ],
+        [
+          "Tall ceiling, LED lights",
+          "Hlivelood Queen Murphy Bed with LED Lights."
+        ],
+        [
+          "Tall ceiling, charging and drawers",
+          "Yoobure Queen Murphy Bed."
+        ],
+        [
+          "Tall ceiling, storage and charging",
+          "AMERLIFE Queen Murphy Bed."
+        ],
+        [
+          "Tall ceiling, DIY kit",
+          "Queen Murphy Bed Hardware Kit, Vertical."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $197",
-          "Queen Size Murphy Bed Hardware Kit"
+          "Entry tier",
+          "Vertical Queen Hardware Kit, only for tall ceilings."
         ],
         [
-          "Up to $700",
-          "Hlivelood Queen Size Murphy Bed with 2 LED Lights"
+          "Entry to mid tier",
+          "SOFTSEA Twin with Drawers."
+        ],
+        [
+          "Mid tier",
+          "SOFTSEA Twin Horizontal."
+        ],
+        [
+          "Mid to premium tier",
+          "Yoobure or AMERLIFE, with orientation confirmed."
+        ],
+        [
+          "Premium tier",
+          "Create-A-Bed Horizontal Kit or Hlivelood with LED Lights."
         ]
       ]
     }
   },
   {
-    "subheading": "Built-In Storage vs Desk-Only",
+    "subheading": "Horizontal vs Vertical",
+    "intro": "Ceiling clearance against wall width.",
     "cards": [
       {
-        "label": "Built-in storage",
-        "text": "Adds shelving or cabinet space beyond just the desk, useful in a smaller room. In this comparison: SOFTSEA Twin Size Horizontal Murphy Bed with Drawers, Yoobure Queen Murphy Bed with Charging Station, AMERLIFE Queen Murphy Bed with Storage and Charging Station."
+        "label": "Horizontal",
+        "text": "Folds sideways and clears low ceilings but needs wall width. Create-A-Bed horizontal kit and SOFTSEA cabinets fit here."
       },
       {
-        "label": "Desk-only",
-        "text": "Simpler, focuses cabinet space on the fold-down desk itself. In this comparison: Create, SOFTSEA Twin Size Horizontal Murphy Bed, Hlivelood Queen Size Murphy Bed with 2 LED Lights, Hlivelood Queen Size Murphy Bed with 2 LED Lights, Queen Size Murphy Bed Hardware Kit."
+        "label": "Vertical",
+        "text": "Needs ceiling height but less wall width. The Hlivelood, Yoobure and AMERLIFE cabinets and the vertical kit fit here."
       }
     ],
-    "note": "Default to desk-only unless extra built-in storage genuinely solves a real space problem for you."
+    "note": "Choose horizontal for low ceilings and vertical for tall ones."
   },
   {
-    "subheading": "By Room Clearance Requirements",
-    "note": "Check each pick's listed minimum ceiling height and wall clearance against your room's actual measured dimensions before buying, not just the general size category. Create is the most-reviewed option here if you want the safer bet."
+    "subheading": "By Sleepers",
+    "intro": "Choose by who sleeps there.",
+    "table": {
+      "headers": [
+        "Sleepers",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "One person, tight room",
+          "SOFTSEA Twin Horizontal."
+        ],
+        [
+          "One person, storage",
+          "SOFTSEA Twin with Drawers."
+        ],
+        [
+          "Two people, low ceiling, DIY",
+          "Create-A-Bed Horizontal Kit."
+        ],
+        [
+          "Two people, tall ceiling",
+          "Hlivelood, Yoobure or AMERLIFE."
+        ],
+        [
+          "Guest room",
+          "SOFTSEA Twin."
+        ]
+      ]
+    }
   },
   {
-    "subheading": "For a Studio Apartment Specifically",
+    "subheading": "For Low-Ceiling Rooms Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Verified real desk integration with a stated weight limit, plus confirmed ceiling height and wall clearance for your specific room."
+        "text": "Horizontal orientation stated in the title, enough clear wall width and a mechanism you can service."
       },
       {
         "label": "In this comparison",
-        "text": "Create is worth checking against its listed clearance requirements before buying, given its strong review base."
+        "text": "Create-A-Bed and SOFTSEA are the only confirmed-horizontal picks."
       }
     ]
   },
@@ -417,40 +479,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You'll fold the unit daily as part of an active desk-bed routine, where Hlivelood Queen Size Murphy Bed with 2 LED Lights's build quality and mechanism give real headroom over the cheaper picks."
+        "text": "You need a queen in a low-ceiling room. The Create-A-Bed horizontal kit delivers it."
       },
       {
         "label": "Save if",
-        "text": "The bed stays in one position most of the time, where Queen Size Murphy Bed Hardware Kit covers the same job at a lower price."
+        "text": "A twin is enough. SOFTSEA covers it."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "How many of these picks actually confirm horizontal orientation?",
-    a: "Only 3 of the 8 products in this guide's research explicitly confirm horizontal orientation: the Create-A-Bed Queen Horizontal kit and both SOFTSEA Twin Horizontal cabinets. Four other picks do not state orientation at all, and one, the Queen Murphy Bed Hardware Kit, is explicitly vertical, not horizontal. Always verify orientation directly before ordering an unconfirmed pick.",
+    "q": "When should I choose horizontal instead of vertical?",
+    "a": "When your ceiling is under about 88 inches, or has fans, slopes or ductwork a vertical cabinet cannot clear. Horizontal trades ceiling clearance for wall width. Measure both before you choose."
   },
   {
-    q: "When should I choose horizontal instead of vertical?",
-    a: "Choose horizontal when your ceiling height is under about 88 inches (7 feet 4 inches), or when you have a sloped ceiling, a ceiling fan, or exposed ductwork that a vertical cabinet cannot clear. If your ceiling is clear and above 93 inches, vertical is usually simpler to source and install.",
+    "q": "How much wall width does a horizontal murphy bed need?",
+    "a": "The Create-A-Bed queen kit needs about 84 to 92 inches of clear wall width. Twin cabinets like SOFTSEA need less. Measure before ordering."
   },
   {
-    q: "How much wall width does a horizontal murphy bed need?",
-    a: "Plan for 84-92 inches of clear, unbroken wall width for a horizontal murphy bed, free of windows, outlets, or doorways. This requirement can actually be harder to satisfy in a small bedroom than the ceiling clearance a vertical unit needs, so measure your wall before assuming horizontal is the easier fit.",
+    "q": "What should I do if a listing does not say whether it is horizontal or vertical?",
+    "a": "Ask the seller before buying. Several picks here do not state orientation and appear vertical. Do not assume horizontal."
   },
   {
-    q: "Does a horizontal murphy bed change how I can use a nearby desk?",
-    a: "Yes. A horizontal cabinet's stowed profile is typically 65-70 inches tall, lower than most vertical cabinets, which changes sightlines and shelf reach if you place a desk directly beside it. Also plan for about 80 inches or more of clear floor space perpendicular to the wall when the bed is open, since that area becomes unusable for a desk during that time.",
+    "q": "Does any pick include a desk?",
+    "a": "No. All eight are bed-only. The SOFTSEA walnut top is an accent, not a work desk."
   },
   {
-    q: "Are horizontal murphy bed mechanisms more sensitive to mattress weight than vertical ones?",
-    a: "Yes, generally. Horizontal mechanisms are often more complex and more sensitive to mattress weight calibration than vertical ones because the fold geometry distributes weight differently. Confirm the manufacturer's mattress weight range closely, especially if you plan to use a thicker or heavier mattress.",
+    "q": "Can I build a desk on the Create-A-Bed kit?",
+    "a": "Yes, as part of your cabinet build. The desk is entirely your own build. Plan the panel for light loads."
   },
   {
-    q: "What should I do if a listing doesn't say whether it's horizontal or vertical?",
-    a: "Contact the seller directly or check for updated listing specs before ordering. Several picks in this guide's underlying data, including the Hlivelood, Yoobure, and AMERLIFE cabinets, do not state orientation in their titles, and product photos alone are not a reliable way to confirm this if your room genuinely requires horizontal due to ceiling constraints.",
+    "q": "Which pick is cheapest?",
+    "a": "The vertical queen hardware kit, but it is not horizontal. Among confirmed-horizontal picks, the SOFTSEA with drawers is the lowest cost. Check current pricing before buying."
   }
 ];
 

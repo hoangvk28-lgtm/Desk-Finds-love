@@ -1,0 +1,5 @@
+- Ergonomic guidance (OSHA): rest the heel of the palm, not the wrist, and mainly during pauses; hands should float while typing.
+- Wrist rest should match the keyboard front edge in height and slope, and be at least as wide as the usable keys.
+- Keyboard at about elbow height, slightly below hands; a rest alone does not prevent injury, evidence is mixed.
+- Desk shelves and stands: check desk thickness range, clamp vs freestanding, load limit and footprint as listed.
+- Speaker stands: height should bring tweeters to ear level; confirm top plate size against speaker base.

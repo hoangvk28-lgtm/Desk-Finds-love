@@ -1,0 +1,6 @@
+- Flat and curved screens differ; curved (for example 1000R-1800R), recessed or bulging back panels affect how the clip sits.
+- Clamp mechanisms accept limited monitor thickness ranges; measure first. A desk clamp or magnetic mount sidesteps some limits.
+- Adjustable brightness and color temperature or auto-dimming help as room light changes.
+- Width should suit the monitor and desk; ultrawide screens need a bar wide enough to cover the span.
+- Webcam clearance: confirm the bar sits beside or behind the camera; no source gives a rule, so check the listing.
+- Remote or wireless controller helps avoid reaching to the bar; check whether it is wired knob, touch or remote.

@@ -1,0 +1,5 @@
+- Most computer speakers are active (built-in amp); bigger systems need a wall outlet, USB-powered ones are small and cannot match their output.
+- Some speakers carry audio over USB (built-in sound card/DAC), others use 3.5mm.
+- Bluetooth is mainly a convenience; wired connection is preferred for best results. Bluetooth adds codec-dependent delay (lip-sync lag in video/games); wired adds much less.
+- 2.1 systems add a subwoofer needing extra desk or floor space; check for where the sub sits and cable length.
+- Soundbars for monitors: check width against the monitor stand and height against the screen bottom edge.

@@ -1,0 +1,61 @@
+{
+ "slug": "best-desktop-computers-for-small-spaces",
+ "cluster": "computer",
+ "keyword": "small desktop computer",
+ "maxPrice": null,
+ "status": "THIN",
+ "candidatesAfterFilter": 3,
+ "picks": [
+  {
+   "asin": "B0HGGJZ92H",
+   "brand": "Apple",
+   "price": 779,
+   "img": "https://m.media-amazon.com/images/I/11dTI-4+epL._SL500_.jpg",
+   "title": "Apple 2026 Mac mini desktop computer M6 chip | 12‑core CPU and 12‑core GPU, 16GB Unified Memory, 256GB SSD Storage",
+   "features": [
+    "LITTLE DO-IT-ALL — Mac mini packs pure power into a small, five-by-five-inch desktop as the M6 chip delivers next-level AI capabilities. Mac mini features 2.5Gb Ethernet with support for Wi-Fi 7* and Bluetooth 6, with po",
+    "M6 CHIP — Everything you do on Mac mini feels more responsive with the M6 chip and its next-generation CPU. Fly through AI workflows with up to 4.8x faster AI performance,* thanks to a Neural Accelerator in each GPU core",
+    "CONNECT IT ALL — Features three Thunderbolt 4 ports, an HDMI port, and a 2.5Gb Ethernet port in the back, and two USB-C ports and a headphone jack in front. Supports up to three external displays. With the Apple-designed",
+    "A POWERFUL PLATFORM FOR AI—Apple silicon speeds up demanding AI workflows like running LLMs, directly on device. Mac mini is ideal for using agents, enabling AI-powered data analyses to run overnight, and allowing teams ",
+    "MEMORY AND STORAGE — M6 brings up to 32GB of unified memory, 170GB/s memory bandwidth, and up to 2x faster storage.* So you can quickly access large media files, and accelerate tasks for AI workloads."
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B0H2619M5P",
+   "brand": "Glorlin",
+   "price": 309,
+   "img": "https://m.media-amazon.com/images/I/31Yny+-LmcL._SL500_.jpg",
+   "title": "Glorlin Mini PC AMD Ryzen 5 3500U (Beats N100/N150) 16GB RAM 512GB NVMe SSD | Small Desktop Computer with Max 3.7 GHz 4C/8T CPU WiFi6 BT5.3 Dual HDMI DP Micro PC Support Three 4K S",
+   "features": [
+    "【Great power in a small computer】Get fast performance from the Ryzen 5 3500U ​processor (2.1GHz-3.7GHz, 4 Cores 8 Threads) inside this mini pc, TDP 15W up to 25W. It's perfect for all your home office​ and business use, ",
+    "【Work on many things at once with lots of storage】This mini PC comes with 16GB of fast DDR4 RAM (expandable up to 32GB), allowing you to smoothly run multiple programs, dozens of browser tabs, and large files all at once",
+    "【See everything clearly on three 4K screens】Connect three monitors for more space to work or play. 1*Type-C 3.2 DP+DATA+PD and 2*HDMI ports​ on this mini pc​ support super sharp 4K Ultra HD​ video. It's great for doublin",
+    "【Fast modern connections in a tiny box】Enjoy a better and more stable internet connection with the latest WiFi 6. Use Bluetooth 5.3​ to connect wireless headphones, keyboards, and mice without wires. This small pc​ is ve",
+    "【Ready to use, saves space, and runs quiet】This mini desktop computer comes with the OS 11 Pro operating system pre-installed, so you can set it up and start using it immediately. Its compact, small form factor not only "
+   ],
+   "usedIn": []
+  },
+  {
+   "asin": "B099KSJN8P",
+   "brand": "KAMRUI",
+   "price": 299.99,
+   "img": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg",
+   "title": "KAMRUI AK1PLUS Mini PC Computer, Intel Celeron N5095 (Up to 2.9GHz), 16GB RAM 256GB SSD, Dual 4K Mini Desktop Computer, Support 2.5'' SSD Expansion, WiFi, Bluetooth, Ethernet, Busi",
+   "features": [
+    "Faster Performance for Everyday Computing: Powered by the Intel Celeron N5095 processor (4 Cores, 4 Threads, up to 2.9GHz), the KAMRUI AK1PLUS Mini PC delivers up to 30% better overall performance than the Intel Celeron ",
+    "16GB RAM & Up to 4TB Expandable Storage: Work faster with 16GB LPDDR4X memory and a high-speed 256GB M.2 2280 SSD for quick boot-ups and smooth application loading. Need more space? This mini desktop PC supports M.2 SATA",
+    "Dual 4K UHD Displays for Maximum Productivity: Expand your workspace with dual HDMI 2.0 outputs, supporting two 4K@60Hz UHD displays simultaneously. Powered by Intel UHD Graphics, the AK1PLUS mini computer delivers crisp",
+    "Small Size, Powerful Connectivity: Measuring only a fraction of a traditional desktop, the KAMRUI AK1PLUS Mini PC fits neatly on any desk while offering all the ports you need. Equipped with 4× USB 3.2, 2× HDMI 2.0, Giga",
+    "Quiet, Energy-Efficient & Built for Everyday Reliability: Designed for stable daily operation, the AK1PLUS Mini Desktop PC features an efficient cooling system that keeps noise low while maintaining consistent performanc"
+   ],
+   "usedIn": [
+    "best-mini-pcs-with-vesa-mounts"
+   ],
+   "prior": {
+    "guide": "best-mini-pcs-with-vesa-mounts",
+    "text": "A very large, well-established review base gives real confidence in this budget-friendly Celeron build for light behind-monitor use.\n\nRanked just behind GMKtec M5 Ultra Gaming Mini PC Ryzen 7 7730U, it's priced lower than GMKtec M5 Ultra Gaming Mini PC Ryzen 7 7730U. The real tradeoff against that pick: Entry-level Celeron processor suits light tasks rather than demanding workloads. In exchange, it offers this instead: Very large, well-established review base for strong confidence. That's the swap that decides whether this pick or the one above it is the better fit for your setup.\n\nWorth knowing before you decide: Very budget-friendly price for a VESA-mountable build. On the other side, Check current reviews for mounted-orientation thermal reports. That's the main tradeoff to weigh against everything above."
+   }
+  }
+ ]
+}

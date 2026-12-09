@@ -1,11 +1,11 @@
 export const guideSlug = "best-docking-stations-for-surface-pro-laptop";
 export const guideTitle = "8 Best Docking Stations for Surface Pro & Surface Laptop in 2026";
 export const metaTitle = "Best Docking Stations for Surface Pro & Surface Laptop (2026)";
-export const metaDescription =
-  "8 best docking stations for Surface Pro and Surface Laptop in 2026, from certified Thunderbolt docks to budget USB-C hubs. Compare ports, power, and displays.";
+export const metaDescription = "Eight docks for Surface Pro and Surface Laptop compared on USB-C versus Surface Connect, Thunderbolt 4, displays, charging wattage and travel-friendly size.";
 export const mainKeyword = "docking station for surface pro";
 export const introParagraphs = [
-  "A docking station for Surface Pro or Surface Laptop has to account for a quirk most generic docking guides skip over entirely: not every Surface generation even has a USB-C port capable of driving a dock. Surface Pro 7 and earlier, along with Surface Laptop 3 and earlier, relied mainly on Microsoft's proprietary Surface Connect port with only limited USB-C, while Surface Pro 8 through 11 and Surface Laptop 4 through 6 added full USB-C and Thunderbolt support that makes them compatible with the same docks used on any other Windows laptop.\n\nBelow are 8 docking stations we evaluated on port count, power delivery, display support, and how well each one fits Surface's tablet-first use pattern, where the device gets undocked and redocked far more often than a typical clamshell laptop, ranging from an under-$30 budget USB-C hub to a certified Thunderbolt 4 dock built for triple-display setups."
+  "A docking station for Surface Pro or Surface Laptop has to account for a quirk most generic dock guides skip. Not every Surface generation has a USB-C port capable of driving a dock. Surface Pro 7 and earlier, along with Surface Laptop 3 and earlier, rely mainly on Microsoft's proprietary Surface Connect port with only limited USB-C support.",
+  "The eight picks here are for newer USB-C Surface models: the Anker Prime 14-port, two Plugable Thunderbolt 4 docks, the UGREEN 7-in-1, the Acer 9-in-1 and three Anker docks including the Nano 13-in-1. We compared Thunderbolt certification, display counts, charging wattage and portability from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-07-18";
 export const readTime = "10 min";
@@ -38,262 +38,254 @@ export interface FaqItem {
   a: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "anker-prime-docking-station-14-port",
-    rank: 1,
-    badge: "Best Overall for Modern Surface Devices",
-    name: "Anker Prime Docking Station 14-Port",
-    price: "$169.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CW9249DK?tag=deskfinds0d-20",
-    description:
-      "The Anker Prime packs 14 ports into a single dock, covering dual 4K displays, 10Gbps data transfer, and up to 160W of max output for buyers who want one dock to handle nearly everything a modern Surface Pro or Surface Laptop can throw at it. It's built for the newer USB-C-equipped Surface generations, Surface Pro 8 and later, Surface Laptop 4 and later, rather than older Surface Connect-only models.\n\nThe high port count means fewer daisy-chained hubs cluttering a desk, which matters for a Surface that gets picked up and carried around more than a typical laptop. Just confirm your specific Surface model actually has USB-C before buying, since not every generation does.\n\nThe standout detail is that strong 160W max output for power-hungry setups. Balancing that out, requires a Surface generation with full USB-C, not Surface Connect-only models.",
-    specs: [
+    "id": "anker-prime-docking-station-14-port",
+    "rank": 1,
+    "badge": "Best Overall for Modern Surface Devices",
+    "name": "Anker Prime Docking Station 14-Port",
+    "price": "$169.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=deskfinds0d-20",
+    "description": "The Anker Prime packs 14 ports into a single dock, covering dual 4K displays, 10Gbps data transfer and up to 160W of max output. It suits buyers who want one dock to handle nearly everything a modern Surface Pro or Surface Laptop can throw at it. It is built for newer USB-C-equipped Surface generations, such as Surface Pro 8 and later and Surface Laptop 4 and later, not older Surface Connect-only models.\n\nThe 14 ports are the highest count in this list. The footprint is larger than the compact travel picks, and it costs more than the budget USB-C hubs. It requires a Surface generation with full USB-C.\n\nAgainst the Plugable Thunderbolt 4 docks it offers more ports but no Thunderbolt certification. Compared with the Anker Nano 13-in-1 it is more of a desk dock. Choose it for a modern USB-C Surface and maximum ports in one dock.",
+    "specs": [
       "14 ports total",
       "Up to 160W max output",
       "Dual 4K display support",
       "10Gbps data transfer",
       "Compatible with USB-C-equipped Windows laptops"
     ],
-    pros: [
+    "pros": [
       "Highest port count in this list at 14",
       "Strong 160W max output for power-hungry setups",
       "Dual 4K display support",
       "Fast 10Gbps data transfer"
     ],
-    cons: [
-      "Requires a Surface generation with full USB-C, not Surface Connect-only models",
-      "Larger footprint than the compact travel-style picks",
-      "Pricier than the budget USB-C hub options"
+    "cons": [
+      "Requires a Surface generation with full USB-C",
+      "Larger footprint than compact travel picks",
+      "Pricier than budget USB-C hubs"
     ],
-    bestFor: "Buyers with a modern USB-C Surface who want maximum ports in one dock",
+    "bestFor": "Buyers with a modern USB-C Surface who want maximum ports in one dock"
   },
   {
-    id: "plugable-16-in-1-thunderbolt-4-dock",
-    rank: 2,
-    badge: "Best Certified Thunderbolt Pick",
-    name: "Plugable 16-in-1 Thunderbolt 4 Dock",
-    price: "$269.95",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BQJWKBMF?tag=deskfinds0d-20",
-    description:
-      "This Plugable dock carries genuine Thunderbolt 4 certification, which matters more than it might seem: Thunderbolt 4 goes through strict Intel certification testing that guarantees compatibility, while USB4 docks are only \"should work\" compatible with Thunderbolt devices without that same guarantee. For a newer Surface Pro or Surface Laptop with a real Thunderbolt port, that certification removes a layer of guesswork.\n\nDual 4K monitor support and 100W charging cover most desk setups, and the dock is driverless, meaning it doesn't rely on manufacturer software that can lag behind Windows updates. It's the pick for buyers who specifically want the certified standard rather than a generic USB-C hub.\n\nDual 4K display support. That's a real strength, but weigh it against the flip side: most expensive pick in this list.",
-    specs: [
+    "id": "plugable-16-in-1-thunderbolt-4-dock",
+    "rank": 2,
+    "badge": "Best Certified Thunderbolt Pick",
+    "name": "Plugable 16-in-1 Thunderbolt 4 Dock",
+    "price": "$269.95",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=deskfinds0d-20",
+    "description": "This Plugable dock carries genuine Thunderbolt 4 certification, which matters because Thunderbolt 4 goes through strict Intel certification testing that guarantees compatibility. USB4 docks are only should-work compatible without that guarantee. It offers dual 4K monitor support, 100W charging and a 16-in-1 port configuration.\n\nDriverless setup keeps it simple. For a newer Surface with a real Thunderbolt port, certification reduces compatibility surprises. It is the most expensive pick here and only worth the premium if your Surface has a Thunderbolt port.\n\nAgainst the Plugable TBT-UDM it has more ports. Compared with the Anker Prime it is certified but has fewer maximum watts. Choose it for a Thunderbolt-equipped Surface that needs certified compatibility.",
+    "specs": [
       "Genuine Thunderbolt 4 certification",
       "Dual 4K monitor support",
       "100W charging",
       "Driverless setup",
       "16-in-1 port configuration"
     ],
-    pros: [
+    "pros": [
       "Certified Thunderbolt 4, not just USB4 compatible",
       "Dual 4K display support",
       "100W charging output",
       "No driver installation needed"
     ],
-    cons: [
+    "cons": [
       "Most expensive pick in this list",
-      "Only worth the premium if your Surface actually has a Thunderbolt port",
-      "Larger than the compact travel docks"
+      "Only worth the premium with a Thunderbolt port",
+      "Larger than compact travel docks"
     ],
-    bestFor: "Buyers with a Thunderbolt-equipped Surface who want certified compatibility",
+    "bestFor": "Buyers with a Thunderbolt-equipped Surface who want certified compatibility"
   },
   {
-    id: "ugreen-7-in-1-revodok-pro",
-    rank: 3,
-    badge: "Cheapest USB-C Option",
-    name: "UGREEN 7-in-1 Docking Station (Revodok Pro)",
-    price: "$26.96",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D1XSKZRJ?tag=deskfinds0d-20",
-    description:
-      "The UGREEN Revodok Pro is the cheapest pick in this entire guide, yet it still covers dual 4K@60Hz HDMI output and 10Gbps data transfer in a 7-in-1 design. For a Surface that mostly needs an extra monitor or two plus a few USB ports, this covers the basics without the higher price of a full-featured dock.\n\nIts 100W PD passthrough charges the Surface while it's docked, though buyers should remember that a dock rated for 100W typically delivers about 10-15W less to the laptop after the dock's own circuitry draws power, so the real charging speed will land a bit under the rated number.\n\nDual 4K@60Hz HDMI support. On the other hand, fewer total ports than the higher-tier docks. Both are worth keeping in mind before deciding.",
-    specs: [
+    "id": "ugreen-7-in-1-revodok-pro",
+    "rank": 3,
+    "badge": "Cheapest USB-C Option",
+    "name": "UGREEN 7-in-1 Docking Station (Revodok Pro)",
+    "price": "$26.96",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=deskfinds0d-20",
+    "description": "The UGREEN Revodok Pro is the cheapest pick in this guide, yet it covers dual 4K at 60Hz HDMI output and 10Gbps data transfer in a 7-in-1 design. For a Surface that mostly needs an extra monitor or two plus a few USB ports, it covers the basics. It offers 100W PD passthrough in a compact form factor.\n\nThe passthrough charges the Surface while docked, though real output runs below the rated 100W. It has fewer ports than higher-tier docks. It is USB-C, not Thunderbolt certified.\n\nAgainst the Anker Nano 8-in-1 it costs a little less but skips the card reader. Compared with the Acer 9-in-1 it gives dual 4K at 60Hz. Choose it for dual monitors and basic ports on a budget.",
+    "specs": [
       "7-in-1 USB-C hub",
       "Dual 4K@60Hz HDMI",
       "10Gbps data transfer",
       "100W PD passthrough",
       "Compact form factor"
     ],
-    pros: [
+    "pros": [
       "Cheapest pick in this guide by a wide margin",
-      "Dual 4K@60Hz HDMI support",
+      "Dual 4K at 60Hz HDMI support",
       "Fast 10Gbps data transfer",
       "Compact, easy to pack for travel"
     ],
-    cons: [
-      "Fewer total ports than the higher-tier docks",
+    "cons": [
+      "Fewer total ports than higher-tier docks",
       "USB-C, not Thunderbolt certified",
-      "Real charging output runs below the rated 100W"
+      "Real charging output runs below rated 100W"
     ],
-    bestFor: "Budget-conscious buyers who mainly need dual monitors and basic ports",
+    "bestFor": "Budget-conscious buyers who mainly need dual monitors and basic ports"
   },
   {
-    id: "plugable-thunderbolt-4-dock-tbt-udm",
-    rank: 4,
-    badge: "Best for Multi-4K Surface Setups",
-    name: "Plugable Thunderbolt 4 Dock (TBT-UDM)",
-    price: "$199.95",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FGFW5FVD?tag=deskfinds0d-20",
-    description:
-      "This Plugable model is genuinely Thunderbolt 4 certified and offers real display flexibility, dual 4K HDMI monitors or a single 6K display, making it a strong fit for a Surface Pro or Surface Laptop driving a demanding multi-monitor desk setup. Driverless setup keeps it simple across Windows updates.\n\n100W charging covers most Surface configurations, though buyers running high refresh rates on a Surface should check for a firmware update if they see flickering, since Windows handles external GPU signaling differently on 2-in-1 hardware than on standard laptops, and firmware updates are a genuinely useful first troubleshooting step.\n\nA genuine advantage here is that certified Thunderbolt 4. The tradeoff is that pricier than the budget USB-C hub picks.",
-    specs: [
+    "id": "plugable-thunderbolt-4-dock-tbt-udm",
+    "rank": 4,
+    "badge": "Best for Multi-4K Surface Setups",
+    "name": "Plugable Thunderbolt 4 Dock (TBT-UDM)",
+    "price": "$199.95",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=deskfinds0d-20",
+    "description": "This Plugable TBT-UDM is genuinely Thunderbolt 4 certified and offers dual 4K HDMI monitors or a single 6K display. That makes it a strong fit for a Surface driving a demanding multi-monitor desk. Driverless setup keeps it simple across Windows updates.\n\nThe 100W charging covers most Surface configurations. Buyers running high refresh rate combinations may need a firmware check on Surface hardware. It costs more than the budget USB-C hubs and is overkill for one monitor.\n\nAgainst the 16-in-1 Plugable it has fewer ports but a compact desktop footprint. Compared with the Anker Nano 13-in-1 it is certified but supports fewer screens. Choose it for demanding multi-4K setups from a Thunderbolt Surface.",
+    "specs": [
       "Genuine Thunderbolt 4 certification",
       "Dual 4K HDMI or single 6K display",
       "100W charging",
       "Driverless",
       "Compact desktop footprint"
     ],
-    pros: [
+    "pros": [
       "Flexible display output, dual 4K or single 6K",
       "Certified Thunderbolt 4",
       "100W charging",
       "No driver installation required"
     ],
-    cons: [
-      "Pricier than the budget USB-C hub picks",
-      "High refresh rate combos may need a firmware check on Surface hardware",
-      "Overkill for buyers who only need a single monitor"
+    "cons": [
+      "Pricier than budget USB-C hubs",
+      "High refresh rate combos may need a firmware check",
+      "Overkill for buyers with one monitor"
     ],
-    bestFor: "Buyers running demanding multi-4K display setups from a Thunderbolt Surface",
+    "bestFor": "Buyers running demanding multi-4K display setups from a Thunderbolt Surface"
   },
   {
-    id: "anker-laptop-docking-station-8-in-1",
-    rank: 5,
-    badge: "Most Compact/Portable",
-    name: "Anker Laptop Docking Station 8-in-1",
-    price: "$53.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0874M3KW4?tag=deskfinds0d-20",
-    description:
-      "This 8-in-1 Anker dock is the most compact, portable pick in this guide, which fits Surface's tablet-mode-friendly use case better than a bulky desktop dock. Surface owners tend to undock and redock far more often than typical clamshell laptop users, so a smaller, lighter dock that's easy to toss in a bag matters more here than raw port count.\n\nDual 4K monitor support and 85W PD passthrough cover a typical single-desk setup, and the smaller size means less desk clutter for a device that's frequently used away from the desk entirely.\n\nDual 4K monitor support. That said, lower max charging output than the higher-power docks. Neither should be a surprise once you know to look for it.",
-    specs: [
+    "id": "anker-laptop-docking-station-8-in-1",
+    "rank": 5,
+    "badge": "Most Compact/Portable",
+    "name": "Anker Laptop Docking Station 8-in-1",
+    "price": "$53.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=deskfinds0d-20",
+    "description": "This 8-in-1 Anker dock is the most compact, portable pick in this guide. That fits Surface's tablet-mode-friendly use case better than a bulky desktop dock. Surface owners tend to undock and redock far more often than typical clamshell laptop users.\n\nA smaller, lighter dock that is easy to toss in a bag matters more than raw port count. It offers dual 4K monitor support and 85W PD passthrough. It has a lower maximum charging output and fewer ports than the 13 and 14-port picks.\n\nAgainst the Anker Nano 8-in-1 it is similar but listed as the compact pick. Compared with the Anker Prime it is far lighter. Choose it for Surface owners who frequently undock and travel.",
+    "specs": [
       "8-in-1 port configuration",
       "Dual 4K monitor support",
       "85W PD passthrough",
       "Compact, travel-friendly size",
       "USB-C connection"
     ],
-    pros: [
+    "pros": [
       "Most compact and portable dock in this guide",
       "Dual 4K monitor support",
       "Easy to pack for travel",
-      "Reasonable mid-range price"
+      "Reasonable mid-range tier"
     ],
-    cons: [
-      "Lower max charging output than the higher-power docks",
-      "Fewer ports than the 13/14-port picks",
+    "cons": [
+      "Lower max charging than higher-power docks",
+      "Fewer ports than the 13 and 14-port picks",
       "Not Thunderbolt certified"
     ],
-    bestFor: "Surface owners who frequently undock and travel with their device",
+    "bestFor": "Surface owners who frequently undock and travel with their device"
   },
   {
-    id: "acer-usb-c-docking-station-9-in-1",
-    rank: 6,
-    badge: "Budget Dual-Display Pick",
-    name: "Acer USB-C Docking Station 9-in-1",
-    price: "$34.98",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DW85W3FV?tag=deskfinds0d-20",
-    description:
-      "The Acer 9-in-1 covers dual monitor output through 2 separate HDMI ports at a low price point, a straightforward option for a Surface user who just needs 2 external displays and a handful of USB ports without paying for Thunderbolt certification or a high wattage rating.\n\nIt's a good starter dock for a home office setup, though buyers pushing heavy simultaneous loads, dual displays plus a fast file transfer plus a USB drive, should watch for random disconnects, which are usually a bandwidth or load issue rather than a defective dock.\n\nWorth calling out specifically: straightforward setup, no drivers. The catch is not Thunderbolt certified.",
-    specs: [
+    "id": "acer-usb-c-docking-station-9-in-1",
+    "rank": 6,
+    "badge": "Budget Dual-Display Pick",
+    "name": "Acer USB-C Docking Station 9-in-1",
+    "price": "$34.98",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=deskfinds0d-20",
+    "description": "The Acer 9-in-1 covers dual monitor output through 2 separate HDMI ports. It is a straightforward option for a Surface user who just needs 2 external displays and a handful of USB ports. It does not require Thunderbolt certification or a high wattage rating.\n\nIt is a good starter dock for a home office, with a compact desktop footprint. Buyers pushing heavy simultaneous loads, such as dual displays plus fast data, may see bandwidth-related disconnects. The charging output is lower than the premium picks.\n\nAgainst the UGREEN 7-in-1 it has less data speed detail but dual HDMI. Compared with the Anker Nano 8-in-1 it lacks a card reader. Choose it for a low-cost dual-monitor setup.",
+    "specs": [
       "9-in-1 port configuration",
       "2 HDMI ports for dual monitor output",
       "USB-C connection",
       "Compact desktop dock",
       "Budget-friendly price point"
     ],
-    pros: [
+    "pros": [
       "Low price for dual HDMI monitor support",
       "Straightforward setup, no drivers",
       "Compact footprint",
-      "Good starter dock for basic dual-display needs"
+      "Good starter dock for basic dual displays"
     ],
-    cons: [
+    "cons": [
       "Not Thunderbolt certified",
-      "Heavy simultaneous loads can cause bandwidth-related disconnects",
+      "Heavy simultaneous loads can cause disconnects",
       "Lower charging output than premium picks"
     ],
-    bestFor: "Buyers who just need a low-cost dual-monitor setup for their Surface",
+    "bestFor": "Buyers who just need a low-cost dual-monitor setup for their Surface"
   },
   {
-    id: "anker-nano-laptop-docking-station-8-in-1",
-    rank: 7,
-    badge: "Cheapest Dual-Display USB-C Pick",
-    name: "Anker Nano Laptop Docking Station 8-in-1",
-    price: "$29.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=deskfinds0d-20",
-    description:
-      "Anker's Nano 8-in-1 covers dual monitor output at 4K@60Hz through HDMI, 85W PD, and an SD/TF card reader, useful for a Surface owner who also handles photo or video files on the side. It's priced close to the cheapest pick in this guide while adding the card reader the UGREEN model skips.\n\nIts nano form factor keeps it easy to carry, matching Surface's on-the-go use pattern, though buyers should still confirm real charging speed lands a bit under the rated 85W once the dock's own circuitry draws its share.\n\nIncludes SD/TF card reader. Set against that, not Thunderbolt certified. Both matter when comparing it to the other picks here.",
-    specs: [
+    "id": "anker-nano-laptop-docking-station-8-in-1",
+    "rank": 7,
+    "badge": "Cheapest Dual-Display USB-C Pick",
+    "name": "Anker Nano Laptop Docking Station 8-in-1",
+    "price": "$29.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=deskfinds0d-20",
+    "description": "Anker's Nano 8-in-1 covers dual monitor output at 4K at 60Hz through HDMI, with 85W PD and an SD and TF card reader. It is useful for a Surface owner who handles photo or video files on the side. It is priced close to the cheapest pick while adding the card reader the UGREEN model skips.\n\nIts nano form factor keeps it easy to carry, matching Surface's on-the-go use. Real charging speed runs below the rated 85W. It has fewer ports than higher-tier docks.\n\nAgainst the UGREEN 7-in-1 it adds a card reader. Compared with the Anker 8-in-1 it is the cheaper dual-display variant. Choose it if you also need a built-in card reader.",
+    "specs": [
       "8-in-1 port configuration",
       "Dual monitor 4K@60Hz HDMI",
       "85W PD",
       "SD/TF card reader included",
       "Nano compact form factor"
     ],
-    pros: [
-      "Very low price for dual 4K@60Hz support",
-      "Includes SD/TF card reader",
+    "pros": [
+      "Very low price for dual 4K at 60Hz support",
+      "Includes SD and TF card reader",
       "Compact nano form factor",
       "Easy to travel with"
     ],
-    cons: [
+    "cons": [
       "Not Thunderbolt certified",
-      "Real charging speed runs below the rated 85W",
-      "Fewer total ports than higher-tier docks"
+      "Real charging speed runs below rated 85W",
+      "Fewer ports than higher-tier docks"
     ],
-    bestFor: "Surface owners who also need a built-in card reader for photo/video files",
+    "bestFor": "Surface owners who also need a built-in card reader for photo/video files"
   },
   {
-    id: "anker-nano-13-in-1-laptop-docking-station",
-    rank: 8,
-    badge: "Best for Multi-4K Surface Setups",
-    name: "Anker Nano 13-in-1 Laptop Docking Station",
-    price: "$119.99",
-    rating: "New listing",
-    reviews: "Not yet rated",
-    imageUrl: "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FCLC1RMM?tag=deskfinds0d-20",
-    description:
-      "This Anker Nano dock supports 3 displays at once through a 13-in-1 configuration with a detachable 6-in-1 hub, letting a Surface Pro or Surface Laptop drive a genuinely large multi-monitor setup without a Thunderbolt-only dock's higher price tag. 10Gbps USB-C data transfer and up to 100W max PD round it out.\n\nThe detachable hub is a practical touch for Surface's tablet-first use pattern, letting buyers carry just the smaller piece when working away from the main desk setup and reattach the full dock when back at their monitors.\n\nThe standout detail is that detachable hub adds travel flexibility. Balancing that out, not Thunderbolt certified, USB-C only.",
-    specs: [
+    "id": "anker-nano-13-in-1-laptop-docking-station",
+    "rank": 8,
+    "badge": "Best for Multi-4K Surface Setups",
+    "name": "Anker Nano 13-in-1 Laptop Docking Station",
+    "price": "$119.99",
+    "rating": "New listing",
+    "reviews": "Not yet rated",
+    "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=deskfinds0d-20",
+    "description": "This Anker Nano dock supports 3 displays at once through a 13-in-1 configuration with a detachable 6-in-1 hub. A Surface can drive a large multi-monitor setup without a Thunderbolt-only dock's higher price. It offers 10Gbps USB-C data transfer and up to 100W max PD.\n\nThe detachable hub is a practical touch for Surface's tablet-first use. It supports three simultaneous displays. It is USB-C only, costs more than the basic dual-display picks and adds a small learning curve.\n\nAgainst the Plugable TBT-UDM it drives three screens but is not certified. Compared with the Anker Prime it is smaller and modular. Choose it for three displays and a modular dock for travel.",
+    "specs": [
       "13-in-1 with detachable 6-in-1 hub",
       "Supports 3 displays at once",
       "10Gbps USB-C data transfer",
       "Up to 100W max PD",
       "Modular detachable design"
     ],
-    pros: [
+    "pros": [
       "Supports 3 simultaneous displays",
       "Detachable hub adds travel flexibility",
       "Fast 10Gbps data transfer",
       "Strong port count at 13-in-1"
     ],
-    cons: [
+    "cons": [
       "Not Thunderbolt certified, USB-C only",
-      "Pricier than the basic dual-display picks",
-      "Detachable design adds a small learning curve"
+      "Pricier than basic dual-display picks",
+      "Detachable design adds a learning curve"
     ],
-    bestFor: "Buyers who need 3 displays and want a modular dock for travel",
+    "bestFor": "Buyers who need 3 displays and want a modular dock for travel"
   }
 ];
 
@@ -302,49 +294,53 @@ export interface HowWeEvaluatedItem {
   description: string;
 }
 
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
-    title: "Surface generation compatibility",
-    description: "Checked whether each dock's connection type, USB-C or Thunderbolt, actually matches what Surface Pro 7 and earlier or Surface Pro 8 and later generations physically offer, since older Surface Connect-only models can't use most docks here at all.",
+    "title": "Surface compatibility",
+    "description": "We checked listed support for newer USB-C Surface models. The Anker Prime names Surface Pro 8 and later. Older Surface Connect-only models were flagged as unsupported."
   },
   {
-    title: "Certified Thunderbolt vs USB-C",
-    description: "Distinguished docks with genuine Intel-certified Thunderbolt 4 from USB4/USB-C docks that are only broadly compatible, since the certification gap affects guaranteed reliability, not just theoretical port speed.",
+    "title": "Thunderbolt certification",
+    "description": "We noted which docks are Thunderbolt 4 certified. The two Plugable docks are, and the Anker docks are USB-C only. Certification counted."
   },
   {
-    title: "Power delivery realism",
-    description: "Compared each dock's rated wattage against the roughly 10-15W typically lost to the dock's own circuitry, and evaluated whether the real delivered wattage suits a Surface's actual charging needs.",
+    "title": "Displays and bandwidth",
+    "description": "We compared display counts and refresh rates. The Anker Nano 13-in-1 drives three, and the Plugable TBT-UDM offers a 6K option. Bandwidth limits were noted."
   },
   {
-    title: "Display support and stability",
-    description: "Evaluated dual and triple display support along with known refresh-rate flicker risk on Surface hardware, and whether firmware updates are available to address it.",
+    "title": "Portability",
+    "description": "We looked at size and weight. The Anker 8-in-1 and Nano are compact, and the Prime is larger. Tablet-first use favored small docks."
   },
   {
-    title: "Portability for tablet-mode use",
-    description: "Weighed dock size and detachability against Surface's frequent undock/redock pattern, since a bulkier fixed dock is a worse fit for a device used in tablet mode as often as docked.",
+    "title": "Value and ports",
+    "description": "We weighed price tier against ports. The UGREEN is cheapest, and the Anker Prime offers the most ports. Value was judged against needs."
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Check the real power delivery wattage, not just \"PD\" in the listing",
-    "explanation": "Power delivery (PD) wattage determines whether a dock can actually charge your laptop while it's connected, not just pass a trickle of power through, and this number varies widely, from 60W barely-adequate figures up to 100W or higher business-tier docks.\n\nThis matters because a dock rated below what your laptop actually needs to charge under load, especially a larger laptop or one running demanding tasks while docked, will slowly drain the battery even while \"charging\", a frustrating and easy-to-miss problem.\n\nCheck the listing for the specific PD wattage number, and compare it against your laptop's actual charging brick wattage, not just whether the listing mentions power delivery at all."
+    "criterion": "Surface generation and port type",
+    "explanation": "Older Surface models rely on Surface Connect with limited USB-C support. A USB-C dock may not work on a Surface Pro 7 or earlier, or a Surface Laptop 3 or earlier. Check your model before buying. The Anker Prime lists Surface Pro 8 and later and Surface Laptop 4 and later."
   },
   {
-    "criterion": "Verify actual display support against your specific laptop and GPU, not just port count",
-    "explanation": "A dock listing multiple HDMI or DisplayPort outputs doesn't guarantee your laptop can actually drive all of them at full resolution and refresh rate simultaneously, that capability depends on your laptop's specific GPU and USB-C controller, which some docks work around using DisplayLink technology and others don't.\n\nThis distinction matters a lot if you're building a dual or triple monitor setup, since a laptop that can't natively drive multiple external displays will show a blank or mirrored screen on a non-DisplayLink dock's extra port, regardless of how many ports the dock has.\n\nCheck whether the dock uses native DisplayPort Alt Mode or DisplayLink chip technology, and separately verify your specific laptop model's documented maximum number of external displays before assuming any multi-port dock will drive them all."
+    "criterion": "Thunderbolt 4 versus USB-C",
+    "explanation": "Thunderbolt 4 is certified for compatibility, while USB4 and plain USB-C docks are should-work. The Plugable docks carry Thunderbolt 4 certification, and the Anker docks are USB-C. Only pay for Thunderbolt if your Surface has a Thunderbolt port. A certified dock reduces surprises."
   },
   {
-    "criterion": "Match data transfer speeds and Ethernet to what you actually move and how",
-    "explanation": "USB data ports on a dock range widely in real transfer speed, from basic 480Mbps USB 2.0 speeds up to 10Gbps or higher, a gap that matters enormously if you regularly move large files to and from external drives, but barely matters if you're just charging a mouse and keyboard.\n\nEthernet port speed follows the same logic, a dock's Gigabit or 2.5Gb Ethernet port is only as fast as your actual home or office network infrastructure supports, so paying for 2.5Gb Ethernet on a network that tops out at Gigabit gains nothing.\n\nCheck the specific listed speed for each port type you'll actually use regularly, and compare Ethernet speed against your router's actual rated speed, not just the dock's spec sheet in isolation."
+    "criterion": "Display count and refresh rate",
+    "explanation": "Docks range from dual 4K to three displays. The Anker Nano 13-in-1 drives three, and the Plugable TBT-UDM drives dual 4K or one 6K. Check refresh rates. High refresh combinations may need firmware checks."
   },
   {
-    "criterion": "Confirm compatibility with your specific laptop's USB-C or Thunderbolt port",
-    "explanation": "Not every USB-C port supports the same features, some laptops only support USB-C data and charging without any video output over that port at all, while others support full Thunderbolt with much higher bandwidth for multiple 4K displays.\n\nDocks built around Thunderbolt certification generally support more demanding multi-display and high-speed configurations, but require a genuinely Thunderbolt-capable port on your laptop to unlock that performance, plugging a Thunderbolt dock into a USB-C-only port still works but loses the extra bandwidth.\n\nCheck your specific laptop's documented port capabilities (Thunderbolt 3, Thunderbolt 4, or USB-C without Thunderbolt), not just that it has a USB-C-shaped port, before assuming any docking station will unlock its full advertised capability."
+    "criterion": "Charging wattage",
+    "explanation": "Surface devices draw modest wattage, but docks list ratings that exceed that. The Anker Prime lists 160W, the Plugable 100W and the Anker 8-in-1 85W. Real output runs below the rating. Check your Surface charger rating."
   },
   {
-    "criterion": "Consider heat and long-term reliability under sustained daily use",
-    "explanation": "A docking station that stays plugged in and under load for 8+ hours a day handles thermal stress very differently than a hub used occasionally for a quick file transfer, and a compact plastic-bodied dock with no real heat dissipation can throttle performance or degrade faster under that kind of sustained daily use than an aluminum-bodied one.\n\nThis matters more for anyone using the dock as their primary daily workstation setup than for occasional or travel use.\n\nCheck reviews specifically for mentions of the dock running hot, disconnecting intermittently after extended use, or degrading over months, rather than relying on the unboxing-day performance most reviews describe."
+    "criterion": "Portability and tablet use",
+    "explanation": "Surface owners undock often. The Anker 8-in-1 and Nano are compact, and the Anker Nano 13-in-1 has a detachable hub. Pick a lighter dock if you travel. Desk docks like the Prime stay home."
+  },
+  {
+    "criterion": "Ports and bandwidth",
+    "explanation": "More ports share bandwidth. The Acer 9-in-1 can disconnect under heavy simultaneous loads. The UGREEN and Anker docks offer 10Gbps data. Match ports to your peripherals."
   }
 ];
 
@@ -356,73 +352,136 @@ export interface HowToChooseSection {
   note?: string;
 }
 
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Surface Type",
+    "intro": "Match the dock to your Surface.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your situation",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Highest average rating",
-          "Anker Prime Docking Station 14"
+          "Modern USB-C Surface, max ports",
+          "Anker Prime Docking Station 14-Port."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "Anker Prime Docking Station 14"
+          "Thunderbolt Surface, certified",
+          "Plugable 16-in-1 Thunderbolt 4 Dock."
+        ],
+        [
+          "Thunderbolt Surface, dual 4K or 6K",
+          "Plugable Thunderbolt 4 Dock (TBT-UDM)."
+        ],
+        [
+          "Budget, dual monitors",
+          "UGREEN 7-in-1 Docking Station (Revodok Pro)."
+        ],
+        [
+          "Travel and tablet use",
+          "Anker Laptop Docking Station 8-in-1."
+        ],
+        [
+          "Basic dual HDMI",
+          "Acer USB-C Docking Station 9-in-1."
+        ],
+        [
+          "Card reader included",
+          "Anker Nano Laptop Docking Station 8-in-1."
+        ],
+        [
+          "Three displays, modular",
+          "Anker Nano 13-in-1 Laptop Docking Station."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $27",
-          "UGREEN 7"
+          "Entry tier",
+          "UGREEN 7-in-1, Acer 9-in-1 or Anker Nano 8-in-1."
         ],
         [
-          "Up to $270",
-          "Plugable 16"
+          "Entry to mid tier",
+          "Anker Laptop Docking Station 8-in-1."
+        ],
+        [
+          "Mid tier",
+          "Anker Nano 13-in-1 or Anker Prime."
+        ],
+        [
+          "Premium tier",
+          "Plugable TBT-UDM or Plugable 16-in-1."
         ]
       ]
     }
   },
   {
-    "subheading": "Thunderbolt vs USB-C Only",
+    "subheading": "USB-C vs Thunderbolt 4",
+    "intro": "Cost against certified compatibility.",
     "cards": [
       {
-        "label": "Thunderbolt-certified",
-        "text": "Higher bandwidth for demanding multi-display and high-speed data setups, but requires a genuinely Thunderbolt-capable laptop port. In this comparison: Plugable 16, Plugable Thunderbolt 4 Dock, Acer USB, Anker Nano 13."
+        "label": "USB-C dock",
+        "text": "Lower cost and fine for basic dual displays. Anker, UGREEN and Acer docks fit here."
       },
       {
-        "label": "USB-C only",
-        "text": "Usually cheaper and works with any USB-C laptop, but with less headroom for multiple high-resolution displays. In this comparison: Anker Prime Docking Station 14, UGREEN 7, Anker Laptop Docking Station 8, Anker Nano Laptop Docking Station 8."
+        "label": "Thunderbolt 4 dock",
+        "text": "Certified compatibility and more bandwidth. Both Plugable docks fit here."
       }
     ],
-    "note": "Default to USB-C only unless your laptop has a genuine Thunderbolt port and you need the extra display or data bandwidth."
+    "note": "Choose Thunderbolt 4 only if your Surface has a Thunderbolt port."
   },
   {
-    "subheading": "By Data Transfer Speed",
-    "note": "Check each pick's listed USB data port speed against how often you actually move large files before buying. Anker Prime Docking Station 14 is the most-reviewed option here if you want the safer bet."
+    "subheading": "By Use",
+    "intro": "Choose by how you use the Surface.",
+    "table": {
+      "headers": [
+        "Use",
+        "Recommended pick"
+      ],
+      "rows": [
+        [
+          "Desk-bound multi-monitor",
+          "Anker Prime or Plugable TBT-UDM."
+        ],
+        [
+          "Frequent travel",
+          "Anker 8-in-1 or Anker Nano 13-in-1."
+        ],
+        [
+          "Photo and video files",
+          "Anker Nano 8-in-1."
+        ],
+        [
+          "Basic home office",
+          "Acer 9-in-1."
+        ],
+        [
+          "Certified for fleets",
+          "Plugable 16-in-1."
+        ]
+      ]
+    }
   },
   {
-    "subheading": "For a Dual or Triple Monitor Setup Specifically",
+    "subheading": "For Surface Tablet-Style Use Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "Native DisplayPort Alt Mode or DisplayLink chip technology, verified against your specific laptop's documented maximum external display count."
+        "text": "A compact, light dock that is easy to pack and quick to dock and undock."
       },
       {
         "label": "In this comparison",
-        "text": "Anker Prime Docking Station 14 is worth checking against its listed display support before buying, given its strong review base."
+        "text": "Anker 8-in-1 is the most compact, and Anker Nano 13-in-1 has a detachable hub."
       }
     ]
   },
@@ -431,40 +490,40 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You need reliable multi-display support and full-speed charging under daily sustained use, where Plugable 16's higher price buys real headroom over the cheaper picks."
+        "text": "You have a Thunderbolt Surface and multi-4K needs. Plugable docks offer certification."
       },
       {
         "label": "Save if",
-        "text": "You only need occasional charging and a single extra port, where UGREEN 7 covers the same job at a lower price."
+        "text": "You need two basic monitors. UGREEN and Acer cover it."
       }
     ]
   }
 ];
 
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
-    q: "Does my Surface Pro even have a USB-C port for a docking station?",
-    a: "It depends on the generation. Surface Pro 7 and earlier rely mainly on the proprietary Surface Connect port with only limited USB-C at best, so a docking station may not work as expected. Surface Pro 8 through 11 added full USB-C and, on some models, Thunderbolt support, making them compatible with the docks in this guide.",
+    "q": "Will a USB-C dock work with an older Surface?",
+    "a": "Often not. Surface Pro 7 and earlier and Surface Laptop 3 and earlier rely on Surface Connect with limited USB-C. Check your model before buying."
   },
   {
-    q: "Is a USB4 dock the same as a Thunderbolt-certified dock for Surface?",
-    a: "No. USB4 docks are broadly \"should work\" compatible with Thunderbolt devices, but they don't go through the same strict Intel certification process that guarantees Thunderbolt 4 or 5 compatibility. If your Surface has a genuine Thunderbolt port, picks like the Plugable 16-in-1 Thunderbolt 4 Dock carry that certification and remove a layer of compatibility guesswork.",
+    "q": "What mistake do Surface buyers make with docks?",
+    "a": "Paying for Thunderbolt on a Surface without a Thunderbolt port. A USB-C dock does the job otherwise. Confirm your port type."
   },
   {
-    q: "Why isn't my Surface charging at full speed through the dock?",
-    a: "A dock rated for a given wattage typically delivers about 10-15W less to the laptop once the dock's own circuitry draws its share. A dock rated for 100W might deliver closer to 85-90W in practice, which is still enough for most Surface devices but worth accounting for if you're near the edge of your model's charging needs.",
+    "q": "Is the Plugable Thunderbolt 4 dock worth the premium?",
+    "a": "If your Surface has a Thunderbolt port and you want certified compatibility, yes. It offers dual 4K or a 6K display. Otherwise an Anker dock is enough."
   },
   {
-    q: "My Surface's display keeps flickering when docked. What's wrong?",
-    a: "This is a known issue on Surface hardware more than on standard laptops, tied to how Windows handles external GPU signaling on 2-in-1 devices, especially at high refresh rates. Checking for a firmware update on the dock is a genuinely useful first troubleshooting step most guides never mention.",
+    "q": "How do I connect a dock to a Surface?",
+    "a": "Plug the dock's USB-C cable into the Surface, connect monitors and power, then set displays in Windows settings. A driverless dock like the Plugable needs no setup. Restart the Surface if a display stays blank."
   },
   {
-    q: "Should I prioritize port count or portability for a Surface dock?",
-    a: "It depends on how you use the device. Surface tablets get undocked and redocked far more often than typical clamshell laptops, so if you frequently work away from your desk, a compact pick like the Anker Nano 8-in-1 or Anker Laptop 8-in-1 fits better than a bulkier, higher-port-count dock meant to stay permanently connected.",
+    "q": "Why do my displays disconnect on a cheap dock?",
+    "a": "Heavy simultaneous loads can saturate bandwidth. The Acer 9-in-1 can show this. Reduce loads or use a higher-tier dock."
   },
   {
-    q: "Why does my dock keep randomly disconnecting?",
-    a: "Heavy simultaneous use, dual displays plus a fast file transfer plus a connected USB drive, can saturate the dock's USB bus and cause disconnects that look like a hardware failure but are really a bandwidth or load issue. A long, generic USB-C cable between the dock and the Surface is another common hidden cause worth ruling out.",
+    "q": "Do I need a 160W dock for a Surface?",
+    "a": "No. Surface devices draw modest wattage. The Anker Prime's 160W is for power-hungry setups."
   }
 ];
 

@@ -1,11 +1,11 @@
 export const guideSlug = "best-secret-santa-desk-gifts";
 export const guideTitle = "7 Best Secret Santa Desk Gifts in 2026";
 export const metaTitle = "Best Secret Santa Desk Gifts in 2026";
-export const metaDescription = "Seven desk gifts for office Secret Santa exchanges, from a $6 funny notepad set to a $25 bulk phone stand pack, compared on price, humor and neutral appeal.";
+export const metaDescription = "Seven desk gifts for office Secret Santa exchanges, from a funny notepad set to an organizer caddy and a custom name plate, chosen for broad appeal.";
 export const mainKeyword = "secret santa desk gifts";
 export const introParagraphs = [
-  "Secret Santa is a strange kind of gift giving: you buy for someone whose tastes you half know, with a spending cap everyone is quietly trying to hit but not exceed. The winning gifts are inoffensive, small and fun to open.",
-  "These seven picks run from roughly $6 to $25 and were chosen for broad appeal rather than depth. We compared price, size, material and tone, and we flag the picks that need a name or a niche interest, since a wrong guess is the commonest failure. One pick is a 24-pack, which suits a team swap but not a single exchange."
+  "Secret Santa is a strange kind of gift giving: you buy for someone whose tastes you half know, with a spending cap everyone is quietly trying to hit but not exceed. The winning gifts are inoffensive, small and fun to open. Broad appeal matters more than depth.",
+  "These seven picks were chosen for that broad appeal and span a wide range of tiers within a typical cap. They include a PU leather caddy, a 24 pack of phone stands, a skeleton figurine, a custom name plate, a programmer sign, magnetic fidget stones and funny sticky notes. We compared size, material, humor and how safely each lands with a near-stranger, using listing details rather than personal use."
 ];
 export const lastUpdated = "2026-10-21";
 export const readTime = "9 min";
@@ -16,7 +16,7 @@ export interface GuideProduct {
   imageUrl: string; amazonUrl: string; description: string; specs: string[]; pros: string[]; cons: string[]; bestFor: string;
 }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
     "id": "best-secret-santa-desk-gifts-1",
     "rank": 1,
@@ -27,7 +27,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+3DZpO1WL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B01D1E9JW6?tag=deskfinds0d-20",
-    "description": "KINGFOM is a PU leather over MDF caddy with white stitching, three compartments and a small drawer for pens, pencils, scissors, remotes and a phone.\n\nIt costs under $20 and is the most practical pick for a $20 limit. Against GOOFBALLS below, it is useful rather than silly.\n\nBest for a coworker you know little about. The caveat is that it is a bit generic.",
+    "description": "KINGFOM is a PU leather over MDF caddy with white stitching. It has three compartments and a small drawer for pens, pencils, scissors, remotes and a phone. It looks smart on a desk.\n\nIt is the most practical pick for a typical exchange cap. Everyone needs storage, so it rarely misses. The core is MDF, and the look is a little generic.\n\nAgainst GOOFBALLS it is useful rather than silly. Compared with the name plate it needs no personal details. Choose it for a coworker you know little about.",
     "specs": [
       "PU leather over MDF",
       "3 compartments plus drawer",
@@ -37,7 +37,7 @@ export const products: GuideProduct[] = [
       "Everyone needs storage",
       "Looks smart on a desk",
       "Small drawer included",
-      "Fits a $20 limit"
+      "Fits a typical exchange cap"
     ],
     "cons": [
       "Generic gift",
@@ -55,7 +55,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EPvbEoRfL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0GCZL4YYL?tag=deskfinds0d-20",
-    "description": "Qunclay is a bulk set of 24 minimalist multicolor foldable phone stands, each about 4 by 3.5 by 0.8 inches, with a triangular base and multiple angles.\n\nAt under $30 for 24 it works out to roughly a dollar apiece, but you receive all 24 in one order. Against KINGFOM, it is for a team, not a single recipient.\n\nBest for a team exchange where everyone gets one. The caveat is that it is not a single gift.",
+    "description": "Qunclay is a bulk set of 24 minimalist multicolor foldable phone stands. Each is about 4 by 3.5 by 0.8 inches, with a triangular base and multiple angles. They fold flat.\n\nThe cost works out to about a dollar apiece, but you receive all 24 in one order. That makes it a team-wide gift rather than a single present. The item itself is plain.\n\nAgainst KINGFOM it is for a team, not a single recipient. Compared with the notepads it is more useful but bulkier to hand out. Choose it for a team exchange where everyone gets one.",
     "specs": [
       "24 stands in one pack",
       "4 x 3.5 x 0.8 inches",
@@ -83,7 +83,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KCH6GQqSL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0FGDS1XCP?tag=deskfinds0d-20",
-    "description": "GOOFBALLS is a 3.5 inch soft plastic skeleton figurine with attitude, sold as funny office decor.\n\nIt costs under $15 and is the quirkiest here. Against KOPPIE below, it needs no name.\n\nBest for someone with dark humor. The caveat is that skeleton humor may not suit every office.",
+    "description": "GOOFBALLS is a 3.5 inch soft plastic skeleton figurine with attitude. It is sold as funny office decor. The plastic is sturdy.\n\nIt is the quirkiest pick here. It needs no name and fits any desk. Skeleton humor may not suit every office.\n\nAgainst KOPPIE it needs no personal details. Compared with the programmer sign it has a broader audience. Choose it for someone with dark humor.",
     "specs": [
       "3.5 inch figurine",
       "Soft durable plastic",
@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IZkYqzJnL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0D4M9MXRB?tag=deskfinds0d-20",
-    "description": "KOPPIE makes an acrylic name plate printed with UV HD technology in styles from floral to commercial, delivered in a flannel bag and box.\n\nIt costs under $15 and is the only personalized pick. Against GOOFBALLS, it needs a correct name.\n\nBest when you know the recipient's name and title. The caveat is that custom items take time and are hard to return.",
+    "description": "KOPPIE makes an acrylic name plate printed with UV HD technology. It comes in styles from floral to commercial and is delivered in a flannel bag and box. It adds a personal touch.\n\nIt is the only personalized pick. It works best when you know the recipient's name and title. Custom items take time and are hard to return.\n\nAgainst GOOFBALLS it needs a correct name. Compared with the KINGFOM caddy it is more personal but riskier. Choose it when you know their name and title.",
     "specs": [
       "Acrylic, UV HD printed",
       "Many style options",
@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fe2gIJdCL._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0DTF28SCK?tag=deskfinds0d-20",
-    "description": "UYVQXA is a 4 by 4 inch acrylic plaque on a 4 by 1.6 by 0.6 inch wood stand with a software engineer joke printed on it.\n\nIt costs under $15 and only works for coders. Against KINGFOM, it is a narrow gift.\n\nBest for the programmer on the team. The caveat is that it falls flat for anyone else.",
+    "description": "UYVQXA is a 4 by 4 inch acrylic plaque on a 4 by 1.6 by 0.6 inch wood stand. It has a software engineer joke printed on it. It comes with the stand.\n\nIt only works for coders, and the joke may feel dated. It is clear and neat. It falls flat for anyone else.\n\nAgainst KINGFOM it is a narrow gift. Compared with GOOFBALLS it needs a known audience. Choose it for the programmer on the team.",
     "specs": [
       "4 x 4 inch acrylic sign",
       "Wood stand included",
@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pLM0ePL4L._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0FP4JF7YG?tag=deskfinds0d-20",
-    "description": "WSEJK is a tin of over 550 magnetic pebbles for sculpting and one-handed fidgeting, pitched for adults and teens and as a stocking stuffer.\n\nIt costs under $10, and gives a tactile toy. Against the notepads below, it is a toy.\n\nBest for a creative or fidgety coworker. The caveat is small magnets, which are a hazard for children and pets.",
+    "description": "WSEJK is a tin of over 550 magnetic pebbles for sculpting and one-handed fidgeting. It is pitched for adults and teens and as a stocking stuffer. It is quiet in use.\n\nIt is a tactile toy at a low tier. The small magnets are a hazard for children and pets. The pebbles can scatter.\n\nAgainst the notepads it is a toy rather than a supply. Compared with the phone stands it is more fun but less useful. Choose it for a creative or fidgety coworker.",
     "specs": [
       "550 plus pebbles",
       "Metal storage tin",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MbnEYPi0L._SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0B5GZX1NN?tag=deskfinds0d-20",
-    "description": "ZICOTO is a set of 4 funny sticky note pads in four designs with sarcastic office humor, made in the US.\n\nIt is the cheapest at under $10 and is useful. Against WSEJK, it is a paper product.\n\nBest for a low cap or as an add-on. The caveat is that humor is subjective.",
+    "description": "ZICOTO is a set of 4 funny sticky note pads in four designs. They carry sarcastic office humor and are made in the US. They are useful as well as funny.\n\nIt is the cheapest pick here and easy to add to a bundle. Humor is subjective. It is a small gift.\n\nAgainst WSEJK it is a paper product. Compared with the KINGFOM caddy it is far smaller. Choose it for a low cap or as an add-on.",
     "specs": [
       "4 sticky note pads",
       "4 designs",
@@ -216,10 +216,10 @@ export const products: GuideProduct[] = [
 ];
 
 export interface BuyingCriterion { criterion: string; explanation: string; }
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
     "criterion": "Spending cap and value",
-    "explanation": "Most exchanges set a cap, often $15 to $25. Spending near the cap looks fair, while far below can look cheap. Check the price on the day you buy.  Check the total including shipping and tax against the exchange cap, and if you cannot know it, aim a few dollars under the limit. Add a handwritten tag to make a small item feel personal."
+    "explanation": "Most exchanges set a cap. Spending near the cap looks fair, while far below can look cheap. Check the total including shipping and tax against the exchange cap, and if you cannot know it, aim a few dollars under the limit. Add a handwritten tag to make a small item feel personal."
   },
   {
     "criterion": "Broad appeal",
@@ -244,10 +244,10 @@ export const buyingCriteria: BuyingCriterion[] = [
 ];
 
 export interface HowWeEvaluatedItem { title: string; description: string; }
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
   {
     "title": "Price against typical exchange caps",
-    "description": "We compared each item to common $15 to $25 caps. Everything here sits under $25, and the cheapest options such as ZICOTO's sticky notepads cost less than $6, so we judged whether a low price still feels like a real gift. A cheap item paired with a small treat can feel more generous than a single expensive one."
+    "description": "We compared each item to common exchange caps. Everything here sits in a modest tier, and the cheapest options such as ZICOTO's sticky notepads cost very little, so we judged whether a low price still feels like a real gift. A cheap item paired with a small treat can feel more generous than a single expensive one."
   },
   {
     "title": "Broad appeal for an unknown recipient",
@@ -268,7 +268,7 @@ export const howWeEvaluated: HowWeEvaluatedItem[] = [
 ];
 
 export interface HowToChooseSection { subheading: string; intro?: string; table?: { headers: string[]; rows: string[][] }; cards?: { label: string; text: string }[]; note?: string; }
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
     "subheading": "By What You Know About Them",
     "table": {
@@ -309,23 +309,23 @@ export const howToChoose: HowToChooseSection[] = [
       ],
       "rows": [
         [
-          "Under $7",
+          "Entry tier",
           "ZICOTO Funny Sticky Notepads Set of 4"
         ],
         [
-          "$7 to $9",
+          "Entry to mid tier",
           "WSEJK 550 Piece Magnetic Fidget Stones in Tin"
         ],
         [
-          "$9 to $11",
+          "Mid tier",
           "KOPPIE Custom Acrylic Desk Name Plate"
         ],
         [
-          "$12 to $14",
+          "Mid to premium tier",
           "GOOFBALLS Sassy Skeleton Miniature Desk Figurine"
         ],
         [
-          "$17 to $25",
+          "Premium tier",
           "KINGFOM PU Leather Desk Organizer Caddy"
         ]
       ]
@@ -390,21 +390,21 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "The cap is $20 or more and you want a gift that looks smart. KINGFOM PU Leather Desk Organizer Caddy stands out."
+        "text": "The cap is generous and you want a gift that looks smart. KINGFOM PU Leather Desk Organizer Caddy stands out."
       },
       {
         "label": "Save if",
-        "text": "The cap is low or you add a small gift on top. ZICOTO Funny Sticky Notepads Set of 4 and WSEJK 550 Piece Magnetic Fidget Stones in Tin cost under $8."
+        "text": "The cap is low or you add a small gift on top. ZICOTO Funny Sticky Notepads Set of 4 and WSEJK 550 Piece Magnetic Fidget Stones in Tin cost very little."
       }
     ]
   }
 ];
 
 export interface FaqItem { q: string; a: string; }
-export const faq: FaqItem[] = [
+export const faq : FaqItem[] = [
   {
     "q": "How much should I spend on a Secret Santa desk gift?",
-    "a": "Follow the exchange cap, which is often $15 to $25. Everything in this guide stays under $25 and several cost less than $10, so you can add a small treat if you want to land near the limit without exceeding it."
+    "a": "Follow the exchange cap, which varies by office. Everything in this guide sits in a modest tier, and several are very low, so you can add a small treat if you want to land near the limit without exceeding it. Check the total with shipping."
   },
   {
     "q": "What is the biggest mistake in Secret Santa gifts?",
@@ -412,7 +412,7 @@ export const faq: FaqItem[] = [
   },
   {
     "q": "Is the KINGFOM caddy better than the name plate?",
-    "a": "The KINGFOM caddy is practical and fits any desk, while the KOPPIE name plate is personal but needs the exact name and cannot easily be returned. Choose the caddy when you do not know the person well."
+    "a": "The KINGFOM caddy is practical and fits any desk, while the KOPPIE name plate is personal but needs the exact name and cannot easily be returned. Choose the caddy when you do not know the person well. Choose the plate when you do."
   },
   {
     "q": "Can I wrap these gifts easily?",
@@ -424,7 +424,7 @@ export const faq: FaqItem[] = [
   },
   {
     "q": "Which gift works best for a coworker I barely know?",
-    "a": "Choose broadly useful items such as the KINGFOM desk caddy, the ZICOTO sticky notepads or the 24 pack phone stands to share. These fit any role and any taste, and they avoid size, name or humor risks."
+    "a": "Choose broadly useful items such as the KINGFOM desk caddy, the ZICOTO sticky notepads or the 24 pack phone stands to share. These fit any role and any taste, and they avoid size, name or humor risks. Add a handwritten tag to make it feel personal."
   }
 ];
 

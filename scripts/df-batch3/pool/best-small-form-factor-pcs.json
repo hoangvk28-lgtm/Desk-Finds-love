@@ -1,0 +1,25 @@
+{
+ "slug": "best-small-form-factor-pcs",
+ "cluster": "computer",
+ "keyword": "small form factor desktop pc",
+ "maxPrice": null,
+ "status": "THIN",
+ "candidatesAfterFilter": 1,
+ "picks": [
+  {
+   "asin": "B0HJLMPMDZ",
+   "brand": "Dell",
+   "price": 789.99,
+   "img": "https://m.media-amazon.com/images/I/41V-LlMlyhL._SL500_.jpg",
+   "title": "Dell Pro Micro PC Core Ultra 5-235T (14 Core) AI Business PC Windows 11 Pro | Next-gen OptiPlex, 8G DDR5 256G NVMe SSD, WiFi 6E, Bluetooth 5.4, Keyboard&Mouse, HDMI, Mini Desktop C",
+   "features": [
+    "✅【Next-Generation Intel Core Ultra AI Performance】 - Experience next-level business computing with the Intel Core Ultra 5 235T processor featuring 14 cores and Intel AI Boost NPU. Designed for intelligent workflows, mult",
+    "✅【Ultra-Compact Micro Desktop Design for Modern Workspaces】 - As Next-gen successor to Dell OptiPlex Micro business desktops, this mini pc Maximize your workspace with it’s ultra-compact form factor. Designed for profess",
+    "✅【Fast DDR5 Memory & PCIe 4.0 NVMe Storage】 - Equipped with DDR5 RAM and PCIe 4.0 NVMe SSD, this business mini PC delivers fast boot times, responsive application loading, and smooth multitasking. The upgrade-friendly de",
+    "✅【Dual Monitor Support & Advanced Business Connectivity】 - Improve productivity with dual monitor support through HDMI and DisplayPort connections. Stay connected with WiFi 6E and Bluetooth wireless technology, while mul",
+    "✅【Windows 11 Pro Enterprise Security & Management】 - Installed with Windows 11 Pro, Dell Pro Micro provides advanced business features including BitLocker encryption, Remote Desktop, Domain Join, and Active Directory sup"
+   ],
+   "usedIn": []
+  }
+ ]
+}

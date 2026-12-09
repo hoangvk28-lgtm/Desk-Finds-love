@@ -1,12 +1,11 @@
 export const guideSlug = "best-wifi-7-router-and-modem-combos";
 export const guideTitle = "4 Best Wi-Fi 7 Router and Modem Combos in 2026";
 export const metaTitle = "Best Wi-Fi 7 Router-Modem Combos (2026)";
-export const metaDescription =
-  "4 router-modem combos we evaluated for cable households, honestly noting genuine Wi-Fi 7 combos are still a thin category compared to mature Wi-Fi 6 options.";
+export const metaDescription = "4 router-modem combos we evaluated for cable households, honestly noting genuine Wi-Fi 7 combos are still a thin category compared to mature Wi-Fi 6 options.";
 export const mainKeyword = "wifi 7 router modem combo";
 export const introParagraphs = [
-  "Genuine Wi-Fi 7 router-plus-cable-modem combo devices are a small, still-maturing product category, worth being transparent that this guide includes proven Wi-Fi 6 combo alternatives given the thin genuine Wi-Fi 7 combo selection currently available, and DOCSIS version compatibility with your specific cable ISP must be verified explicitly before comparing any Wi-Fi feature, since an incompatible modem is useless regardless of its wireless capability.",
-  "A combo represents a single point of failure for both internet and Wi-Fi simultaneously, and many ISPs already include a rental modem-router combo in the monthly bill, so a purchased combo is only worthwhile if it fully replaces that rental fee, verify your ISP allows owned equipment without double-charging, and note that firmware update responsibility can be split between ISP-approved paths and the manufacturer's own schedule, potentially causing update lag."
+  "Genuine Wi-Fi 7 router and cable modem combos are a small, still-maturing product category. This guide is transparent about that and includes proven Wi-Fi 6 combo alternatives, since the genuine Wi-Fi 7 selection is thin. DOCSIS version compatibility with your cable provider must be verified before you buy any of them.",
+  "The four picks are the ARRIS Surfboard G54, a genuine Wi-Fi 7 and DOCSIS 3.1 combo, the NETGEAR Nighthawk CAX30 and CAX80, which are Wi-Fi 6 combos, and the TP-Link Archer BE550, a separate Wi-Fi 7 router. We compared wireless standard, modem type, ISP compatibility and the single-point-of-failure tradeoff from the listings, not from personal use."
 ];
 export const lastUpdated = "2026-08-02";
 export const readTime = "9 min";
@@ -19,89 +18,157 @@ export interface GuideProduct {
 export interface BuyingCriterion { criterion: string; explanation: string; }
 export interface FaqItem { q: string; a: string; }
 
-export const products: GuideProduct[] = [
+export const products : GuideProduct[] = [
   {
-    id: "cf7l4d4n-combo",
-    rank: 1,
-    badge: "Best Genuine Wi-Fi 7 Combo Pick",
-    name: "ARRIS Surfboard G54 DOCSIS 3.1 Multi-Gig Modem & Wi-Fi 7 Router",
-    price: "$446.11",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/31Am-hDGulL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CF7L4D4N?tag=deskfinds0d-20",
-    description:
-      "A genuine Wi-Fi 7 and DOCSIS 3.1 combo device, one of few real options in this still-small category, appropriate for buyers specifically wanting Wi-Fi 7 and cable modem functionality in a single unit.\n\nMulti-gig capable for higher-tier cable plans. Both are worth keeping in mind before deciding.",
-    specs: ["DOCSIS 3.1 cable modem", "Genuine Wi-Fi 7 router", "Multi-gig capable", "Single-unit combo design"],
-    pros: ["One of few genuine Wi-Fi 7 and cable modem combo devices available", "Multi-gig capable for higher-tier cable plans", "DOCSIS 3.1 covers most current cable ISP requirements", "Avoids a separate router purchase for buyers wanting one unit"],
-    cons: [ "Combo represents a single point of failure for both internet and Wi-Fi", "Verify your specific ISP's DOCSIS compatibility before purchase"],
-    bestFor: "Buyers specifically wanting genuine Wi-Fi 7 and cable modem functionality in one unit",
+    "id": "cf7l4d4n-combo",
+    "rank": 1,
+    "badge": "Best Genuine Wi-Fi 7 Combo Pick",
+    "name": "ARRIS Surfboard G54 DOCSIS 3.1 Multi-Gig Modem & Wi-Fi 7 Router",
+    "price": "$446.11",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31Am-hDGulL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF7L4D4N?tag=deskfinds0d-20",
+    "description": "The ARRIS Surfboard G54 is a genuine Wi-Fi 7 router and DOCSIS 3.1 cable modem in one unit. It is one of the few real options in this still-small category. It is multi-gig capable for higher-tier cable plans.\n\nIt suits buyers who specifically want Wi-Fi 7 and cable modem functionality together, with no separate router purchase. DOCSIS 3.1 covers most current cable provider requirements. You must still verify your own provider's compatibility before purchase.\n\nThe combo design is a single point of failure for both internet and Wi-Fi. Against the NETGEAR Nighthawk combos it offers the newer wireless standard but less track record. Compared with the TP-Link Archer BE550 it saves a device but ties modem and router together.",
+    "specs": [
+      "DOCSIS 3.1 cable modem",
+      "Genuine Wi-Fi 7 router",
+      "Multi-gig capable",
+      "Single-unit combo design"
+    ],
+    "pros": [
+      "One of few genuine Wi-Fi 7 and cable modem combos",
+      "Multi-gig capable for higher-tier cable plans",
+      "DOCSIS 3.1 covers most current cable requirements",
+      "Avoids a separate router purchase"
+    ],
+    "cons": [
+      "Combo is a single point of failure for internet and Wi-Fi",
+      "Verify your ISP's DOCSIS compatibility before purchase",
+      "Newer category with a shorter track record"
+    ],
+    "bestFor": "Buyers specifically wanting genuine Wi-Fi 7 and cable modem functionality in one unit"
   },
   {
-    id: "d6gzdys3-combo",
-    rank: 2,
-    badge: "Best Proven Wi-Fi 6 Combo Alternative",
-    name: "NETGEAR Nighthawk Modem Router Combo (CAX30) DOCSIS 3.1",
-    price: "$250.00",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/31Ea+c3PXWL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D6GZDYS3?tag=deskfinds0d-20",
-    description:
-      "This is a Wi-Fi 6, not Wi-Fi 7, combo, included honestly here because genuine Wi-Fi 7 combo options remain thin and this proven Nighthawk unit has a meaningfully larger review base and higher rating than the Wi-Fi 7 alternative above.\n\nAppropriate for buyers prioritizing a proven, well-reviewed combo device over having the Wi-Fi 7 label specifically, worth verifying DOCSIS 3.1 compatibility with your ISP before buying either way.\n\nA genuine advantage here is that proven, mature combo hardware with a longer track record. The tradeoff is that wi-Fi 6, not Wi-Fi 7, honestly a step behind on wireless standard.",
-    specs: ["DOCSIS 3.1 cable modem", "Wi-Fi 6 (AX2700), not Wi-Fi 7", "Single-unit combo design", "NETGEAR Nighthawk ecosystem"],
-    pros: [ "Proven, mature combo hardware with a longer track record", "DOCSIS 3.1 covers most current cable ISP requirements", "Lower price than the genuine Wi-Fi 7 combo pick above"],
-    cons: ["Wi-Fi 6, not Wi-Fi 7, honestly a step behind on wireless standard", "Combo represents a single point of failure for both internet and Wi-Fi", "Verify your ISP allows owned equipment without a double rental charge"],
-    bestFor: "Buyers prioritizing proven reliability and reviews over having the Wi-Fi 7 label specifically",
+    "id": "d6gzdys3-combo",
+    "rank": 2,
+    "badge": "Best Proven Wi-Fi 6 Combo Alternative",
+    "name": "NETGEAR Nighthawk Modem Router Combo (CAX30) DOCSIS 3.1",
+    "price": "$250.00",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31Ea+c3PXWL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6GZDYS3?tag=deskfinds0d-20",
+    "description": "This NETGEAR Nighthawk CAX30 is a Wi-Fi 6 combo with AX2700 wireless, not Wi-Fi 7. It is included honestly because genuine Wi-Fi 7 combos remain thin. It has a DOCSIS 3.1 cable modem in a single-unit design.\n\nIt is mature, proven hardware from a long-established ecosystem. It suits buyers who prioritize reliability over having the Wi-Fi 7 label. Verify DOCSIS 3.1 compatibility with your provider before buying.\n\nIt costs less than the genuine Wi-Fi 7 combo and is a step behind on wireless standard. Check that your provider allows owned equipment without a double rental charge. Against the CAX80 it is the more modest Wi-Fi 6 option.",
+    "specs": [
+      "DOCSIS 3.1 cable modem",
+      "Wi-Fi 6 (AX2700), not Wi-Fi 7",
+      "Single-unit combo design",
+      "NETGEAR Nighthawk ecosystem"
+    ],
+    "pros": [
+      "Proven, mature combo hardware with a longer track record",
+      "DOCSIS 3.1 covers most current cable requirements",
+      "Lower price than the genuine Wi-Fi 7 combo",
+      "NETGEAR Nighthawk ecosystem familiarity"
+    ],
+    "cons": [
+      "Wi-Fi 6, not Wi-Fi 7, a step behind on wireless",
+      "Combo is a single point of failure",
+      "Verify your ISP allows owned equipment without double rental"
+    ],
+    "bestFor": "Buyers prioritizing proven reliability and reviews over having the Wi-Fi 7 label specifically"
   },
   {
-    id: "82xw53g3-combo",
-    rank: 3,
-    badge: "Best Widely-Compatible Wi-Fi 6 Combo",
-    name: "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo (CAX80)",
-    price: "$449.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/31EpWQPjghL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B082XW53G3?tag=deskfinds0d-20",
-    description:
-      "Another honest Wi-Fi 6, not Wi-Fi 7, combo included for its very large review base and broad compatibility with major cable providers, appropriate for buyers wanting maximum ISP compatibility confidence.\n\nCompatible with all major cable providers. That said, wi-Fi 6, not Wi-Fi 7, a step behind on wireless standard. Neither should be a surprise once you know to look for it.",
-    specs: ["DOCSIS 3.1 cable modem", "Wi-Fi 6, not Wi-Fi 7", "Compatible with all major cable providers", "Single-unit combo design"],
-    pros: ["Largest review base in this guide by a wide margin for real compatibility confidence", "Compatible with all major cable providers", "DOCSIS 3.1 covers most current cable ISP requirements", "Mature, well-established combo hardware"],
-    cons: ["Wi-Fi 6, not Wi-Fi 7, a step behind on wireless standard", "Combo represents a single point of failure for both internet and Wi-Fi"],
-    bestFor: "Buyers wanting maximum ISP compatibility confidence over having the Wi-Fi 7 label",
+    "id": "82xw53g3-combo",
+    "rank": 3,
+    "badge": "Best Widely-Compatible Wi-Fi 6 Combo",
+    "name": "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo (CAX80)",
+    "price": "$449.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31EpWQPjghL._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B082XW53G3?tag=deskfinds0d-20",
+    "description": "This NETGEAR Nighthawk CAX80 is another honest Wi-Fi 6 combo, not Wi-Fi 7. It is included for its broad compatibility with major cable providers. It has a DOCSIS 3.1 cable modem in a single-unit design.\n\nIt suits buyers who want maximum confidence that the device works with their provider. The hardware is mature and well established. It is a step behind on wireless standard.\n\nThe combo design is a single point of failure for internet and Wi-Fi. Against the CAX30 it is the more widely compatible option. Compared with the ARRIS Surfboard G54 it trades the Wi-Fi 7 label for compatibility confidence.",
+    "specs": [
+      "DOCSIS 3.1 cable modem",
+      "Wi-Fi 6, not Wi-Fi 7",
+      "Compatible with all major cable providers",
+      "Single-unit combo design"
+    ],
+    "pros": [
+      "Compatible with all major cable providers",
+      "DOCSIS 3.1 covers most current cable requirements",
+      "Mature, well-established combo hardware",
+      "Strong ISP compatibility confidence"
+    ],
+    "cons": [
+      "Wi-Fi 6, not Wi-Fi 7, a step behind on wireless",
+      "Combo is a single point of failure for internet and Wi-Fi"
+    ],
+    "bestFor": "Buyers wanting maximum ISP compatibility confidence over having the Wi-Fi 7 label"
   },
   {
-    id: "cjsnsvmr-combo",
-    rank: 4,
-    badge: "Best Separate Router Alternative",
-    name: "TP-Link Tri-Band BE9300 WiFi 7 Router (Archer BE550)",
-    price: "$169.99",
-    rating: "",
-    reviews: "",
-    imageUrl: "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CJSNSVMR?tag=deskfinds0d-20",
-    description:
-      "Not a combo device, a genuine tri-band Wi-Fi 7 router included as the honest alternative for buyers who separate their modem and router rather than accept the combo category's current tradeoffs.\n\nPairing a separate modem with this router avoids the single-point-of-failure risk a combo carries, and separating the two also avoids the firmware update lag that can occur when a combo splits responsibility between ISP-approved and manufacturer update paths.\n\nWorth calling out specifically: genuine tri-band Wi-Fi 7 with a real 6GHz radio. The catch is requires a separate modem purchase or rental, an added step.",
-    specs: ["Genuine tri-band with 6GHz radio", "Not a combo, router only", "BE9300 combined rating, 6-stream", "Full 2.5G ports"],
-    pros: ["Avoids the single-point-of-failure risk a combo device carries", "Genuine tri-band Wi-Fi 7 with a real 6GHz radio", "Avoids firmware update lag between ISP and manufacturer schedules"],
-    cons: ["Requires a separate modem purchase or rental, an added step", "Not a combo, doesn't solve the single-unit convenience some buyers want", "Verify your ISP's modem requirements separately from this router choice"],
-    bestFor: "Buyers who prefer separating modem and router rather than accepting combo tradeoffs",
+    "id": "cjsnsvmr-combo",
+    "rank": 4,
+    "badge": "Best Separate Router Alternative",
+    "name": "TP-Link Tri-Band BE9300 WiFi 7 Router (Archer BE550)",
+    "price": "$169.99",
+    "rating": "",
+    "reviews": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=deskfinds0d-20",
+    "description": "The TP-Link Archer BE550 is not a combo. It is a genuine tri-band Wi-Fi 7 router with a real 6GHz radio and a BE9300 combined rating. It has 6-stream design and full 2.5G ports.\n\nIt is included as the honest alternative for buyers who separate their modem and router. Pairing a separate modem with this router avoids the single-point-of-failure risk a combo carries. Separating the two also avoids the firmware update lag that can occur when a combo splits responsibility between provider-approved and manufacturer schedules.\n\nThe cost is that you must buy or rent a separate modem, which is an added step. Against the ARRIS Surfboard G54 it offers more flexibility but two devices. Compared with the Nighthawk combos it is a newer wireless standard but not a single unit.",
+    "specs": [
+      "Genuine tri-band with 6GHz radio",
+      "Not a combo, router only",
+      "BE9300 combined rating, 6-stream",
+      "Full 2.5G ports"
+    ],
+    "pros": [
+      "Avoids the single-point-of-failure risk of a combo",
+      "Genuine tri-band Wi-Fi 7 with a real 6GHz radio",
+      "Avoids firmware update lag between provider and maker",
+      "Full 2.5G ports for fast wired devices"
+    ],
+    "cons": [
+      "Requires a separate modem purchase or rental",
+      "Not a combo, does not give single-unit convenience",
+      "Verify your ISP's modem requirements separately"
+    ],
+    "bestFor": "Buyers who prefer separating modem and router rather than accepting combo tradeoffs"
   }
 ];
 
 export interface HowWeEvaluatedItem { title: string; description: string; }
-export const howWeEvaluated: HowWeEvaluatedItem[] = [
-  { title: "Genuine Wi-Fi 7 combo availability verified, not assumed", description: "Verified how thin the genuine Wi-Fi 7 combo category actually is rather than implying a broad mature market exists." },
-  { title: "DOCSIS compatibility flagged as a prerequisite check", description: "Treated DOCSIS version compatibility with a buyer's specific ISP as a prerequisite check before comparing any Wi-Fi feature." },
-  { title: "Single-point-of-failure risk disclosed for combo devices", description: "Disclosed that a combo device represents a single point of failure for both internet and Wi-Fi simultaneously." },
-  { title: "ISP rental-fee replacement value assessed honestly", description: "Noted a purchased combo is only worthwhile if it fully replaces an existing ISP rental fee, not an automatic saving." }
+export const howWeEvaluated : HowWeEvaluatedItem[] = [
+  {
+    "title": "Wi-Fi standard",
+    "description": "We separated genuine Wi-Fi 7 from Wi-Fi 6 devices. The ARRIS Surfboard G54 and TP-Link Archer BE550 are Wi-Fi 7, and the Nighthawks are Wi-Fi 6. We said so plainly."
+  },
+  {
+    "title": "Modem and DOCSIS support",
+    "description": "We checked DOCSIS 3.1 support and provider compatibility claims. The three combos are DOCSIS 3.1, and the CAX80 lists broad provider compatibility. Verification was flagged as essential."
+  },
+  {
+    "title": "Combo versus separate design",
+    "description": "We weighed single-unit convenience against the single-point-of-failure risk. The TP-Link Archer BE550 avoids that risk but needs a modem. The trade-off was stated for each."
+  },
+  {
+    "title": "Track record and maturity",
+    "description": "We considered how mature each product is. The NETGEAR Nighthawks are established, and the ARRIS Surfboard G54 is in a new category. Maturity counted for reliability."
+  },
+  {
+    "title": "Ports and speed",
+    "description": "We compared multi-gig and 2.5G port support. The ARRIS and TP-Link devices are best for fast plans. Slower wired ports would limit multi-gig plans."
+  }
 ];
 
 export interface HowToChooseSection { subheading: string; intro?: string; table?: { headers: string[]; rows: string[][] }; cards?: { label: string; text: string }[]; note?: string; }
-export const howToChoose: HowToChooseSection[] = [
+export const howToChoose : HowToChooseSection[] = [
   {
-    "subheading": "By Rating Confidence: Highest Rated vs Most Reviewed",
+    "subheading": "By Priority",
+    "intro": "Match the device to what matters most.",
     "table": {
       "headers": [
         "Your priority",
@@ -109,74 +176,101 @@ export const howToChoose: HowToChooseSection[] = [
       ],
       "rows": [
         [
-          "Highest average rating",
-          "NETGEAR Nighthawk Modem Router Combo"
+          "Genuine Wi-Fi 7 in one unit",
+          "ARRIS Surfboard G54 DOCSIS 3.1 Modem and Wi-Fi 7 Router."
         ],
         [
-          "Largest review base, strongest reliability signal",
-          "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo"
+          "Proven, lower cost combo",
+          "NETGEAR Nighthawk CAX30."
+        ],
+        [
+          "Maximum ISP compatibility",
+          "NETGEAR Nighthawk CAX80."
+        ],
+        [
+          "Separate modem and router",
+          "TP-Link Archer BE550 Wi-Fi 7 Router."
         ]
       ]
     }
   },
   {
     "subheading": "By Budget",
+    "intro": "Tiers are relative to the other picks here.",
     "table": {
       "headers": [
-        "Budget",
+        "Budget tier",
         "Recommended pick"
       ],
       "rows": [
         [
-          "Under $170",
-          "TP"
+          "Entry to mid tier",
+          "NETGEAR Nighthawk CAX30."
         ],
         [
-          "Up to $450",
-          "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo"
+          "Mid tier",
+          "NETGEAR Nighthawk CAX80 or TP-Link Archer BE550."
+        ],
+        [
+          "Premium tier",
+          "ARRIS Surfboard G54."
         ]
       ]
     }
   },
   {
-    "subheading": "Review Base vs Price",
+    "subheading": "Combo vs Separate Modem and Router",
+    "intro": "Convenience against resilience.",
     "cards": [
       {
-        "label": "TP",
-        "text": "The lower-priced option in this comparison, worth checking its band configuration against your actual needs."
+        "label": "Combo",
+        "text": "One box, fewer cables, but one failure takes both down. ARRIS Surfboard G54, NETGEAR CAX30 and CAX80 fit here."
       },
       {
-        "label": "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo",
-        "text": "The higher-priced option, worth it if it offers real coverage or port-speed headroom above the cheaper pick."
+        "label": "Separate",
+        "text": "Two devices, independent upgrades and failures. TP-Link Archer BE550 is the router, paired with a modem."
       }
     ],
-    "note": "Default to TP unless your setup genuinely calls for the pricier pick."
+    "note": "Choose a combo for simplicity and separate devices for resilience."
   },
   {
-    "subheading": "By Wired Port Speed",
+    "subheading": "By Wi-Fi Standard",
+    "intro": "Choose by your devices.",
     "table": {
       "headers": [
-        "Your priority",
+        "Your devices",
         "Recommended pick"
       ],
       "rows": [
         [
-          "2.5GbE port available",
-          "TP"
+          "Wi-Fi 7 phones and laptops",
+          "ARRIS Surfboard G54 or TP-Link Archer BE550."
+        ],
+        [
+          "Mostly Wi-Fi 6 devices",
+          "NETGEAR Nighthawk CAX30 or CAX80."
+        ],
+        [
+          "Fast wired devices on 2.5G",
+          "TP-Link Archer BE550."
+        ],
+        [
+          "Multi-gig cable plan",
+          "ARRIS Surfboard G54."
         ]
       ]
     }
   },
   {
-    "subheading": "For a Fiber Internet Plan Specifically",
+    "subheading": "For Cable Internet Households Specifically",
     "cards": [
       {
         "label": "Look for",
-        "text": "A WAN port speed matched to or exceeding your actual fiber plan's rated speed, not just a fast LAN port for local devices."
+        "text": "DOCSIS 3.1, provider approval and ports that match your plan speed."
       },
       {
         "label": "In this comparison",
-        "text": "NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo is worth checking against its listed WAN port speed before buying, given its strong review base."
+        "text": "NETGEAR CAX80 lists compatibility with major cable providers, and ARRIS Surfboard G54 is multi-gig capable."
       }
     ]
   },
@@ -185,44 +279,68 @@ export const howToChoose: HowToChooseSection[] = [
     "cards": [
       {
         "label": "Spend more if",
-        "text": "You have a fast fiber plan, run a NAS, or need mesh coverage, where NETGEAR Nighthawk Cable Modem and WiFi 6 Router Combo's higher price buys real headroom over the cheaper picks."
+        "text": "You want genuine Wi-Fi 7 and multi-gig. ARRIS Surfboard G54 delivers both in one unit."
       },
       {
         "label": "Save if",
-        "text": "Your internet plan tops out at standard gigabit, where TP covers the same job at a lower price."
+        "text": "You are fine with Wi-Fi 6. NETGEAR Nighthawk CAX30 covers it."
       }
     ]
   }
 ];
 
-export const buyingCriteria: BuyingCriterion[] = [
+export const buyingCriteria : BuyingCriterion[] = [
   {
-    "criterion": "Decode BE-series numbers as theoretical combined throughput, not real device speed",
-    "explanation": "A BE9300 or BE19000 label is a sum of the theoretical maximum throughput across every radio band added together, not a speed any single connected device can actually achieve, since no client connects to all bands simultaneously at their individual peak rates.\n\nThis matters because comparing routers purely by their BE number can be misleading, a higher BE number doesn't necessarily mean meaningfully faster real-world speed for your actual devices, it can just reflect more bands or wider channels contributing to the sum.\n\nCheck the individual per-band speed figures in the spec sheet rather than trusting the combined BE number alone, and weigh that against what your actual devices can realistically use."
+    "criterion": "DOCSIS version and ISP compatibility",
+    "explanation": "A cable modem must match your provider's DOCSIS requirements. The ARRIS Surfboard G54, NETGEAR CAX30 and CAX80 are DOCSIS 3.1. Check your provider's approved device list before buying. An unsupported modem will not activate."
   },
   {
-    "criterion": "Understand MLO benefits require Wi-Fi 7 client devices you probably don't own yet",
-    "explanation": "Multi-Link Operation (MLO) is Wi-Fi 7's genuine headline feature, letting a device use multiple bands simultaneously for lower latency and better reliability, but it only works when both the router and the connecting device have full Wi-Fi 7 MLO-capable chipsets, and most phones, laptops, and other devices in active use today still don't have this hardware.\n\nThis matters because a big part of what makes Wi-Fi 7 technically exciting is currently theoretical for a typical household's actual device mix, the router will still work great as a very capable Wi-Fi 6E-equivalent device, just without MLO's specific benefit until you own Wi-Fi 7 client devices.\n\nCheck which of your actual devices, if any, are Wi-Fi 7 MLO-capable before treating that feature as a purchase-deciding factor today."
+    "criterion": "Genuine Wi-Fi 7 versus Wi-Fi 6",
+    "explanation": "Few combos offer genuine Wi-Fi 7. The ARRIS Surfboard G54 does, while the NETGEAR Nighthawks are Wi-Fi 6. Decide whether the wireless standard matters to you. Your devices also need to support Wi-Fi 7 to benefit."
   },
   {
-    "criterion": "Verify genuine tri-band (6GHz) versus a dual-band router carrying the Wi-Fi 7 label",
-    "explanation": "Not every router marketed with the Wi-Fi 7 label includes the 6GHz radio band that actually defines the standard's core capability, some are dual-band routers using newer Wi-Fi 7 protocol improvements on the 2.4GHz and 5GHz bands without adding 6GHz at all.\n\nThis distinction matters directly if 6GHz's wider, less congested channels are the reason you're upgrading, a dual-band Wi-Fi 7 router without 6GHz won't deliver that specific benefit even though it carries the same marketing label.\n\nCheck the spec sheet specifically for a stated 6GHz band, not just the presence of \"Wi-Fi 7\" in the product title, before assuming any Wi-Fi 7-labeled router includes it."
+    "criterion": "Single point of failure",
+    "explanation": "A combo puts your modem and router in one box. If it fails, both internet and Wi-Fi go down. A separate modem and router, such as with the TP-Link Archer BE550, isolates failures. Weigh convenience against resilience."
   },
   {
-    "criterion": "Match wired port speed to your actual internet plan and NAS or gaming needs",
-    "explanation": "A router's wireless speed capability is meaningless if its wired Ethernet ports bottleneck the connection, a gigabit-only LAN port caps wired throughput well below what a genuinely fast fiber plan or a NAS transferring large files could otherwise achieve, while 2.5G or 10G ports remove that ceiling.\n\nThis matters directly if you have a fiber plan faster than 1Gbps, run a NAS for file transfers, or want the lowest possible latency for wired gaming, less if your actual internet plan or use case never exceeds standard gigabit anyway.\n\nCheck the specific port speeds listed for both WAN and LAN ports, not just whether the router is described as \"multi-gig capable\" in marketing copy, since one fast port among several gigabit ones is a common half-measure."
+    "criterion": "Owned versus rented equipment",
+    "explanation": "Buying your own combo can avoid rental fees, but some providers charge for equipment you own. Check that your provider allows it without a double charge. Compare the rental cost over time. Ask before you buy."
   },
   {
-    "criterion": "Consider 6GHz's shorter range and whether your home's layout actually needs a mesh setup",
-    "explanation": "The 6GHz band offers wider, less congested channels for faster speeds but has meaningfully shorter wall-penetration range than 5GHz or 2.4GHz, meaning a single router may not deliver reliable 6GHz coverage throughout a larger home or one with many interior walls.\n\nThis matters directly for a multi-floor home or an apartment with thick walls, where a single high-end router might leave dead zones on 6GHz specifically even while 5GHz coverage remains fine, a mesh system spreads that coverage more evenly at the cost of additional hardware and expense.\n\nCheck your home's actual square footage and layout against the router's stated coverage area, and consider whether a mesh system is worth the added cost before assuming one router covers your whole space on 6GHz."
+    "criterion": "Multi-gig and wired ports",
+    "explanation": "Faster cable plans need multi-gig ports. The ARRIS Surfboard G54 is multi-gig capable, and the TP-Link Archer BE550 has full 2.5G ports. Check what your wired devices need. A gigabit port can bottleneck a fast plan."
+  },
+  {
+    "criterion": "Firmware and update behavior",
+    "explanation": "Provider-managed devices may lag on firmware updates. A separate router, like the TP-Link Archer BE550, updates on the manufacturer's schedule. Combos can split responsibility. Consider how much you care about prompt updates."
   }
 ];
 
-export const faq: FaqItem[] = [
-  { q: "Are there many genuine Wi-Fi 7 router-modem combos available?", a: "Not yet, this is a small, still-maturing category, many buyers are better served by a proven Wi-Fi 6 combo or a separate Wi-Fi 7 router and modem." },
-  { q: "How do I know if a combo is compatible with my cable provider?", a: "Verify the specific DOCSIS version against your ISP's requirements before comparing any Wi-Fi feature, this is a hard prerequisite." },
-  { q: "Is a purchased combo cheaper than my ISP's rental modem?", a: "Only if your ISP allows owned equipment without double-charging and the purchase price is fully offset by dropping the rental fee, verify this first." },
-  { q: "What's the downside of using a combo instead of separate devices?", a: "A combo is a single point of failure for both internet and Wi-Fi, and firmware updates can lag when responsibility splits between ISP and manufacturer." }
+export const faq : FaqItem[] = [
+  {
+    "q": "Are there many genuine Wi-Fi 7 router and modem combos available?",
+    "a": "Not yet. The category is small, and the ARRIS Surfboard G54 is one of few. That is why this guide includes Wi-Fi 6 combos and a separate Wi-Fi 7 router."
+  },
+  {
+    "q": "How do I know if a combo is compatible with my cable provider?",
+    "a": "Check your provider's list of approved modems for the exact model. The ARRIS and NETGEAR combos are DOCSIS 3.1, but approval is provider-specific. Call support if unsure before buying."
+  },
+  {
+    "q": "Is a purchased combo cheaper than my ISP's rental modem?",
+    "a": "Often over time, yes. Compare the monthly rental fee with the purchase cost, and check that your provider does not charge for owned equipment. Work out the break-even point from your own numbers."
+  },
+  {
+    "q": "How do I set up a combo device?",
+    "a": "Connect the coax cable and power, wait for the lights to settle, then activate it with your provider. Set a Wi-Fi name and password from the app or web page. Test speeds after activation."
+  },
+  {
+    "q": "Why choose a separate router like the TP-Link Archer BE550?",
+    "a": "It avoids the single-point-of-failure risk and firmware lag. You need a separate modem, though. Choose it if you want independent upgrades."
+  },
+  {
+    "q": "Do I need Wi-Fi 7 devices to benefit?",
+    "a": "Yes. Wi-Fi 7 gains show up only with devices that support it. Older devices still connect. A Wi-Fi 6 combo may be enough for now."
+  }
 ];
 
 export const relatedGuides: { href: string; title: string }[] = [
